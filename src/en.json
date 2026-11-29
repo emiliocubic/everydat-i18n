@@ -9273,6 +9273,13 @@
         "revision": "an inspection",
         "actuacion": "an action",
         "otro": "what was deleted"
+      },
+      "buscar": "Search the bin…",
+      "cols": {
+        "titulo": "Title",
+        "fichero": "File name",
+        "eliminado": "Deleted on",
+        "tamano": "Size"
       }
     },
     "repositorio": {
@@ -12428,5 +12435,11 @@
     "eliminados_one": "{{count}} item moved to the recycle bin",
     "eliminados_other": "{{count}} items moved to the recycle bin",
     "irEmplazamiento": "Go to {{nombre}}"
+  },
+  "plazoDeArriba": {
+    "empresa_one": "{{count}} month · from Technical parameters",
+    "empresa_other": "{{count}} months · from Technical parameters",
+    "cliente_one": "{{count}} month · inherited from the client",
+    "cliente_other": "{{count}} months · inherited from the client"
   }
 }

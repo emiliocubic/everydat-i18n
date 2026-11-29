@@ -9937,6 +9937,13 @@
         "revision": "un contrôle",
         "actuacion": "une intervention",
         "otro": "ce qui a été supprimé"
+      },
+      "buscar": "Rechercher dans la corbeille…",
+      "cols": {
+        "titulo": "Titre",
+        "fichero": "Nom du fichier",
+        "eliminado": "Date de suppression",
+        "tamano": "Taille"
       }
     },
     "mover": {
@@ -10686,5 +10693,11 @@
     "eliminados_one": "{{count}} équipement mis à la corbeille",
     "eliminados_other": "{{count}} équipements mis à la corbeille",
     "irEmplazamiento": "Aller à {{nombre}}"
+  },
+  "plazoDeArriba": {
+    "empresa_one": "{{count}} mois · des Paramètres techniques",
+    "empresa_other": "{{count}} mois · des Paramètres techniques",
+    "cliente_one": "{{count}} mois · hérité du client",
+    "cliente_other": "{{count}} mois · hérité du client"
   }
 }

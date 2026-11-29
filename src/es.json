@@ -9273,6 +9273,13 @@
         "revision": "una revisión",
         "actuacion": "una actuación",
         "otro": "lo que se borró"
+      },
+      "buscar": "Buscar en la papelera…",
+      "cols": {
+        "titulo": "Título",
+        "fichero": "Nombre de archivo",
+        "eliminado": "Fecha de eliminación",
+        "tamano": "Tamaño"
       }
     },
     "repositorio": {
@@ -12428,5 +12435,11 @@
     "eliminados_one": "{{count}} equipo enviado a la papelera",
     "eliminados_other": "{{count}} equipos enviados a la papelera",
     "irEmplazamiento": "Ir a {{nombre}}"
+  },
+  "plazoDeArriba": {
+    "empresa_one": "{{count}} mes · de Parámetros técnicos",
+    "empresa_other": "{{count}} meses · de Parámetros técnicos",
+    "cliente_one": "{{count}} mes · heredado del cliente",
+    "cliente_other": "{{count}} meses · heredado del cliente"
   }
 }
