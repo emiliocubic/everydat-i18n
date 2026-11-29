@@ -9649,9 +9649,10 @@
     "listado": {
       "todosClientes": "All clients",
       "todosEmplazamientos": "All sites",
-      "enviadoHint": "When the last accepted email with any of its versions went out, through the Mail Center.",
+      "enviadoHint": "When the last accepted email with any of its versions went out, through the Mail Center, or when it was marked as delivered by other means.",
       "verPdf": "View the PDF",
-      "abriendo": "Opening the PDF…"
+      "abriendo": "Opening the PDF…",
+      "todosTipos": "All report types"
     },
     "emision": {
       "recomendadoTitulo": "Recommended: check the preview before issuing",
@@ -9732,6 +9733,16 @@
         "boton": "Remove the mark",
         "hecho_one": "{{count}} item is without a report again",
         "hecho_other": "{{count}} items are without a report again"
+      },
+      "crear": {
+        "accion": "Create report from the selected ones",
+        "sinObra": "One of the selected items has no client or site.",
+        "variosClientes": "Only with actions of a single client: the selected ones belong to several.",
+        "variosEmplazamientos": "Only with actions of a single site: the selected ones belong to several.",
+        "situado_one": "With {{count}} action of {{cliente}} at {{emplazamiento}}: the report starts loaded with it if the type accepts it.",
+        "situado_other": "With {{count}} actions of {{cliente}} at {{emplazamiento}}: the report starts loaded with the ones the type accepts.",
+        "fuera_one": "{{cargadas}} went in; {{count}} was left out because this report type does not accept it or it already has a report.",
+        "fuera_other": "{{cargadas}} went in; {{count}} were left out because this report type does not accept them or they already have a report."
       }
     }
   },

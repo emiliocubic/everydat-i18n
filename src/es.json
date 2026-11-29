@@ -9649,9 +9649,10 @@
     "listado": {
       "todosClientes": "Todos los clientes",
       "todosEmplazamientos": "Todos los emplazamientos",
-      "enviadoHint": "Cuándo salió el último correo aceptado con alguna de sus versiones, por el Mail Center.",
+      "enviadoHint": "Cuándo salió el último correo aceptado con alguna de sus versiones, por el Mail Center, o cuándo se marcó entregada por otra vía.",
       "verPdf": "Ver el PDF",
-      "abriendo": "Abriendo el PDF…"
+      "abriendo": "Abriendo el PDF…",
+      "todosTipos": "Todos los tipos de informe"
     },
     "emision": {
       "recomendadoTitulo": "Recomendado: confirmar vista previa antes de emitir",
@@ -9732,6 +9733,16 @@
         "boton": "Quitar la marca",
         "hecho_one": "{{count}} actuación vuelve a estar sin informe",
         "hecho_other": "{{count}} actuaciones vuelven a estar sin informe"
+      },
+      "crear": {
+        "accion": "Crear informe a partir de las seleccionadas",
+        "sinObra": "Alguna de las marcadas no tiene cliente o emplazamiento.",
+        "variosClientes": "Solo con actuaciones de un mismo cliente: las marcadas son de varios.",
+        "variosEmplazamientos": "Solo con actuaciones de un mismo emplazamiento: las marcadas son de varios.",
+        "situado_one": "Con {{count}} actuación de {{cliente}} en {{emplazamiento}}: el informe nace cargado con ella si el tipo la admite.",
+        "situado_other": "Con {{count}} actuaciones de {{cliente}} en {{emplazamiento}}: el informe nace cargado con las que el tipo admite.",
+        "fuera_one": "Ha entrado {{cargadas}}; {{count}} se ha quedado fuera porque este tipo de informe no la admite o ya tiene informe.",
+        "fuera_other": "Han entrado {{cargadas}}; {{count}} se han quedado fuera porque este tipo de informe no las admite o ya tienen informe."
       }
     }
   },

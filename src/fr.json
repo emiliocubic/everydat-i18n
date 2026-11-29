@@ -8314,9 +8314,10 @@
       "yaEmitidas_other": "{{count}} vérifications de ce rapport figurent déjà dans un autre rapport émis."
     },
     "listado": {
-      "enviadoHint": "Quand est parti le dernier e-mail accepté avec l'une de ses versions, par le Mail Center.",
+      "enviadoHint": "Quand est parti le dernier e-mail accepté avec l'une de ses versions, par le Mail Center, ou quand il a été marqué remis par une autre voie.",
       "verPdf": "Voir le PDF",
-      "abriendo": "Ouverture du PDF…"
+      "abriendo": "Ouverture du PDF…",
+      "todosTipos": "Tous les types de rapport"
     },
     "entrega": {
       "titulo": "Remise",
@@ -8386,6 +8387,16 @@
         "boton": "Retirer la marque",
         "hecho_one": "{{count}} intervention est de nouveau sans rapport",
         "hecho_other": "{{count}} interventions sont de nouveau sans rapport"
+      },
+      "crear": {
+        "accion": "Créer un rapport à partir de la sélection",
+        "sinObra": "L'une des actions sélectionnées n'a pas de client ou de site.",
+        "variosClientes": "Uniquement avec des actions d'un même client : la sélection en compte plusieurs.",
+        "variosEmplazamientos": "Uniquement avec des actions d'un même site : la sélection en compte plusieurs.",
+        "situado_one": "Avec {{count}} action de {{cliente}} sur {{emplazamiento}} : le rapport naît chargé avec elle si le type l'admet.",
+        "situado_other": "Avec {{count}} actions de {{cliente}} sur {{emplazamiento}} : le rapport naît chargé avec celles que le type admet.",
+        "fuera_one": "{{cargadas}} est entrée ; {{count}} est restée dehors car ce type de rapport ne l'admet pas ou elle a déjà un rapport.",
+        "fuera_other": "{{cargadas}} sont entrées ; {{count}} sont restées dehors car ce type de rapport ne les admet pas ou elles ont déjà un rapport."
       }
     }
   },
