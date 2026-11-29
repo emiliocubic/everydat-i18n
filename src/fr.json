@@ -4383,7 +4383,7 @@
         },
         "tarifa": {
           "titulo": "Tarif des fournitures",
-          "desc": "Le prix de vente de chaque référence fournie, par type d’équipement. Fixe par unité, ou variable selon un champ de l’équipement : les cordes et le câble se vendent au mètre. Sans montant, la référence peut être chiffrée et le prix se saisit à la main.",
+          "desc": "Le prix de vente de chaque référence que vous fournissez, par type d'équipement. Cochez ce que vous vendez : le modèle active toutes ses références et chaque référence se désactive séparément ; seul ce qui est coché peut être ajouté à un devis. Fixe par unité, ou variable selon un champ de l'équipement : les cordes et le câble se vendent au mètre. Sans montant, une référence cochée se chiffre quand même et le prix se saisit à la main.",
           "vacio": "Vous ne vendez encore aucun type d’équipement : activez-les plus haut, dans le catalogue des équipements fournis.",
           "conPrecio": "{{n}}/{{total}} avec montant",
           "sinReferencias": "Aucun des fabricants que vous vendez n’a de références de ce type.",
@@ -4391,7 +4391,9 @@
             "fabricante": "Fabricant",
             "modelo": "Modèle",
             "referencia": "Référence"
-          }
+          },
+          "vendemos": "Nous le vendons : {{nombre}}",
+          "seVenden": "{{n}}/{{total}} en vente"
         }
       }
     },
@@ -6202,7 +6204,8 @@
         "manualPendiente": "La composition manuelle par type arrive avec la tâche suivante.",
         "sinMultiplicador": "sans mesure",
         "editarManual": "Modifier les unités à la main",
-        "editarManualHint": "Rouvre le catalogue avec les unités déjà saisies."
+        "editarManualHint": "Rouvre le catalogue avec les unités déjà saisies.",
+        "sinPrecio": "Pas de prix dans le tarif : saisissez le montant à la main."
       },
       "libre": {
         "vacio": "Aucun concept ajouté pour l'instant.",

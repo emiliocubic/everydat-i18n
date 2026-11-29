@@ -4596,7 +4596,7 @@
         },
         "tarifa": {
           "titulo": "Tarifa de suministros",
-          "desc": "El precio de venta de cada referencia que suministras, por tipo de equipo. Fijo por unidad, o variable por un campo del equipo: las cuerdas y el cable se venden por metros. Sin importe, la referencia se presupuesta igual y el precio se pone a mano.",
+          "desc": "El precio de venta de cada referencia que suministras, por tipo de equipo. Marca lo que vendes: el modelo enciende todas sus referencias y cada referencia se apaga por separado; solo lo marcado sale al añadir equipos al presupuesto. Fijo por unidad, o variable por un campo del equipo: las cuerdas y el cable se venden por metros. Sin importe, la referencia marcada se presupuesta igual y el precio se pone a mano.",
           "vacio": "Aún no vendes ningún tipo de equipo: enciéndelos arriba, en el catálogo de equipos suministrables.",
           "conPrecio": "{{n}}/{{total}} con importe",
           "sinReferencias": "Ningún fabricante de los que vendes tiene referencias de este tipo.",
@@ -4604,7 +4604,9 @@
             "fabricante": "Fabricante",
             "modelo": "Modelo",
             "referencia": "Referencia"
-          }
+          },
+          "vendemos": "Lo vendemos: {{nombre}}",
+          "seVenden": "{{n}}/{{total}} a la venta"
         }
       }
     },
@@ -7176,7 +7178,8 @@
         "manualPendiente": "La composición a mano por tipos llega con la siguiente tarea.",
         "sinMultiplicador": "sin medida",
         "editarManual": "Editar unidades a mano",
-        "editarManualHint": "Reabre el catálogo con las unidades ya puestas."
+        "editarManualHint": "Reabre el catálogo con las unidades ya puestas.",
+        "sinPrecio": "Sin precio en la tarifa: pon el importe a mano."
       },
       "libre": {
         "vacio": "Aún no has añadido conceptos.",

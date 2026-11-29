@@ -4596,7 +4596,7 @@
         },
         "tarifa": {
           "titulo": "Supply price list",
-          "desc": "The selling price of each reference you supply, by equipment type. Fixed per unit, or variable by a field of the equipment: ropes and cable are sold by the metre. Without an amount, the reference can still be quoted and the price is entered by hand.",
+          "desc": "The selling price of each reference you supply, by equipment type. Tick what you sell: the model switches on all its references and each reference can be switched off on its own; only what is ticked can be added to a quote. Fixed per unit, or variable by a field of the equipment: ropes and cable are sold by the metre. Without an amount, a ticked reference can still be quoted and the price is entered by hand.",
           "vacio": "You do not sell any equipment type yet: switch them on above, in the catalogue of equipment you supply.",
           "conPrecio": "{{n}}/{{total}} with amount",
           "sinReferencias": "None of the manufacturers you sell has references of this type.",
@@ -4604,7 +4604,9 @@
             "fabricante": "Manufacturer",
             "modelo": "Model",
             "referencia": "Reference"
-          }
+          },
+          "vendemos": "We sell it: {{nombre}}",
+          "seVenden": "{{n}}/{{total}} on sale"
         }
       }
     },
@@ -7176,7 +7178,8 @@
         "manualPendiente": "Manual composition by type arrives with the next task.",
         "sinMultiplicador": "no measure",
         "editarManual": "Edit units by hand",
-        "editarManualHint": "Reopens the catalogue with the units already entered."
+        "editarManualHint": "Reopens the catalogue with the units already entered.",
+        "sinPrecio": "No price in the list: enter the amount by hand."
       },
       "libre": {
         "vacio": "No items added yet.",
