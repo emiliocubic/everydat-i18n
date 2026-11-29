@@ -5010,7 +5010,8 @@
       "configIaConectores": "AI and connectors",
       "preguntasIa": "Sherpa questions",
       "contador": "Usage meter",
-      "papelera": "Recycle bin"
+      "papelera": "Recycle bin",
+      "vencimientos": "Due dates"
     },
     "prefs": {
       "themeLight": "Light theme",
@@ -12319,5 +12320,102 @@
       "empresa": "from the company",
       "cliente": "from the customer"
     }
+  },
+  "vencimientos": {
+    "cat": {
+      "nunca": "Never inspected",
+      "rev": "Inspection expiry",
+      "vida": "End of service life"
+    },
+    "tiposAria": "Types of due date",
+    "horizonte": {
+      "aria": "Horizon",
+      "atras": "Backwards: already overdue",
+      "adelante": "Forwards: coming due",
+      "hoy": "Today",
+      "todo": "All",
+      "meses": "{{n}}M",
+      "tipAtras": "Overdue items included: {{valor}}",
+      "tipAdelante": "Upcoming items included: {{valor}}",
+      "nada": "only today's",
+      "unMes": "one month",
+      "nMeses": "{{n}} months",
+      "todoLargo": "all"
+    },
+    "todosClientes": "All clients",
+    "todosEmplazamientos": "All sites",
+    "col": {
+      "evento": "Event",
+      "fecha": "Date",
+      "plazo": "Time left",
+      "motivo": "Reason",
+      "cliente": "Client",
+      "empl": "Site",
+      "ubicacion": "Location",
+      "tipo": "Type",
+      "marca": "Brand",
+      "modelo": "Model",
+      "code": "Identifier",
+      "aviso": "Notice"
+    },
+    "filtro": {
+      "fecha": "Due date",
+      "tipo": "Equipment type"
+    },
+    "grupo": {
+      "vencimiento": "Due date",
+      "elemento": "Equipment"
+    },
+    "plazo": {
+      "hoy": "Today",
+      "dias": "{{n}} d",
+      "vencidoHace_one": "Overdue by {{count}} day",
+      "vencidoHace_other": "Overdue by {{count}} days",
+      "venceEn_one": "Due in {{count}} day",
+      "venceEn_other": "Due in {{count}} days",
+      "venceHoy": "Due today",
+      "sinFecha": "Never inspected: no date"
+    },
+    "motivo": {
+      "demanda": "On demand",
+      "sinfecha": "No general date",
+      "vida": "Service life"
+    },
+    "motivoTip": {
+      "demanda": "Its site or zone is inspected on demand.",
+      "sinfecha": "No inspection date of the site or its zone covers it.",
+      "vida": "The equipment's end-of-service-life date."
+    },
+    "aviso": {
+      "llego": "Reached the client by email on {{fecha}}",
+      "no": "No",
+      "noConsta": "There is no record of the end-of-life notice reaching the client by email",
+      "sinDato": "This due date has no per-equipment notice"
+    },
+    "vacio": {
+      "titulo": "Nothing falls due in this horizon",
+      "hint": "Widen the horizon or remove a filter.",
+      "sinTiposTitulo": "No type of due date selected",
+      "sinTiposHint": "Pick a type of due date in the selector to see data in the table."
+    },
+    "accion": {
+      "proyecto": "Create inspection project",
+      "retirar": "Retire",
+      "eliminar": "Delete"
+    },
+    "motivoNo": {
+      "finVida": "The selection includes end-of-life items: they are replaced, not inspected.",
+      "variosEmpl": "The equipment belongs to several sites: a project covers only one.",
+      "soloNunca": "Only never-inspected equipment can be deleted; the rest is retired.",
+      "maximo": "At most {{n}} items at a time."
+    },
+    "confirmarProyecto_one": "Create an inspection project at {{empl}} with {{count}} item? It starts open and in progress today.",
+    "confirmarProyecto_other": "Create an inspection project at {{empl}} with {{count}} items? It starts open and in progress today.",
+    "proyectoCreado": "Project created",
+    "retirados_one": "{{count}} item retired",
+    "retirados_other": "{{count}} items retired",
+    "eliminados_one": "{{count}} item moved to the recycle bin",
+    "eliminados_other": "{{count}} items moved to the recycle bin",
+    "irEmplazamiento": "Go to {{nombre}}"
   }
 }

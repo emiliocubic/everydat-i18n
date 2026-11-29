@@ -4533,7 +4533,8 @@
       "configIaConectores": "IA et connecteurs",
       "preguntasIa": "Questions à Sherpa",
       "contador": "Compteur",
-      "papelera": "Corbeille"
+      "papelera": "Corbeille",
+      "vencimientos": "Échéances"
     },
     "prefs": {
       "themeLight": "Thème clair",
@@ -10577,5 +10578,102 @@
       "empresa": "de l'entreprise",
       "cliente": "du client"
     }
+  },
+  "vencimientos": {
+    "cat": {
+      "nunca": "Jamais contrôlé",
+      "rev": "Expiration du contrôle",
+      "vida": "Fin de durée de vie"
+    },
+    "tiposAria": "Types d'échéance",
+    "horizonte": {
+      "aria": "Horizon",
+      "atras": "En arrière : déjà échu",
+      "adelante": "En avant : à échoir",
+      "hoy": "Aujourd'hui",
+      "todo": "Tout",
+      "meses": "{{n}}M",
+      "tipAtras": "Échu inclus : {{valor}}",
+      "tipAdelante": "À échoir inclus : {{valor}}",
+      "nada": "seulement aujourd'hui",
+      "unMes": "un mois",
+      "nMeses": "{{n}} mois",
+      "todoLargo": "tout"
+    },
+    "todosClientes": "Tous les clients",
+    "todosEmplazamientos": "Tous les sites",
+    "col": {
+      "evento": "Événement",
+      "fecha": "Date",
+      "plazo": "Délai",
+      "motivo": "Motif",
+      "cliente": "Client",
+      "empl": "Site",
+      "ubicacion": "Emplacement",
+      "tipo": "Type",
+      "marca": "Marque",
+      "modelo": "Modèle",
+      "code": "Identifiant",
+      "aviso": "Avis"
+    },
+    "filtro": {
+      "fecha": "Date d'échéance",
+      "tipo": "Type d'équipement"
+    },
+    "grupo": {
+      "vencimiento": "Échéance",
+      "elemento": "Équipement"
+    },
+    "plazo": {
+      "hoy": "Aujourd'hui",
+      "dias": "{{n}} j",
+      "vencidoHace_one": "Échu depuis {{count}} jour",
+      "vencidoHace_other": "Échu depuis {{count}} jours",
+      "venceEn_one": "Échoit dans {{count}} jour",
+      "venceEn_other": "Échoit dans {{count}} jours",
+      "venceHoy": "Échoit aujourd'hui",
+      "sinFecha": "Jamais contrôlé : pas de date"
+    },
+    "motivo": {
+      "demanda": "À la demande",
+      "sinfecha": "Sans date générale",
+      "vida": "Durée de vie"
+    },
+    "motivoTip": {
+      "demanda": "Son site ou sa zone est contrôlé à la demande.",
+      "sinfecha": "Aucune date de contrôle du site ou de sa zone ne le couvre.",
+      "vida": "La date de fin de durée de vie de l'équipement."
+    },
+    "aviso": {
+      "llego": "Parvenu au client par e-mail le {{fecha}}",
+      "no": "Non",
+      "noConsta": "Rien n'indique que l'avis de fin de vie soit parvenu au client par e-mail",
+      "sinDato": "Cette échéance n'a pas d'avis par équipement"
+    },
+    "vacio": {
+      "titulo": "Rien n'échoit dans cet horizon",
+      "hint": "Élargissez l'horizon ou retirez un filtre.",
+      "sinTiposTitulo": "Aucun type d'échéance sélectionné",
+      "sinTiposHint": "Choisissez un type d'échéance dans le sélecteur pour voir des données."
+    },
+    "accion": {
+      "proyecto": "Créer un projet de contrôle",
+      "retirar": "Retirer",
+      "eliminar": "Supprimer"
+    },
+    "motivoNo": {
+      "finVida": "La sélection contient des fins de vie : elles se remplacent, elles ne se contrôlent pas.",
+      "variosEmpl": "Les équipements sont de plusieurs sites : un projet n'en couvre qu'un.",
+      "soloNunca": "Seuls les équipements jamais contrôlés se suppriment ; les autres se retirent.",
+      "maximo": "Au maximum {{n}} équipements à la fois."
+    },
+    "confirmarProyecto_one": "Créer un projet de contrôle sur {{empl}} avec {{count}} équipement ? Il naît ouvert et en cours dès aujourd'hui.",
+    "confirmarProyecto_other": "Créer un projet de contrôle sur {{empl}} avec {{count}} équipements ? Il naît ouvert et en cours dès aujourd'hui.",
+    "proyectoCreado": "Projet créé",
+    "retirados_one": "{{count}} équipement retiré",
+    "retirados_other": "{{count}} équipements retirés",
+    "eliminados_one": "{{count}} équipement mis à la corbeille",
+    "eliminados_other": "{{count}} équipements mis à la corbeille",
+    "irEmplazamiento": "Aller à {{nombre}}"
   }
 }

@@ -5010,7 +5010,8 @@
       "configIaConectores": "IA y conectores",
       "preguntasIa": "Preguntas a Sherpa",
       "contador": "Contador",
-      "papelera": "Papelera"
+      "papelera": "Papelera",
+      "vencimientos": "Vencimientos"
     },
     "prefs": {
       "themeLight": "Tema claro",
@@ -12319,5 +12320,102 @@
       "empresa": "de la empresa",
       "cliente": "del cliente"
     }
+  },
+  "vencimientos": {
+    "cat": {
+      "nunca": "Nunca revisado",
+      "rev": "Caducidad revisión",
+      "vida": "Fin de vida útil"
+    },
+    "tiposAria": "Tipos de vencimiento",
+    "horizonte": {
+      "aria": "Horizonte",
+      "atras": "Hacia atrás: lo ya vencido",
+      "adelante": "Hacia delante: lo que vencerá",
+      "hoy": "Hoy",
+      "todo": "Todo",
+      "meses": "{{n}}M",
+      "tipAtras": "Lo vencido que entra: {{valor}}",
+      "tipAdelante": "Lo que vencerá que entra: {{valor}}",
+      "nada": "solo lo de hoy",
+      "unMes": "un mes",
+      "nMeses": "{{n}} meses",
+      "todoLargo": "todo"
+    },
+    "todosClientes": "Todos los clientes",
+    "todosEmplazamientos": "Todos los emplazamientos",
+    "col": {
+      "evento": "Evento",
+      "fecha": "Fecha",
+      "plazo": "Plazo",
+      "motivo": "Motivo",
+      "cliente": "Cliente",
+      "empl": "Emplazamiento",
+      "ubicacion": "Ubicación",
+      "tipo": "Tipo",
+      "marca": "Marca",
+      "modelo": "Modelo",
+      "code": "Identificador",
+      "aviso": "Aviso"
+    },
+    "filtro": {
+      "fecha": "Fecha de vencimiento",
+      "tipo": "Tipo de elemento"
+    },
+    "grupo": {
+      "vencimiento": "Vencimiento",
+      "elemento": "Elemento"
+    },
+    "plazo": {
+      "hoy": "Hoy",
+      "dias": "{{n}} d",
+      "vencidoHace_one": "Vencido hace {{count}} día",
+      "vencidoHace_other": "Vencido hace {{count}} días",
+      "venceEn_one": "Vence en {{count}} día",
+      "venceEn_other": "Vence en {{count}} días",
+      "venceHoy": "Vence hoy",
+      "sinFecha": "Nunca revisado: no tiene fecha"
+    },
+    "motivo": {
+      "demanda": "A demanda",
+      "sinfecha": "Sin fecha general",
+      "vida": "Vida útil"
+    },
+    "motivoTip": {
+      "demanda": "Su emplazamiento o su zona se revisan a demanda.",
+      "sinfecha": "Ninguna fecha de revisión del emplazamiento o de su zona lo cubre.",
+      "vida": "La fecha de fin de vida útil del equipo."
+    },
+    "aviso": {
+      "llego": "Le llegó al cliente por correo el {{fecha}}",
+      "no": "No",
+      "noConsta": "No consta que al cliente le llegara por correo el aviso de fin de vida",
+      "sinDato": "Este vencimiento no tiene aviso por equipo"
+    },
+    "vacio": {
+      "titulo": "Nada vence en este horizonte",
+      "hint": "Amplía el horizonte o quita algún filtro.",
+      "sinTiposTitulo": "No hay ningún tipo de vencimiento marcado",
+      "sinTiposHint": "Elige algún tipo de vencimiento en el selector para ver datos en la tabla."
+    },
+    "accion": {
+      "proyecto": "Crear proyecto de revisión",
+      "retirar": "Retirar",
+      "eliminar": "Eliminar"
+    },
+    "motivoNo": {
+      "finVida": "Hay fines de vida útil en la selección: se sustituyen, no se revisan.",
+      "variosEmpl": "Los equipos son de varios emplazamientos: un proyecto es de uno solo.",
+      "soloNunca": "Solo se eliminan los equipos que nunca se han revisado; los demás se retiran.",
+      "maximo": "Como mucho {{n}} equipos a la vez."
+    },
+    "confirmarProyecto_one": "¿Crear un proyecto de revisión en {{empl}} con {{count}} equipo? Nace abierto y en ejecución desde hoy.",
+    "confirmarProyecto_other": "¿Crear un proyecto de revisión en {{empl}} con {{count}} equipos? Nace abierto y en ejecución desde hoy.",
+    "proyectoCreado": "Proyecto creado",
+    "retirados_one": "{{count}} equipo retirado",
+    "retirados_other": "{{count}} equipos retirados",
+    "eliminados_one": "{{count}} equipo enviado a la papelera",
+    "eliminados_other": "{{count}} equipos enviados a la papelera",
+    "irEmplazamiento": "Ir a {{nombre}}"
   }
 }
