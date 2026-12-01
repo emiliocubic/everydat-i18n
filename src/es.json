@@ -109,7 +109,7 @@
   },
   "home": {
     "title": "Inicio",
-    "subtitle": "Bienvenido a GestLínea",
+    "subtitle": "Bienvenido a {{nombre}}",
     "pendientesCatalogo_one": "{{count}} alta del catálogo pendiente de validar",
     "pendientesCatalogo_other": "{{count}} altas del catálogo pendientes de validar",
     "pendientesCatalogoIr": "Ir a la bandeja",
@@ -3936,7 +3936,7 @@
         "titulo": "Marca",
         "desc": "El nombre comercial, el color primario, el logo y el sello salen en el panel, en los informes y en los correos; los datos del emisor, en los informes; el logo para fondo oscuro, en la cabecera de la app de campo. La portada, el panel de acceso, el titular y la ilustración de recuperar contraseña son de la pantalla de entrada, donde también salen el teléfono y el email del emisor como atención al cliente.",
         "nombre": "Nombre comercial",
-        "nombrePlaceholder": "GestLínea Pro",
+        "nombrePlaceholder": "Everydat",
         "color": "Color primario",
         "colorHint": "Hexadecimal de seis cifras. Vacío = el color de serie.",
         "logo": "Logo aplicación",
@@ -5020,7 +5020,7 @@
       "fontIncrease": "Aumentar fuente"
     },
     "topbar": {
-      "root": "GestLínea",
+      "root": "Everydat",
       "breadcrumb": "Ruta de navegación",
       "toggleMenu": "Alternar menú",
       "notifications": "Notificaciones",
@@ -5045,7 +5045,7 @@
       "name": "Sherpa",
       "status": "Conectando…",
       "assistant": "Asistente IA",
-      "greeting": "¡Hola! Soy Sherpa, tu asistente de GestLínea. Puedo ayudarte a consultar el estado de los equipos, preparar informes o responder dudas sobre revisiones.",
+      "greeting": "¡Hola! Soy Sherpa, tu asistente de {{nombre}}. Puedo ayudarte a consultar el estado de los equipos, preparar informes o responder dudas sobre revisiones.",
       "thinking": "Sherpa está pensando…",
       "you": "Tú",
       "newChat": "Nueva conversación",

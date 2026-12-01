@@ -109,7 +109,7 @@
   },
   "home": {
     "title": "Home",
-    "subtitle": "Welcome to GestLínea",
+    "subtitle": "Welcome to {{nombre}}",
     "pendientesCatalogo_one": "{{count}} catalogue entry pending validation",
     "pendientesCatalogo_other": "{{count}} catalogue entries pending validation",
     "pendientesCatalogoIr": "Open the tray",
@@ -3936,7 +3936,7 @@
         "titulo": "Brand",
         "desc": "The trade name, primary colour, logo and seal appear in the panel, in reports and in emails; the issuer details, in reports; the logo for dark backgrounds, in the header of the field app. The cover image, access panel, headline and password-recovery illustration belong to the sign-in screen, which also shows the issuer's phone and email as customer support.",
         "nombre": "Trade name",
-        "nombrePlaceholder": "GestLínea Pro",
+        "nombrePlaceholder": "Everydat",
         "color": "Primary colour",
         "colorHint": "Six-digit hexadecimal. Empty = the default colour.",
         "logo": "App logo",
@@ -5020,7 +5020,7 @@
       "fontIncrease": "Increase font"
     },
     "topbar": {
-      "root": "GestLínea",
+      "root": "Everydat",
       "breadcrumb": "Breadcrumb",
       "toggleMenu": "Toggle menu",
       "notifications": "Notifications",
@@ -5045,7 +5045,7 @@
       "name": "Sherpa",
       "status": "Connecting…",
       "assistant": "AI assistant",
-      "greeting": "Hi! I'm Sherpa, your GestLínea assistant. I can help you check equipment status, prepare reports or answer questions about inspections.",
+      "greeting": "Hi! I'm Sherpa, your {{nombre}} assistant. I can help you check equipment status, prepare reports or answer questions about inspections.",
       "thinking": "Sherpa is thinking…",
       "you": "You",
       "newChat": "New conversation",

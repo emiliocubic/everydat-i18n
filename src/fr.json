@@ -97,7 +97,7 @@
   },
   "home": {
     "title": "Accueil",
-    "subtitle": "Bienvenue sur GestLínea",
+    "subtitle": "Bienvenue sur {{nombre}}",
     "pendientesCatalogo_one": "{{count}} entrée du catalogue en attente de validation",
     "pendientesCatalogo_other": "{{count}} entrées du catalogue en attente de validation",
     "pendientesCatalogoIr": "Ouvrir la corbeille",
@@ -3775,7 +3775,7 @@
         "titulo": "Marque",
         "desc": "Le nom commercial, la couleur principale, le logo et le cachet apparaissent dans le panneau, les rapports et les e-mails ; les données de l'émetteur, dans les rapports ; le logo pour fond sombre, dans l'en-tête de l'application de terrain. L'image de couverture, le panneau d'accès, le titre et l'illustration de récupération du mot de passe sont ceux de l'écran de connexion, qui affiche aussi le téléphone et l'e-mail de l'émetteur comme service client.",
         "nombre": "Nom commercial",
-        "nombrePlaceholder": "GestLínea Pro",
+        "nombrePlaceholder": "Everydat",
         "color": "Couleur principale",
         "colorHint": "Hexadécimal à six chiffres. Vide = couleur par défaut.",
         "logo": "Logo de l'application",
@@ -4543,7 +4543,7 @@
       "fontIncrease": "Augmenter la police"
     },
     "topbar": {
-      "root": "GestLínea",
+      "root": "Everydat",
       "breadcrumb": "Fil d'Ariane",
       "toggleMenu": "Basculer le menu",
       "notifications": "Notifications",
@@ -4568,7 +4568,7 @@
       "name": "Sherpa",
       "status": "Connexion…",
       "assistant": "Assistant IA",
-      "greeting": "Bonjour ! Je suis Sherpa, votre assistant GestLínea. Je peux vous aider à consulter l'état des équipements, préparer des rapports ou répondre à vos questions sur les inspections.",
+      "greeting": "Bonjour ! Je suis Sherpa, votre assistant {{nombre}}. Je peux vous aider à consulter l'état des équipements, préparer des rapports ou répondre à vos questions sur les inspections.",
       "thinking": "Sherpa réfléchit…",
       "you": "Vous",
       "newChat": "Nouvelle conversation",
