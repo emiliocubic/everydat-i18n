@@ -1782,6 +1782,14 @@
         "tuPassword": "Tu contraseña, para confirmar",
         "quitarBoton": "Quitar",
         "quitado": "Verificación en dos pasos quitada a {{nombre}}"
+      },
+      "bloque": {
+        "label": "Bloque",
+        "aInterno": "Pasa a interno: gasta una plaza de interno y se queda con Revisor; las demás capacidades se encienden en Permisos.",
+        "aColaborador": "Pasa a colaborador externo: se queda solo con Revisor y con el alcance de lo que se le comparta, nunca total.",
+        "confirmarInterno": "¿Pasar a {{nombre}} a interno? Gasta una plaza de interno.",
+        "confirmarColaborador": "¿Pasar a {{nombre}} a colaborador externo? Pierde las capacidades que no sean Revisor y, si veía todo, se queda solo con lo que se le comparta.",
+        "cambiar": "Cambiar de bloque"
       }
     },
     "soporte": {
@@ -9049,7 +9057,8 @@
       "login_soporte_directo": "Entrada directa de soporte, sin central",
       "login_failed_pase": "Pase de soporte rechazado",
       "segundo_factor_quitado": "Verificación en dos pasos quitada por otra persona",
-      "sesiones_cerradas": "Sesiones cerradas en todos los dispositivos"
+      "sesiones_cerradas": "Sesiones cerradas en todos los dispositivos",
+      "bloque_cambiado": "Cambio de bloque"
     },
     "via": "vía {{nombre}}"
   },

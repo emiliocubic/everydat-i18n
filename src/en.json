@@ -1911,6 +1911,14 @@
         "tuPassword": "Your password, to confirm",
         "quitarBoton": "Remove",
         "quitado": "Two-step verification removed from {{nombre}}"
+      },
+      "bloque": {
+        "label": "Block",
+        "aInterno": "Becomes internal: uses one internal seat and keeps Inspector; other capabilities are turned on in Permissions.",
+        "aColaborador": "Becomes an external collaborator: keeps only Inspector and the scope of what is shared with them, never full.",
+        "confirmarInterno": "Make {{nombre}} internal? It uses one internal seat.",
+        "confirmarColaborador": "Make {{nombre}} an external collaborator? They lose every capability except Inspector and, if they saw everything, keep only what is shared with them.",
+        "cambiar": "Change block"
       }
     },
     "soporte": {
@@ -9049,7 +9057,8 @@
       "login_soporte_directo": "Direct support sign-in, without the central",
       "login_failed_pase": "Support pass rejected",
       "segundo_factor_quitado": "Two-step verification removed by someone else",
-      "sesiones_cerradas": "Signed out of all devices"
+      "sesiones_cerradas": "Signed out of all devices",
+      "bloque_cambiado": "Block changed"
     },
     "via": "via {{nombre}}"
   },

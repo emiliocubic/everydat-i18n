@@ -1769,6 +1769,14 @@
         "tuPassword": "Votre mot de passe, pour confirmer",
         "quitarBoton": "Retirer",
         "quitado": "Validation en deux étapes retirée à {{nombre}}"
+      },
+      "bloque": {
+        "label": "Bloc",
+        "aInterno": "Devient interne : utilise une place d’interne et garde Vérificateur ; les autres capacités s’activent dans Permissions.",
+        "aColaborador": "Devient collaborateur externe : ne garde que Vérificateur et la portée de ce qui lui est partagé, jamais totale.",
+        "confirmarInterno": "Passer {{nombre}} en interne ? Cela utilise une place d’interne.",
+        "confirmarColaborador": "Passer {{nombre}} en collaborateur externe ? Il perd toutes les capacités sauf Vérificateur et, s’il voyait tout, ne garde que ce qui lui est partagé.",
+        "cambiar": "Changer de bloc"
       }
     },
     "soporte": {
@@ -8078,7 +8086,8 @@
       "login_soporte_directo": "Connexion directe du support, sans la centrale",
       "login_failed_pase": "Laissez-passer du support refusé",
       "segundo_factor_quitado": "Validation en deux étapes retirée par une autre personne",
-      "sesiones_cerradas": "Déconnexion de tous les appareils"
+      "sesiones_cerradas": "Déconnexion de tous les appareils",
+      "bloque_cambiado": "Changement de bloc"
     },
     "via": "via {{nombre}}"
   },
