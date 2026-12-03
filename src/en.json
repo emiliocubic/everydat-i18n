@@ -3952,7 +3952,7 @@
         "sinLogo": "No logo",
         "sello": "Seal",
         "sinSello": "No seal",
-        "selloHint": "The company seal image: it appears on the signature block of reports that ask to «Sign with seal». PNG, JPG, SVG or WEBP, up to 1 MB.",
+        "selloHint": "The company seal image: it appears on the signature block of reports that ask to «Sign with seal». PNG, JPG or WEBP, up to 1 MB.",
         "quitarSello": "Remove seal",
         "quitarSelloConfirmar": "Remove the seal image? Reports that ask for it will be issued without it; what was already issued does not change.",
         "logoOscuro": "App logo for dark backgrounds",
@@ -9058,7 +9058,8 @@
       "login_failed_pase": "Support pass rejected",
       "segundo_factor_quitado": "Two-step verification removed by someone else",
       "sesiones_cerradas": "Signed out of all devices",
-      "bloque_cambiado": "Block changed"
+      "bloque_cambiado": "Block changed",
+      "licencia_recibida": "Licence received from the hub"
     },
     "via": "via {{nombre}}"
   },
