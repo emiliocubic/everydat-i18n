@@ -919,7 +919,8 @@
         "tipNotificaciones": "Make the user a recipient of NEXT INSPECTION and/or END OF USEFUL LIFE notices for the sites",
         "restoEmplazamiento": "Rest of the site",
         "marcarZona": "Give access to {{name}}",
-        "quitarZona": "Remove access to {{name}}"
+        "quitarZona": "Remove access to {{name}}",
+        "sinPermisoPortal": "Only someone with the portal permission can change what this person receives and where they enter the portal."
       },
       "comentariosPlaceholder": "Internal notes about the contact",
       "telefonoPlaceholder": "+34 600 000 000",
@@ -954,7 +955,8 @@
       "errorEstado": "Could not change status",
       "errorGuardar": "Could not save",
       "enlaceTrasGuardar": "Can be sent once the record is saved with the portal account",
-      "enlaceError": "Could not be sent"
+      "enlaceError": "Could not be sent",
+      "contrasenaPorEnlace": "Nobody sets their password: when given the account they receive this link to set it, and you can send it again from here."
     },
     "eliminar": {
       "accion": "Delete contact",
@@ -9066,7 +9068,9 @@
       "segundo_factor_quitado": "Two-step verification removed by someone else",
       "sesiones_cerradas": "Signed out of all devices",
       "bloque_cambiado": "Block changed",
-      "licencia_recibida": "Licence received from the hub"
+      "licencia_recibida": "Licence received from the hub",
+      "clientes_updated": "Group clients changed",
+      "usuarios_updated": "Group users changed"
     },
     "via": "via {{nombre}}"
   },

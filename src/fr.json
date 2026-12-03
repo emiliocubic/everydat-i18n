@@ -847,7 +847,8 @@
         "sinClientes": "Ce contact n’est associé à aucun client.",
         "soloContactoNota": "Les colonnes Accès web nécessitent que le contact soit un « Utilisateur application ».",
         "cargoPlaceholder": "Fonction",
-        "cargoAria": "Fonction chez {{name}}"
+        "cargoAria": "Fonction chez {{name}}",
+        "sinPermisoPortal": "Seule une personne ayant l'autorisation du portail peut modifier ce que reçoit ce contact et où il accède au portail."
       },
       "comentariosPlaceholder": "Notes internes sur le contact",
       "telefonoPlaceholder": "+34 600 000 000",
@@ -882,7 +883,8 @@
       "errorEstado": "Impossible de changer le statut",
       "errorGuardar": "Impossible d’enregistrer",
       "enlaceTrasGuardar": "Pourra être envoyé une fois la fiche enregistrée avec le compte du portail",
-      "enlaceError": "Impossible de l’envoyer"
+      "enlaceError": "Impossible de l’envoyer",
+      "contrasenaPorEnlace": "Personne ne définit son mot de passe : en lui donnant le compte, il reçoit ce lien pour le définir, et vous pouvez le lui renvoyer d'ici."
     },
     "eliminar": {
       "accion": "Supprimer le contact",
@@ -8095,7 +8097,9 @@
       "segundo_factor_quitado": "Validation en deux étapes retirée par une autre personne",
       "sesiones_cerradas": "Déconnexion de tous les appareils",
       "bloque_cambiado": "Changement de bloc",
-      "licencia_recibida": "Licence reçue de la centrale"
+      "licencia_recibida": "Licence reçue de la centrale",
+      "clientes_updated": "Clients du groupe modifiés",
+      "usuarios_updated": "Utilisateurs du groupe modifiés"
     },
     "via": "via {{nombre}}"
   },

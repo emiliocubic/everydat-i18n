@@ -790,7 +790,8 @@
         "tipNotificaciones": "Habilitar al usuario como destinatario de avisos de PRÓXIMA REVISIÓN y/o de FINAL DE VIDA ÚTIL asociados a los emplazamientos",
         "restoEmplazamiento": "Resto del emplazamiento",
         "marcarZona": "Dar acceso a {{name}}",
-        "quitarZona": "Quitar el acceso a {{name}}"
+        "quitarZona": "Quitar el acceso a {{name}}",
+        "sinPermisoPortal": "Lo que recibe y dónde entra en el portal solo lo cambia quien tiene el permiso del portal."
       },
       "comentariosPlaceholder": "Anotaciones internas sobre el contacto",
       "telefonoPlaceholder": "+34 600 000 000",
@@ -825,7 +826,8 @@
       "errorEstado": "Error al cambiar el estado",
       "errorGuardar": "Error al guardar",
       "enlaceTrasGuardar": "Se podrá mandar cuando la ficha esté guardada con la cuenta del portal",
-      "enlaceError": "No se ha podido mandar"
+      "enlaceError": "No se ha podido mandar",
+      "contrasenaPorEnlace": "Nadie le pone la contraseña: al darle la cuenta le llega este enlace para que la ponga, y desde aquí se le vuelve a mandar."
     },
     "eliminar": {
       "accion": "Eliminar contacto",
@@ -9066,7 +9068,9 @@
       "segundo_factor_quitado": "Verificación en dos pasos quitada por otra persona",
       "sesiones_cerradas": "Sesiones cerradas en todos los dispositivos",
       "bloque_cambiado": "Cambio de bloque",
-      "licencia_recibida": "Licencia recibida de la central"
+      "licencia_recibida": "Licencia recibida de la central",
+      "clientes_updated": "Clientes del grupo cambiados",
+      "usuarios_updated": "Usuarios del grupo cambiados"
     },
     "via": "vía {{nombre}}"
   },
