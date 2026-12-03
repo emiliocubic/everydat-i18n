@@ -10534,7 +10534,7 @@
       "fuente_titulos": "Títulos",
       "fuente_textos": "Textos",
       "colores": "Colores principales",
-      "coloresDesc": "Una plantilla nueva nace con el color principal y el de acento de la empresa (Imagen y marca), y «Restablecer» vuelve a ellos. Los colores de resultado (Apto, No apto…) son fijos y no cambian.",
+      "coloresDesc": "Mientras nadie los pinte a mano, el color de marca y el de acento son los de la empresa (Imagen y marca) y cambian con ellos. Los colores de resultado (Apto, No apto…) son fijos y no cambian.",
       "color": {
         "marca": "Color de marca",
         "marcaHint": "Títulos, bandas y filetes.",
@@ -10554,7 +10554,12 @@
       "muestra": "Así se verá",
       "muestraTitulo": "Informe de revisión de sistemas anticaídas",
       "muestraSubtitulo": "Revisión periódica anual · Campaña 2026",
-      "muestraTexto": "Industrias Lácteas Montañesas, S.A. · Planta de envasado Camargo. Se han revisado 48 elementos, de los cuales 45 son aptos."
+      "muestraTexto": "Industrias Lácteas Montañesas, S.A. · Planta de envasado Camargo. Se han revisado 48 elementos, de los cuales 45 son aptos.",
+      "sigueEmpresa": "Siguen los colores de la empresa",
+      "sigueEmpresaHint": "Si la empresa cambia su color principal o el de acento en Imagen y marca, esta plantilla cambia con ellos. Los informes ya emitidos no cambian.",
+      "pintados": "Colores pintados a mano",
+      "pintadosHint": "No cambian aunque la empresa cambie los suyos.",
+      "restablecerEmpresa": "Volver a los de la empresa"
     },
     "firmae": {
       "titulo": "Firma electrónica",

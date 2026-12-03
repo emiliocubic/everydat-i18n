@@ -9168,7 +9168,7 @@
       "fuente_titulos": "Titres",
       "fuente_textos": "Textes",
       "colores": "Couleurs principales",
-      "coloresDesc": "Les couleurs de résultat (Apte, Non apte…) sont fixes et ne changent pas.",
+      "coloresDesc": "Tant que personne ne les peint à la main, la couleur de marque et la couleur d'accent sont celles de l'entreprise (Image et marque) et changent avec elles. Les couleurs de résultat (Apte, Non apte…) sont fixes et ne changent pas.",
       "color": {
         "marca": "Couleur de marque",
         "marcaHint": "Titres, bandeaux et filets.",
@@ -9188,7 +9188,12 @@
       "muestra": "Voici le rendu",
       "muestraTitulo": "Rapport de vérification des systèmes antichute",
       "muestraSubtitulo": "Vérification périodique annuelle · Campagne 2026",
-      "muestraTexto": "Industrias Lácteas Montañesas, S.A. · Usine de conditionnement de Camargo. 48 éléments ont été vérifiés, dont 45 sont aptes."
+      "muestraTexto": "Industrias Lácteas Montañesas, S.A. · Usine de conditionnement de Camargo. 48 éléments ont été vérifiés, dont 45 sont aptes.",
+      "sigueEmpresa": "Suivent les couleurs de l'entreprise",
+      "sigueEmpresaHint": "Si l'entreprise change sa couleur principale ou sa couleur d'accent dans Image et marque, ce modèle change avec elles. Les rapports déjà émis ne changent pas.",
+      "pintados": "Couleurs peintes à la main",
+      "pintadosHint": "Elles ne changent pas même si l'entreprise change les siennes.",
+      "restablecerEmpresa": "Revenir à celles de l'entreprise"
     },
     "firmae": {
       "titulo": "Signature électronique",

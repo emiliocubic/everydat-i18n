@@ -10534,7 +10534,7 @@
       "fuente_titulos": "Titles",
       "fuente_textos": "Texts",
       "colores": "Main colours",
-      "coloresDesc": "A new template starts with the company's main and accent colours (Image and brand), and «Reset» goes back to them. Result colours (Passed, Failed…) are fixed and do not change.",
+      "coloresDesc": "Until someone paints them by hand, the brand and accent colours are the company's (Image and brand) and change with them. Result colours (Passed, Failed…) are fixed and do not change.",
       "color": {
         "marca": "Brand colour",
         "marcaHint": "Titles, bands and rules.",
@@ -10554,7 +10554,12 @@
       "muestra": "This is how it will look",
       "muestraTitulo": "Fall protection systems inspection report",
       "muestraSubtitulo": "Annual periodic inspection · 2026 campaign",
-      "muestraTexto": "Industrias Lácteas Montañesas, S.A. · Camargo packaging plant. 48 items have been inspected, 45 of which passed."
+      "muestraTexto": "Industrias Lácteas Montañesas, S.A. · Camargo packaging plant. 48 items have been inspected, 45 of which passed.",
+      "sigueEmpresa": "Following the company's colours",
+      "sigueEmpresaHint": "If the company changes its main or accent colour in Image and brand, this template changes with them. Reports already issued do not change.",
+      "pintados": "Colours painted by hand",
+      "pintadosHint": "They do not change even if the company changes its own.",
+      "restablecerEmpresa": "Back to the company's"
     },
     "firmae": {
       "titulo": "Electronic signature",
