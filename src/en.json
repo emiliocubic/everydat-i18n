@@ -12128,6 +12128,47 @@
     "vacia": {
       "titulo": "The recycle bin is empty",
       "hint": "Deleted items come here and can be restored until they are permanently deleted, once the retention period is over."
+    },
+    "retenido": {
+      "titulo": "Held",
+      "hint": "Its period is over, but it is not deleted while what holds it remains: checked again every night",
+      "motivos": {
+        "revisiones": "has live inspections",
+        "en_revisiones": "used by live inspections",
+        "actuaciones": "has a live action, such as a repair",
+        "veredicto": "a piece of equipment's status comes from it",
+        "equipos": "has live equipment",
+        "en_equipos": "used by live equipment",
+        "arbol": "has live folders in its tree",
+        "emplazamientos": "has live sites",
+        "informe": "included in a report",
+        "informes": "has reports",
+        "pdf_emitido": "has the PDF of an issued report",
+        "carpetas": "has live document folders",
+        "documentos": "has live documents",
+        "parte": "included in a work order",
+        "propuesta": "appears in a proposal",
+        "proyecto": "appears in a project",
+        "planificador": "appears in the planner",
+        "acreditacion": "used by an accreditation",
+        "catalogo": "used by the catalogue",
+        "configuracion": "used by the configuration",
+        "fusion": "another record was merged into it",
+        "contacto_en_papelera": "has a contact in the recycle bin that has not been deleted yet",
+        "cuenta_activa": "its user account is active",
+        "con_otro": "deleted together with what it was removed with",
+        "sin_vencer": "what was removed with it has not reached the period yet",
+        "nunca_pdf": "the PDF of an issued report: never deleted",
+        "nunca_carpeta": "an installation folder: never deleted",
+        "nunca_acreditacion": "went into a report: never deleted",
+        "otro": "something live depends on it"
+      }
+    },
+    "eliminado": {
+      "cliente": "(client deleted)",
+      "contacto": "(contact deleted)",
+      "emplazamiento": "(site deleted)",
+      "equipo": "(equipment deleted)"
     }
   },
   "licencia": {

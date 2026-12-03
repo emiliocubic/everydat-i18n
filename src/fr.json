@@ -10386,6 +10386,47 @@
     "vacia": {
       "titulo": "La corbeille est vide",
       "hint": "Les éléments supprimés arrivent ici et peuvent être restaurés jusqu’à leur suppression définitive, une fois le délai écoulé."
+    },
+    "retenido": {
+      "titulo": "Retenu",
+      "hint": "Son délai est passé, mais il n'est pas supprimé tant que ce qui le retient demeure : revérifié chaque nuit",
+      "motivos": {
+        "revisiones": "a des inspections actives",
+        "en_revisiones": "utilisé par des inspections actives",
+        "actuaciones": "a une intervention active, comme une réparation",
+        "veredicto": "l'état d'un équipement en dépend",
+        "equipos": "a des équipements actifs",
+        "en_equipos": "utilisé par des équipements actifs",
+        "arbol": "a des dossiers actifs dans son arborescence",
+        "emplazamientos": "a des sites actifs",
+        "informe": "figure dans un rapport",
+        "informes": "a des rapports",
+        "pdf_emitido": "a le PDF d'un rapport émis",
+        "carpetas": "a des dossiers de documents actifs",
+        "documentos": "a des documents actifs",
+        "parte": "figure dans un bon de travail",
+        "propuesta": "figure dans une proposition",
+        "proyecto": "figure dans un projet",
+        "planificador": "figure dans le planificateur",
+        "acreditacion": "utilisé par une habilitation",
+        "catalogo": "utilisé par le catalogue",
+        "configuracion": "utilisé par la configuration",
+        "fusion": "un autre a été fusionné avec lui",
+        "contacto_en_papelera": "a un contact dans la corbeille pas encore supprimé",
+        "cuenta_activa": "son compte utilisateur est actif",
+        "con_otro": "supprimé avec ce avec quoi il a été éliminé",
+        "sin_vencer": "ce qui a été éliminé avec lui n'a pas encore atteint le délai",
+        "nunca_pdf": "le PDF d'un rapport émis : jamais supprimé",
+        "nunca_carpeta": "un dossier de l'installation : jamais supprimé",
+        "nunca_acreditacion": "est allé dans un rapport : jamais supprimé",
+        "otro": "quelque chose d'actif en dépend"
+      }
+    },
+    "eliminado": {
+      "cliente": "(client supprimé)",
+      "contacto": "(contact supprimé)",
+      "emplazamiento": "(site supprimé)",
+      "equipo": "(équipement supprimé)"
     }
   },
   "licencia": {

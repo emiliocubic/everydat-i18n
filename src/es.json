@@ -12128,6 +12128,47 @@
     "vacia": {
       "titulo": "La papelera está vacía",
       "hint": "Lo que se elimina viene aquí y se puede recuperar hasta que se borra de verdad, pasado el plazo."
+    },
+    "retenido": {
+      "titulo": "Retenido",
+      "hint": "Ya pasó su plazo, pero no se borra mientras siga lo que lo retiene: se vuelve a mirar cada noche",
+      "motivos": {
+        "revisiones": "tiene revisiones vivas",
+        "en_revisiones": "lo usan revisiones vivas",
+        "actuaciones": "tiene una actuación viva, como una reparación",
+        "veredicto": "de ella sale el estado de un equipo",
+        "equipos": "tiene equipos vivos",
+        "en_equipos": "lo usan equipos vivos",
+        "arbol": "tiene carpetas vivas en su árbol",
+        "emplazamientos": "tiene emplazamientos vivos",
+        "informe": "va en un informe",
+        "informes": "tiene informes",
+        "pdf_emitido": "tiene el PDF de un informe emitido",
+        "carpetas": "tiene carpetas de documentos vivas",
+        "documentos": "tiene documentos vivos",
+        "parte": "va en un parte de trabajo",
+        "propuesta": "aparece en una propuesta",
+        "proyecto": "aparece en un proyecto",
+        "planificador": "aparece en el planificador",
+        "acreditacion": "lo usa una acreditación",
+        "catalogo": "lo usa el catálogo",
+        "configuracion": "lo usa la configuración",
+        "fusion": "otro se fusionó en él",
+        "contacto_en_papelera": "tiene un contacto en la papelera que aún no se ha borrado",
+        "cuenta_activa": "su cuenta de usuario está activa",
+        "con_otro": "se borra con aquello con lo que se eliminó",
+        "sin_vencer": "lo que se eliminó con él aún no ha cumplido el plazo",
+        "nunca_pdf": "es el PDF de un informe emitido: no se borra nunca",
+        "nunca_carpeta": "es una carpeta de la instalación: no se borra nunca",
+        "nunca_acreditacion": "fue en un informe: no se borra nunca",
+        "otro": "algo vivo depende de ello"
+      }
+    },
+    "eliminado": {
+      "cliente": "(cliente eliminado)",
+      "contacto": "(contacto eliminado)",
+      "emplazamiento": "(emplazamiento eliminado)",
+      "equipo": "(equipo eliminado)"
     }
   },
   "licencia": {
