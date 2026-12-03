@@ -1765,7 +1765,11 @@
       },
       "planificador": {
         "sale": "Sale en el planificador",
-        "saleAyuda": "Desmárcala para quien no va a campo."
+        "saleAyuda": "Desmárcala para quien no va a campo.",
+        "pideTotal": "Pide alcance total: el plan es de toda la empresa.",
+        "sinTotal": "Con este alcance, Planificación va sin el planificador: planificar pide alcance total, porque el plan es de toda la empresa.",
+        "confirmarAcotar": "¿Acotar el alcance de {{nombre}}? Pierde el planificador: planificar pide alcance total, porque el plan es de toda la empresa.",
+        "acotar": "Acotar"
       },
       "enlace": {
         "mandar": "Mandarle un correo para que ponga su contraseña",

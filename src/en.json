@@ -1894,7 +1894,11 @@
       },
       "planificador": {
         "sale": "Shown in the planner",
-        "saleAyuda": "Untick it for people who don't do field work."
+        "saleAyuda": "Untick it for people who don't do field work.",
+        "pideTotal": "Requires full scope: the plan covers the whole company.",
+        "sinTotal": "With this scope, Planning comes without the planner: planning requires full scope, because the plan covers the whole company.",
+        "confirmarAcotar": "Limit {{nombre}}'s scope? They lose the planner: planning requires full scope, because the plan covers the whole company.",
+        "acotar": "Limit"
       },
       "enlace": {
         "mandar": "Send them an email to set their password",

@@ -1752,7 +1752,11 @@
       },
       "planificador": {
         "sale": "Apparaît dans le planificateur",
-        "saleAyuda": "Décochez-la pour les personnes qui ne vont pas sur le terrain."
+        "saleAyuda": "Décochez-la pour les personnes qui ne vont pas sur le terrain.",
+        "pideTotal": "Demande une portée totale : le plan couvre toute l’entreprise.",
+        "sinTotal": "Avec cette portée, Planification n’inclut pas le planificateur : planifier demande une portée totale, car le plan couvre toute l’entreprise.",
+        "confirmarAcotar": "Limiter la portée de {{nombre}} ? Il perd le planificateur : planifier demande une portée totale, car le plan couvre toute l’entreprise.",
+        "acotar": "Limiter"
       },
       "enlace": {
         "mandar": "Lui envoyer un e-mail pour définir son mot de passe",
