@@ -8280,7 +8280,7 @@
       "sin_certificar": "Inspection non certifiée : {{equipo}}.",
       "equipo_trasladado": "L'équipement n'est plus sur ce site : {{equipo}}.",
       "no_apto_sin_foto": "Non conforme sans photo : {{equipo}}.",
-      "campo_vacio": "Un champ obligatoire est vide.",
+      "campo_vacio": "Un champ obligatoire manque : {{campo}}.",
       "texto_sin_idioma": "Un texte du modèle n'est pas dans la langue du rapport.",
       "sin_sello": "La signature a été demandée, mais aucun cachet n'est configuré : il sera émis sans signature.",
       "sin_imagen_sello": "Le certificat porte le tampon de l'entreprise, mais il n'y a pas d'image du tampon dans Paramètres › Marque : l'emplacement restera vide.",
@@ -8298,7 +8298,9 @@
     },
     "emitir": {
       "fecha": "Date d'émission",
-      "fechaHint": "Celle qui est imprimée. Elle ne peut être ni postérieure à aujourd'hui ni antérieure à la dernière vérification du rapport."
+      "fechaHint": "Celle qui est imprimée. Elle ne peut être ni postérieure à aujourd'hui ni antérieure à la dernière vérification du rapport.",
+      "bloqueos": "Il ne peut pas être émis ainsi :",
+      "bloqueosHint": "Corrigez-le et le bouton Émettre s'activera. Les champs obligatoires se remplissent dans Données et émission."
     },
     "proyecto": {
       "fuente": "Source des données",

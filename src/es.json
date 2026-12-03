@@ -9593,14 +9593,16 @@
       "firmante": "Firmante",
       "firmanteHint": "Su firma y su nombre salen en el certificado. Solo se ofrece a quien puede emitir informes.",
       "fechaHint": "La que sale impresa. No puede ser posterior a hoy ni anterior a la última revisión que lleva el informe.",
-      "errorComprobacion": "No se ha podido hacer la comprobación previa: {{error}}"
+      "errorComprobacion": "No se ha podido hacer la comprobación previa: {{error}}",
+      "bloqueos": "Así no se puede emitir:",
+      "bloqueosHint": "Corrígelo y el botón Emitir se activará. Los campos obligatorios se rellenan en Datos y emisión."
     },
     "avisos": {
       "sin_contenido": "El informe no lleva ninguna revisión ni ningún equipo.",
       "sin_certificar": "Revisión sin certificar: {{equipo}}.",
       "equipo_trasladado": "El equipo ya no está en este emplazamiento: {{equipo}}.",
       "no_apto_sin_foto": "No apto sin foto: {{equipo}}.",
-      "campo_vacio": "Hay un campo obligatorio vacío.",
+      "campo_vacio": "Falta un campo obligatorio: {{campo}}.",
       "texto_sin_idioma": "Un texto de la plantilla no está en el idioma del informe.",
       "sin_sello": "Se pidió firmar, pero no hay sello configurado: saldrá sin firma.",
       "sin_imagen_sello": "El certificado lleva el sello de la empresa, pero no hay imagen del sello en Parámetros › Marca: saldrá el hueco vacío.",

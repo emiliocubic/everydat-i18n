@@ -9593,14 +9593,16 @@
       "firmante": "Signatory",
       "firmanteHint": "Their signature and name appear on the certificate. Only people who can issue reports are offered.",
       "fechaHint": "The one printed on the report. It cannot be later than today or earlier than the latest inspection in the report.",
-      "errorComprobacion": "The pre-issue check failed: {{error}}"
+      "errorComprobacion": "The pre-issue check failed: {{error}}",
+      "bloqueos": "It cannot be issued like this:",
+      "bloqueosHint": "Fix it and the Issue button will be enabled. Required fields are filled in under Data and issuing."
     },
     "avisos": {
       "sin_contenido": "The report has no inspection and no equipment.",
       "sin_certificar": "Inspection not certified: {{equipo}}.",
       "equipo_trasladado": "The equipment is no longer at this site: {{equipo}}.",
       "no_apto_sin_foto": "Failed item without photo: {{equipo}}.",
-      "campo_vacio": "A mandatory field is empty.",
+      "campo_vacio": "A required field is missing: {{campo}}.",
       "texto_sin_idioma": "A template text is not in the report's language.",
       "sin_sello": "Signing was requested but no seal is set up: it will be issued unsigned.",
       "sin_imagen_sello": "The certificate carries the company stamp, but there is no stamp image in Settings › Brand: the space will be left blank.",
