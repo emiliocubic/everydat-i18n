@@ -5481,7 +5481,10 @@
           "enviar_propuesta_other": "Enviar la versión {{numero}} de la propuesta {{propuesta}} a {{count}} contactos",
           "enviar_parte_one": "Enviar el parte {{parte}} a {{count}} contacto",
           "enviar_parte_other": "Enviar el parte {{parte}} a {{count}} contactos",
-          "cambiar_uso_checklists": "Cambiar si se trabaja con checklists de serie"
+          "cambiar_uso_checklists": "Cambiar si se trabaja con checklists de serie",
+          "marcar_informe_entregado": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía (nota: {{nota}})",
+          "marcar_informe_entregado_sinNota": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía",
+          "desmarcar_informe_entregado": "Quitar la marca «entregada por otra vía» de la versión {{numero}} del informe {{informe}}"
         },
         "persona": "Es {{nombre}} ({{email}})",
         "pasaAClientes": "Hoy no ve ningún cliente: pasará a ver los que se le asignen.",

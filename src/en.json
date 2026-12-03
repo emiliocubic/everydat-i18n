@@ -5481,7 +5481,10 @@
           "enviar_propuesta_other": "Send version {{numero}} of proposal {{propuesta}} to {{count}} contacts",
           "enviar_parte_one": "Send work report {{parte}} to {{count}} contact",
           "enviar_parte_other": "Send work report {{parte}} to {{count}} contacts",
-          "cambiar_uso_checklists": "Change whether checklists are used by default"
+          "cambiar_uso_checklists": "Change whether checklists are used by default",
+          "marcar_informe_entregado": "Mark version {{numero}} of report {{informe}} as delivered by other means (note: {{nota}})",
+          "marcar_informe_entregado_sinNota": "Mark version {{numero}} of report {{informe}} as delivered by other means",
+          "desmarcar_informe_entregado": "Remove the “delivered by other means” mark from version {{numero}} of report {{informe}}"
         },
         "persona": "This is {{nombre}} ({{email}})",
         "pasaAClientes": "They see no clients today: they will start seeing the ones assigned to them.",
