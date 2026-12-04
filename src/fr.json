@@ -1105,8 +1105,8 @@
       "sinNormas": "Aucune norme.",
       "sinOrigen": "Aucune référence de catalogue : rien à résoudre.",
       "origen": {
-        "referencia": "Définies sur sa référence de catalogue.",
-        "modelo": "Héritées de son modèle : la référence n'en a pas en propre.",
+        "referencia": "Celles de son modèle plus celles qu’ajoute sa référence de catalogue.",
+        "modelo": "Héritées de son modèle : la référence n’en ajoute aucune.",
         "tipo": "Héritée de son type : ni la référence ni le modèle n’ont de normes propres.",
         "elemento": "Normes propres à cet équipement."
       },
@@ -2926,7 +2926,8 @@
           "confirmDelete": "Supprimer la référence « {{nombre}} » ?",
           "descatalogadaHint": "Déréférencée par le fabricant : elle reste visible, car son parc est toujours en service et doit être vérifié.",
           "normasHeredadas": "Hérite des normes du modèle ou, s’il n’en a pas, de son type :",
-          "normasPropias": "Normes propres à cette référence : elles remplacent celles du modèle.",
+          "normasPropias": "Celles du modèle, auxquelles cette référence ajoute les siennes :",
+          "normasPropiasSinModelo": "Normes propres à cette référence : comme le modèle n’en a aucune, celles de son type ne s’appliquent plus.",
           "normaHeredadaTitle": "Héritée du modèle ou de son type",
           "fijadoOn": "Valeur figée : la création d'équipement ne peut pas la modifier",
           "fijadoOff": "Valeur proposée : la création d'équipement peut la modifier",

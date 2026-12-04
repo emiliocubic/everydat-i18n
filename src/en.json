@@ -1196,8 +1196,8 @@
       "sinNormas": "No standards.",
       "sinOrigen": "No catalogue reference: there are no standards to resolve.",
       "origen": {
-        "referencia": "Set on its catalogue reference.",
-        "modelo": "Inherited from its model: the reference has none of its own.",
+        "referencia": "Those of its model plus the ones its catalogue reference adds.",
+        "modelo": "Inherited from its model: the reference adds none.",
         "tipo": "Inherited from its type: neither the reference nor the model has its own standards.",
         "elemento": "This item's own standards."
       },
@@ -3087,7 +3087,8 @@
           "confirmDelete": "Delete reference “{{nombre}}”?",
           "descatalogadaHint": "Discontinued by the manufacturer: it stays visible, because its fleet is still in use and must be inspected.",
           "normasHeredadas": "Inherits the standards of the model or, if it has none, of its type:",
-          "normasPropias": "Standards specific to this reference: they override the model's.",
+          "normasPropias": "The model's standards, to which this reference adds its own:",
+          "normasPropiasSinModelo": "Standards specific to this reference: as the model has none, its type's no longer apply.",
           "normaHeredadaTitle": "Inherited from the model or its type",
           "fijadoOn": "Fixed value: item registration cannot change it",
           "fijadoOff": "Suggested value: item registration can change it",

@@ -1067,8 +1067,8 @@
       "sinNormas": "Sin normas.",
       "sinOrigen": "Sin referencia de catálogo: no hay normativa que resolver.",
       "origen": {
-        "referencia": "Definida en su referencia de catálogo.",
-        "modelo": "Heredada de su modelo: la referencia no tiene normas propias.",
+        "referencia": "Las de su modelo más las que añade su referencia de catálogo.",
+        "modelo": "Heredada de su modelo: la referencia no añade ninguna.",
         "tipo": "Heredada de su tipo: ni la referencia ni el modelo tienen normas propias.",
         "elemento": "Normativa propia de este elemento."
       },
@@ -3087,7 +3087,8 @@
           "confirmDelete": "¿Eliminar la referencia «{{nombre}}»?",
           "descatalogadaHint": "Descatalogada por el fabricante: sigue a la vista, porque su parque continúa en uso y hay que revisarlo.",
           "normasHeredadas": "Hereda la normativa del modelo o, si el modelo no tiene, la de su tipo:",
-          "normasPropias": "Normativa propia de esta referencia: sustituye a la del modelo.",
+          "normasPropias": "Las del modelo, a las que esta referencia suma las suyas:",
+          "normasPropiasSinModelo": "Normativa propia de esta referencia: como el modelo no tiene ninguna, ya no le valen las de su tipo.",
           "normaHeredadaTitle": "Heredada del modelo o de su tipo",
           "fijadoOn": "Valor fijado: el alta de elemento no lo puede cambiar",
           "fijadoOff": "Valor propuesto: el alta de elemento lo puede cambiar",
