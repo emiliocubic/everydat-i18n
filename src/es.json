@@ -470,7 +470,8 @@
         "appCliente": "APP de cliente",
         "recibirNotif": "Recibir notificaciones",
         "alertaCliente": "Alerta del cliente",
-        "cargo": "Cargo"
+        "cargo": "Cargo",
+        "idioma": "Idioma"
       },
       "app": {
         "off": "Sin portal",
@@ -578,6 +579,14 @@
       "accesos": {
         "nivel": {
           "lectura": "Lectura"
+        }
+      },
+      "idioma": {
+        "empresa": "Como la empresa ({{idioma}})",
+        "nombres": {
+          "es": "Español",
+          "en": "Inglés",
+          "fr": "Francés"
         }
       }
     },
@@ -827,7 +836,8 @@
       "errorGuardar": "Error al guardar",
       "enlaceTrasGuardar": "Se podrá mandar cuando la ficha esté guardada con la cuenta del portal",
       "enlaceError": "No se ha podido mandar",
-      "contrasenaPorEnlace": "Nadie le pone la contraseña: al darle la cuenta le llega este enlace para que la ponga, y desde aquí se le vuelve a mandar."
+      "contrasenaPorEnlace": "Nadie le pone la contraseña: al darle la cuenta le llega este enlace para que la ponga, y desde aquí se le vuelve a mandar.",
+      "creadoIncompleto": "El contacto ya está creado, pero no se ha guardado todo lo marcado en «Clientes asociados»: {{detalle}} Revisa lo que ha quedado y vuelve a guardar."
     },
     "eliminar": {
       "accion": "Eliminar contacto",

@@ -586,7 +586,8 @@
         "descuento": "Remise client",
         "appCliente": "App client",
         "recibirNotif": "Recevoir les notifications",
-        "alertaCliente": "Alerte client"
+        "alertaCliente": "Alerte client",
+        "idioma": "Langue"
       },
       "app": {
         "off": "Sans portail",
@@ -694,6 +695,14 @@
       "accesos": {
         "nivel": {
           "lectura": "Lecture"
+        }
+      },
+      "idioma": {
+        "empresa": "Comme l’entreprise ({{idioma}})",
+        "nombres": {
+          "es": "Espagnol",
+          "en": "Anglais",
+          "fr": "Français"
         }
       }
     },
@@ -884,7 +893,8 @@
       "errorGuardar": "Impossible d’enregistrer",
       "enlaceTrasGuardar": "Pourra être envoyé une fois la fiche enregistrée avec le compte du portail",
       "enlaceError": "Impossible de l’envoyer",
-      "contrasenaPorEnlace": "Personne ne définit son mot de passe : en lui donnant le compte, il reçoit ce lien pour le définir, et vous pouvez le lui renvoyer d'ici."
+      "contrasenaPorEnlace": "Personne ne définit son mot de passe : en lui donnant le compte, il reçoit ce lien pour le définir, et vous pouvez le lui renvoyer d'ici.",
+      "creadoIncompleto": "Le contact est créé, mais tout ce qui était coché dans «Clients associés» n’a pas été enregistré : {{detalle}} Vérifiez ce qui reste et enregistrez à nouveau."
     },
     "eliminar": {
       "accion": "Supprimer le contact",

@@ -599,7 +599,8 @@
         "appCliente": "Client app",
         "recibirNotif": "Receive notifications",
         "alertaCliente": "Client alert",
-        "cargo": "Role"
+        "cargo": "Role",
+        "idioma": "Language"
       },
       "app": {
         "off": "No portal",
@@ -707,6 +708,14 @@
       "accesos": {
         "nivel": {
           "lectura": "Read"
+        }
+      },
+      "idioma": {
+        "empresa": "Same as the company ({{idioma}})",
+        "nombres": {
+          "es": "Spanish",
+          "en": "English",
+          "fr": "French"
         }
       }
     },
@@ -956,7 +965,8 @@
       "errorGuardar": "Could not save",
       "enlaceTrasGuardar": "Can be sent once the record is saved with the portal account",
       "enlaceError": "Could not be sent",
-      "contrasenaPorEnlace": "Nobody sets their password: when given the account they receive this link to set it, and you can send it again from here."
+      "contrasenaPorEnlace": "Nobody sets their password: when given the account they receive this link to set it, and you can send it again from here.",
+      "creadoIncompleto": "The contact has been created, but not everything ticked under «Associated clients» was saved: {{detalle}} Check what is there and save again."
     },
     "eliminar": {
       "accion": "Delete contact",
