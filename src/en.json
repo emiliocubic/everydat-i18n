@@ -2986,7 +2986,8 @@
         "sinDocs": "Manufacturer documents (PDFs) are not imported yet in this trial.",
         "iaFuente": "Data located with AI assistance. Confirm the source before importing:",
         "iaWeb": "manufacturer's website",
-        "importBtn": "Import into catalogue"
+        "importBtn": "Import into catalogue",
+        "normasSinCatalogo": "The catalogue doesn't have {{normas}}: they won't be copied on import."
       },
       "title": "Models",
       "ficha": {
@@ -3143,7 +3144,8 @@
           "fichaFabricante": "Manufacturer datasheet",
           "sinEnlace": "No link",
           "normas": "Standards",
-          "normasHint": "With none selected, the model inherits those of its type."
+          "normasHint": "With none selected, the model inherits those of its type.",
+          "delRepositorio": "It comes from the sector repository. If something is wrong, ask Cubic to fix it."
         },
         "docs": {
           "title": "Documentation",

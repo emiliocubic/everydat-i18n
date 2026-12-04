@@ -2825,7 +2825,8 @@
         "sinDocs": "Les documents du fabricant (PDF) ne sont pas encore importés dans cet essai.",
         "iaFuente": "Données localisées avec l'aide de l'IA. Confirmez la source avant d'importer :",
         "iaWeb": "site du fabricant",
-        "importBtn": "Importer dans le catalogue"
+        "importBtn": "Importer dans le catalogue",
+        "normasSinCatalogo": "Le catalogue n'a pas {{normas}} : elles ne seront pas copiées à l'import."
       },
       "title": "Modèles",
       "ficha": {
@@ -2982,7 +2983,8 @@
           "fichaFabricante": "Fiche du fabricant",
           "sinEnlace": "Aucun lien",
           "normas": "Normes",
-          "normasHint": "Si aucune n’est sélectionnée, le modèle hérite de celles de son type."
+          "normasHint": "Si aucune n’est sélectionnée, le modèle hérite de celles de son type.",
+          "delRepositorio": "Il vient du référentiel sectoriel. Si quelque chose est incorrect, demandez-le à Cubic."
         },
         "docs": {
           "title": "Documentation",
