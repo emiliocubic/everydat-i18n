@@ -9070,7 +9070,8 @@
       "bloque_cambiado": "Block changed",
       "licencia_recibida": "Licence received from the hub",
       "clientes_updated": "Group clients changed",
-      "usuarios_updated": "Group users changed"
+      "usuarios_updated": "Group users changed",
+      "acreditaciones_descargadas": "Accreditations downloaded as ZIP"
     },
     "via": "via {{nombre}}"
   },

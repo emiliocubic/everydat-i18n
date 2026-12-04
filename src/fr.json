@@ -8099,7 +8099,8 @@
       "bloque_cambiado": "Changement de bloc",
       "licencia_recibida": "Licence reçue de la centrale",
       "clientes_updated": "Clients du groupe modifiés",
-      "usuarios_updated": "Utilisateurs du groupe modifiés"
+      "usuarios_updated": "Utilisateurs du groupe modifiés",
+      "acreditaciones_descargadas": "Accréditations téléchargées en ZIP"
     },
     "via": "via {{nombre}}"
   },
