@@ -2993,9 +2993,9 @@
         "normasTitle": "Model standards",
         "referenciasTitle": "References to import ({{n}})",
         "monoSku": "Single-reference model: a mirror reference with the same data will be created.",
-        "docsPendientes_one": "The manufacturer publishes 1 document for this model. PDFs are not imported yet (asset delivery pending).",
-        "docsPendientes_other": "The manufacturer publishes {{count}} documents for this model. PDFs are not imported yet (asset delivery pending).",
-        "sinDocs": "Manufacturer documents (PDFs) are not imported yet in this trial.",
+        "docsPendientes_one": "The manufacturer publishes 1 document for this model. When you import it, the document goes into its record.",
+        "docsPendientes_other": "The manufacturer publishes {{count}} documents for this model. When you import it, they go into its record.",
+        "sinDocs": "The manufacturer publishes no documents for this model.",
         "iaFuente": "Data located with AI assistance. Confirm the source before importing:",
         "iaWeb": "manufacturer's website",
         "importBtn": "Import into catalogue",
@@ -3178,6 +3178,9 @@
           "enlazados": "{{n}} manufacturer documents linked.",
           "descargar": "Download",
           "enlaceFabricante": "Open on the manufacturer's site",
+          "ver": "View",
+          "abriendo": "Opening the document…",
+          "delRepositorio": "Manufacturer documents come from the sector repository: their class and the references they apply to are not changed here. If something is wrong, ask Cubic to fix it.",
           "confirmDelete": "Remove “{{nombre}}” from the record?",
           "faltan": "Essential documents missing: {{tipos}}.",
           "aplicaA": "Applies to {{ref}}",
@@ -9731,6 +9734,7 @@
       "enviadoHint": "When the last accepted email with any of its versions went out, through the Mail Center, or when it was marked as delivered by other means.",
       "verPdf": "View the PDF",
       "abriendo": "Opening the PDF…",
+      "delRepositorio": "Manufacturer documents come from the sector repository: their class and the references they apply to are not changed here. If something is wrong, ask Cubic to fix it.",
       "todosTipos": "All report types"
     },
     "emision": {
@@ -12195,7 +12199,8 @@
       "familia": "Family",
       "norma": "Standard",
       "campo": "Field",
-      "checklist": "Checklist"
+      "checklist": "Checklist",
+      "informe": "Report"
     },
     "conPadre": {
       "titulo": "Restore both",
@@ -12238,7 +12243,8 @@
         "nunca_pdf": "the PDF of an issued report: never deleted",
         "nunca_carpeta": "an installation folder: never deleted",
         "nunca_acreditacion": "went into a report: never deleted",
-        "otro": "something live depends on it"
+        "otro": "something live depends on it",
+        "nunca_informe": "a report that was issued: never deleted"
       }
     },
     "eliminado": {

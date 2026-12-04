@@ -2993,9 +2993,9 @@
         "normasTitle": "Normas del modelo",
         "referenciasTitle": "Referencias que se importarán ({{n}})",
         "monoSku": "Modelo de referencia única: se creará una referencia espejo con sus mismos datos.",
-        "docsPendientes_one": "El fabricante publica 1 documento para este modelo. Los PDFs aún no se importan (entrega de assets pendiente).",
-        "docsPendientes_other": "El fabricante publica {{count}} documentos para este modelo. Los PDFs aún no se importan (entrega de assets pendiente).",
-        "sinDocs": "Los documentos del fabricante (PDFs) aún no se importan en esta prueba.",
+        "docsPendientes_one": "El fabricante publica 1 documento para este modelo. Al importarlo, queda en su ficha.",
+        "docsPendientes_other": "El fabricante publica {{count}} documentos para este modelo. Al importarlo, quedan en su ficha.",
+        "sinDocs": "El fabricante no publica documentos para este modelo.",
         "iaFuente": "Datos localizados con ayuda de la IA. Confirma la fuente antes de importar:",
         "iaWeb": "web del fabricante",
         "importBtn": "Importar al catálogo",
@@ -3178,6 +3178,9 @@
           "enlazados": "{{n}} documentos del fabricante enlazados.",
           "descargar": "Descargar",
           "enlaceFabricante": "Abrir en la web del fabricante",
+          "ver": "Ver",
+          "abriendo": "Abriendo el documento…",
+          "delRepositorio": "Los documentos del fabricante vienen del repositorio sectorial: su clase y a qué referencias aplican no se cambian aquí. Si algo está mal, pídeselo a Cubic.",
           "confirmDelete": "¿Quitar «{{nombre}}» de la ficha?",
           "faltan": "Faltan documentos esenciales: {{tipos}}.",
           "aplicaA": "Aplica a {{ref}}",
@@ -9731,6 +9734,7 @@
       "enviadoHint": "Cuándo salió el último correo aceptado con alguna de sus versiones, por el Mail Center, o cuándo se marcó entregada por otra vía.",
       "verPdf": "Ver el PDF",
       "abriendo": "Abriendo el PDF…",
+      "delRepositorio": "Los documentos del fabricante vienen del repositorio sectorial: su clase y a qué referencias aplican no se cambian aquí. Si algo está mal, pídeselo a Cubic.",
       "todosTipos": "Todos los tipos de informe"
     },
     "emision": {
@@ -12195,7 +12199,8 @@
       "familia": "Familia",
       "norma": "Norma",
       "campo": "Campo",
-      "checklist": "Checklist"
+      "checklist": "Checklist",
+      "informe": "Informe"
     },
     "conPadre": {
       "titulo": "Recuperar los dos",
@@ -12238,7 +12243,8 @@
         "nunca_pdf": "es el PDF de un informe emitido: no se borra nunca",
         "nunca_carpeta": "es una carpeta de la instalación: no se borra nunca",
         "nunca_acreditacion": "fue en un informe: no se borra nunca",
-        "otro": "algo vivo depende de ello"
+        "otro": "algo vivo depende de ello",
+        "nunca_informe": "es un informe que se emitió: no se borra nunca"
       }
     },
     "eliminado": {
