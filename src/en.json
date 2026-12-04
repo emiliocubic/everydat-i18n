@@ -3131,7 +3131,13 @@
           },
           "bajaDefinitivaHint": "Obsolete reference, discontinued a long time ago. It is not offered for new registrations and its installed units should not remain in use",
           "soloBajaDefinitiva": "It comes from the sector repository: only its permanent withdrawal can be changed here. That is the company's decision, and updating from the repository doesn't remove it.",
-          "fueraRepositorio": "No longer in the repository since {{fecha}}. It stays as it was and its equipment loses nothing; if it comes back, it updates itself."
+          "fueraRepositorio": "No longer in the repository since {{fecha}}. It stays as it was and its equipment loses nothing; if it comes back, it updates itself.",
+          "fueraRepositorioMotivos": {
+            "descatalogado": "Reason: discontinued by the manufacturer.",
+            "sustituido": "Reason: the manufacturer replaced it with another one; both are kept.",
+            "retirado_por_error": "Reason: it was in the repository by mistake. It is no longer offered for new equipment; its equipment keeps it.",
+            "fabricante_sale": "Reason: the manufacturer has left the repository; what was already copied stays."
+          }
         },
         "caract": {
           "title": "Characterization",
@@ -3223,7 +3229,13 @@
         },
         "fueraRepositorio": {
           "titulo": "No longer in the repository since {{fecha}}",
-          "texto": "The sector repository has stopped serving it: it was withdrawn, or the manufacturer left the repository. It stays as it was and its equipment loses nothing; if it comes back, it updates itself."
+          "texto": "The sector repository has stopped serving it: it was withdrawn, or the manufacturer left the repository. It stays as it was and its equipment loses nothing; if it comes back, it updates itself.",
+          "motivos": {
+            "descatalogado": "The manufacturer discontinued it without a replacement. It stays as it was, marked as discontinued, and its equipment loses nothing.",
+            "sustituido": "The manufacturer replaced it with another one. Both are kept: this one still applies to the equipment that already uses it.",
+            "retirado_por_error": "It was in the repository by mistake (a duplicate or misplaced). Its references are no longer offered for new equipment, but it is kept for the equipment, inspections and reports that already use it.",
+            "fabricante_sale": "The manufacturer has left the repository. Nothing new of theirs comes in, and what was already copied stays, with its equipment untouched."
+          }
         }
       },
       "estructura": {

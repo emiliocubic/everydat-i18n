@@ -2969,7 +2969,13 @@
             "done": "Références unifiées."
           },
           "bajaDefinitivaHint": "Référence obsolète, arrêtée depuis longtemps. Elle n'est pas proposée pour les nouveaux enregistrements et son parc ne devrait plus être utilisé",
-          "soloBajaDefinitiva": "Elle vient du référentiel sectoriel : seul son retrait définitif se modifie ici. C'est une décision de l'entreprise, et la mise à jour depuis le référentiel ne le retire pas."
+          "soloBajaDefinitiva": "Elle vient du référentiel sectoriel : seul son retrait définitif se modifie ici. C'est une décision de l'entreprise, et la mise à jour depuis le référentiel ne le retire pas.",
+          "fueraRepositorioMotivos": {
+            "descatalogado": "Motif : retirée du catalogue par le fabricant.",
+            "sustituido": "Motif : le fabricant l'a remplacée par une autre ; les deux sont conservées.",
+            "retirado_por_error": "Motif : elle figurait dans le référentiel par erreur. Elle n'est plus proposée pour de nouveaux équipements ; ses équipements la conservent.",
+            "fabricante_sale": "Motif : le fabricant a quitté le référentiel ; ce qui a déjà été copié reste."
+          }
         },
         "caract": {
           "title": "Caractérisation",
@@ -3058,6 +3064,14 @@
           "validado": "Modèle validé",
           "referenciaChip": "En attente",
           "textoImportado": "Importé du référentiel par quelqu’un sans la capacité Catalogue. Il peut déjà être utilisé ; la personne qui a la capacité vérifie que le type est correct et le valide."
+        },
+        "fueraRepositorio": {
+          "motivos": {
+            "descatalogado": "Le fabricant l'a retiré de son catalogue sans le remplacer. Il reste tel quel, marqué comme retiré du catalogue, et ses équipements ne perdent rien.",
+            "sustituido": "Le fabricant l'a remplacé par un autre. Les deux sont conservés : celui-ci reste valable pour les équipements qui l'utilisent déjà.",
+            "retirado_por_error": "Il figurait dans le référentiel par erreur (doublon ou mal classé). Ses références ne sont plus proposées pour de nouveaux équipements, mais il est conservé pour les équipements, vérifications et rapports qui l'utilisent déjà.",
+            "fabricante_sale": "Le fabricant a quitté le référentiel. Rien de nouveau de sa part n'arrive, et ce qui a déjà été copié reste, avec ses équipements intacts."
+          }
         }
       },
       "estructura": {

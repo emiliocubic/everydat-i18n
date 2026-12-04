@@ -3131,7 +3131,13 @@
           },
           "bajaDefinitivaHint": "Referencia obsoleta, descatalogada hace mucho tiempo. No se ofrece para nuevas altas ni su parque puede seguir en uso",
           "soloBajaDefinitiva": "Viene del repositorio sectorial: de ella solo se cambia la baja definitiva, que es decisión de la empresa y ponerse al día no la quita.",
-          "fueraRepositorio": "Ya no está en el repositorio desde el {{fecha}}. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día sola."
+          "fueraRepositorio": "Ya no está en el repositorio desde el {{fecha}}. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día sola.",
+          "fueraRepositorioMotivos": {
+            "descatalogado": "Motivo: la ha descatalogado el fabricante.",
+            "sustituido": "Motivo: el fabricante la ha sustituido por otra; se guardan las dos.",
+            "retirado_por_error": "Motivo: estaba en el repositorio por error. Ya no se ofrece para altas nuevas; sus equipos la conservan.",
+            "fabricante_sale": "Motivo: el fabricante ha salido del repositorio; lo ya copiado se queda."
+          }
         },
         "caract": {
           "title": "Caracterización",
@@ -3223,7 +3229,13 @@
         },
         "fueraRepositorio": {
           "titulo": "Ya no está en el repositorio desde el {{fecha}}",
-          "texto": "El repositorio sectorial ha dejado de servirlo: lo ha retirado o el fabricante ha salido del repositorio. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día solo."
+          "texto": "El repositorio sectorial ha dejado de servirlo: lo ha retirado o el fabricante ha salido del repositorio. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día solo.",
+          "motivos": {
+            "descatalogado": "El fabricante lo ha descatalogado sin poner otro en su lugar. Se queda como estaba, marcado como descatalogado, y sus equipos no pierden nada.",
+            "sustituido": "El fabricante lo ha sustituido por otro. Se guardan los dos: este sigue valiendo para los equipos que ya lo usan.",
+            "retirado_por_error": "Estaba en el repositorio por error (duplicado o mal puesto). Sus referencias ya no se ofrecen para altas nuevas, pero se conserva para los equipos, revisiones e informes que ya lo usan.",
+            "fabricante_sale": "El fabricante ha salido del repositorio. No entra nada nuevo suyo y lo ya copiado se queda, con sus equipos intactos."
+          }
         }
       },
       "estructura": {
