@@ -9350,11 +9350,15 @@
       "vacia": "The bin is empty.",
       "carpeta": "Folder",
       "restaurar": "Restore",
-      "conQueSeFue": "went with {{que}}: it comes back when that is restored from its history bin",
+      "conQueSeFue": "went with {{que}}: it comes back when that is restored",
       "tipo": {
         "revision": "an inspection",
         "actuacion": "an action",
-        "otro": "what was deleted"
+        "otro": "what was deleted",
+        "cliente": "a client",
+        "emplazamiento": "a site",
+        "localizacion": "a tree folder",
+        "elemento": "a piece of equipment"
       },
       "buscar": "Search the bin…",
       "cols": {
@@ -9362,7 +9366,11 @@
         "fichero": "File name",
         "eliminado": "Deleted on",
         "tamano": "Size"
-      }
+      },
+      "eliminar": "Delete permanently",
+      "eliminarTitulo": "Delete «{{nombre}}» permanently?",
+      "eliminarTexto": "It is deleted now, with its file, and cannot be restored. It stays in the audit log.",
+      "eliminado": "Deleted permanently"
     },
     "repositorio": {
       "generales": "General documents",
@@ -9398,7 +9406,9 @@
     "elegir": {
       "anadir": "Add",
       "anadido": "Added"
-    }
+    },
+    "seVanConLoEliminado_one": "One document only belongs here: it goes to the bin with it and comes back if it is restored.",
+    "seVanConLoEliminado_other": "{{count}} documents only belong here: they go to the bin with it and come back if it is restored."
   },
   "informes": {
     "titulo": "Reports",
@@ -12252,7 +12262,8 @@
         "nunca_carpeta": "an installation folder: never deleted",
         "nunca_acreditacion": "went into a report: never deleted",
         "otro": "something live depends on it",
-        "nunca_informe": "a report that was issued: never deleted"
+        "nunca_informe": "a report that was issued: never deleted",
+        "documento_en_papelera": "has a document in the bin that has not been deleted yet"
       }
     },
     "eliminado": {

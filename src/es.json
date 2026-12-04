@@ -9350,11 +9350,15 @@
       "vacia": "La papelera está vacía.",
       "carpeta": "Carpeta",
       "restaurar": "Restaurar",
-      "conQueSeFue": "se fue con {{que}}: vuelve al recuperarla desde la papelera de su historial",
+      "conQueSeFue": "se fue con {{que}}: vuelve al recuperarlo",
       "tipo": {
         "revision": "una revisión",
         "actuacion": "una actuación",
-        "otro": "lo que se borró"
+        "otro": "lo que se borró",
+        "cliente": "un cliente",
+        "emplazamiento": "un emplazamiento",
+        "localizacion": "una carpeta del árbol",
+        "elemento": "un equipo"
       },
       "buscar": "Buscar en la papelera…",
       "cols": {
@@ -9362,7 +9366,11 @@
         "fichero": "Nombre de archivo",
         "eliminado": "Fecha de eliminación",
         "tamano": "Tamaño"
-      }
+      },
+      "eliminar": "Eliminar definitivamente",
+      "eliminarTitulo": "¿Eliminar «{{nombre}}» definitivamente?",
+      "eliminarTexto": "Se borra ya, con su fichero, y no se puede recuperar. Queda en la auditoría.",
+      "eliminado": "Eliminado definitivamente"
     },
     "repositorio": {
       "generales": "Documentos generales",
@@ -9398,7 +9406,9 @@
     "elegir": {
       "anadir": "Añadir",
       "anadido": "Añadido"
-    }
+    },
+    "seVanConLoEliminado_one": "Un documento solo cuelga de aquí: se va a la papelera con ello y vuelve si se recupera.",
+    "seVanConLoEliminado_other": "{{count}} documentos solo cuelgan de aquí: se van a la papelera con ello y vuelven si se recupera."
   },
   "informes": {
     "titulo": "Informes",
@@ -12252,7 +12262,8 @@
         "nunca_carpeta": "es una carpeta de la instalación: no se borra nunca",
         "nunca_acreditacion": "fue en un informe: no se borra nunca",
         "otro": "algo vivo depende de ello",
-        "nunca_informe": "es un informe que se emitió: no se borra nunca"
+        "nunca_informe": "es un informe que se emitió: no se borra nunca",
+        "documento_en_papelera": "tiene un documento en la papelera que aún no se ha borrado"
       }
     },
     "eliminado": {

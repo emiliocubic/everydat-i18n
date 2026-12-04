@@ -10018,11 +10018,15 @@
       "personal": "Personnel"
     },
     "papelera": {
-      "conQueSeFue": "parti avec {{que}} : il revient en le restaurant depuis la corbeille de son historique",
+      "conQueSeFue": "parti avec {{que}} : il revient quand on le restaure",
       "tipo": {
         "revision": "un contrôle",
         "actuacion": "une intervention",
-        "otro": "ce qui a été supprimé"
+        "otro": "ce qui a été supprimé",
+        "cliente": "un client",
+        "emplazamiento": "un site",
+        "localizacion": "un dossier de l'arborescence",
+        "elemento": "un équipement"
       },
       "buscar": "Rechercher dans la corbeille…",
       "cols": {
@@ -10030,7 +10034,11 @@
         "fichero": "Nom du fichier",
         "eliminado": "Date de suppression",
         "tamano": "Taille"
-      }
+      },
+      "eliminar": "Supprimer définitivement",
+      "eliminarTitulo": "Supprimer « {{nombre}} » définitivement ?",
+      "eliminarTexto": "Il est supprimé maintenant, avec son fichier, et ne peut pas être restauré. Il reste dans le journal d'audit.",
+      "eliminado": "Supprimé définitivement"
     },
     "mover": {
       "accion": "Déplacer vers…",
@@ -10049,7 +10057,9 @@
     "elegir": {
       "anadir": "Ajouter",
       "anadido": "Ajouté"
-    }
+    },
+    "seVanConLoEliminado_one": "Un document n'est rattaché qu'ici : il part à la corbeille avec et revient s'il est restauré.",
+    "seVanConLoEliminado_other": "{{count}} documents ne sont rattachés qu'ici : ils partent à la corbeille avec et reviennent s'il est restauré."
   },
   "preguntasIa": {
     "intro": "Ce qu'un utilisateur demanderait à Sherpa dans chaque domaine, s'il sait y répondre aujourd'hui et ce qui manque au serveur pour y répondre. Les principales sont les suggestions que Sherpa propose à l'ouverture sur les écrans de leur domaine ; dans un domaine sans questions principales, il propose les habituelles.",
@@ -10507,7 +10517,8 @@
         "nunca_carpeta": "un dossier de l'installation : jamais supprimé",
         "nunca_acreditacion": "est allé dans un rapport : jamais supprimé",
         "otro": "quelque chose d'actif en dépend",
-        "nunca_informe": "un rapport qui a été émis : jamais supprimé"
+        "nunca_informe": "un rapport qui a été émis : jamais supprimé",
+        "documento_en_papelera": "a un document dans la corbeille qui n'a pas encore été supprimé"
       }
     },
     "eliminado": {
