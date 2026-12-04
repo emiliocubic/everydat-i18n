@@ -10818,5 +10818,8 @@
   },
   "topeFichas": {
     "mensaje": "Le référentiel ne fournit plus de fiches aujourd'hui ; vous pourrez continuer à partir de {{hora}} le {{dia}}."
+  },
+  "topeAssets": {
+    "mensaje": "Le référentiel ne fournit plus de fichiers aujourd'hui ; vous pourrez ouvrir ce document à partir de {{hora}} le {{dia}}."
   }
 }

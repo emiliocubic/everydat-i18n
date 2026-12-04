@@ -12563,5 +12563,8 @@
   },
   "topeFichas": {
     "mensaje": "The repository won't give any more product sheets today; you can continue from {{hora}} on {{dia}}."
+  },
+  "topeAssets": {
+    "mensaje": "The repository won't give any more files today; you can open this document from {{hora}} on {{dia}}."
   }
 }

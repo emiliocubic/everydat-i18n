@@ -12563,5 +12563,8 @@
   },
   "topeFichas": {
     "mensaje": "El repositorio no da más fichas hoy; se podrá seguir a partir de las {{hora}} del {{dia}}."
+  },
+  "topeAssets": {
+    "mensaje": "El repositorio no da más ficheros hoy; este documento se podrá abrir a partir de las {{hora}} del {{dia}}."
   }
 }
