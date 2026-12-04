@@ -9734,7 +9734,6 @@
       "enviadoHint": "When the last accepted email with any of its versions went out, through the Mail Center, or when it was marked as delivered by other means.",
       "verPdf": "View the PDF",
       "abriendo": "Opening the PDF…",
-      "delRepositorio": "Manufacturer documents come from the sector repository: their class and the references they apply to are not changed here. If something is wrong, ask Cubic to fix it.",
       "todosTipos": "All report types"
     },
     "emision": {
