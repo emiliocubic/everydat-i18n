@@ -3355,7 +3355,10 @@
         "nacional": "National market expression",
         "nacionalPlaceholder": "complete the expression",
         "nacionalHint": "Version of the same standard adopted in the national market. Empty = not adopted.",
-        "descripcionPlaceholder": "Scope and purpose of the standard"
+        "descripcionPlaceholder": "Scope and purpose of the standard",
+        "edicionDefecto": "Default edition",
+        "edicionDefectoHint": "The one assumed when the source does not state the year. It is only a hint: no rule uses it, and a product with the root keeps the root.",
+        "variantes": "Possible variants"
       },
       "codigoWarning": "WARNING: only change the standard code for minor edits, such as whether to include the country code or the version year.\n\nNever change the standard itself, as it is linked to element types, checklists, custom fields, etc.",
       "confirmDelete": "Delete the standard “{{codigo}}”?",
@@ -3401,7 +3404,9 @@
       },
       "retiradaTag": "Withdrawn from the repository",
       "retiradaNota": "The sector repository no longer serves this standard: it is no longer offered when choosing standards, but it stays in the types, models, items and reports that use it.",
-      "altaNota": "European standards (EN) come from the sector repository with each update: here you only add standards from another system, such as a regional regulation. If a European one is missing, ask Cubic for it."
+      "altaNota": "European standards (EN) come from the sector repository with each update: here you only add standards from another system, such as a regional regulation. If a European one is missing, ask Cubic for it.",
+      "raizTag": "Root (no year)",
+      "raizNota": "This is a root: the standard without a year, used when the source does not state the edition. Its editions hang from it and, if a product carries both, the edition counts. A root has no national designation."
     },
     "campos": {
       "create": "New field",

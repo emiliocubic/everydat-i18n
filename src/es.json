@@ -3355,7 +3355,10 @@
         "nacional": "Expresión en mercado nacional",
         "nacionalPlaceholder": "completar la expresión",
         "nacionalHint": "Versión de la misma norma adoptada en el mercado nacional. Vacío = sin adoptar.",
-        "descripcionPlaceholder": "Ámbito y objeto de la norma"
+        "descripcionPlaceholder": "Ámbito y objeto de la norma",
+        "edicionDefecto": "Edición por defecto",
+        "edicionDefectoHint": "La que se supone cuando la fuente no dice el año. Es solo una pista: ninguna regla la usa y un producto con la raíz sigue llevando la raíz.",
+        "variantes": "Variantes posibles"
       },
       "codigoWarning": "ATENCIÓN: modifique el código de la norma únicamente para cambiar detalles menores, como incluir o no el código de país o el año de la versión.\n\nNunca cambie la norma en sí, porque está ligada a tipos de elementos, checklists, campos personalizados, etc.",
       "confirmDelete": "¿Eliminar la norma «{{codigo}}»?",
@@ -3401,7 +3404,9 @@
       },
       "retiradaTag": "Retirada del repositorio",
       "retiradaNota": "El repositorio sectorial ha dejado de servir esta norma: ya no se ofrece al elegir normas, pero sigue en los tipos, modelos, equipos e informes que la llevan.",
-      "altaNota": "Las normas europeas (EN) llegan del repositorio sectorial con cada actualización: aquí solo se dan de alta las de otro sistema normativo, como un reglamento autonómico. Si te falta una europea, pídesela a Cubic."
+      "altaNota": "Las normas europeas (EN) llegan del repositorio sectorial con cada actualización: aquí solo se dan de alta las de otro sistema normativo, como un reglamento autonómico. Si te falta una europea, pídesela a Cubic.",
+      "raizTag": "Raíz (sin año)",
+      "raizNota": "Es una raíz: la norma sin año, que se usa cuando la fuente no dice la edición. Sus ediciones cuelgan de ella y, si un producto lleva las dos, cuenta la edición. Una raíz no tiene designación nacional."
     },
     "campos": {
       "create": "Nuevo campo",

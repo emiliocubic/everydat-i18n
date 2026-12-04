@@ -3189,7 +3189,10 @@
         "nacional": "Expression sur le marché national",
         "nacionalPlaceholder": "compléter l’expression",
         "nacionalHint": "Version de la même norme adoptée sur le marché national. Vide = non adoptée.",
-        "descripcionPlaceholder": "Domaine et objet de la norme"
+        "descripcionPlaceholder": "Domaine et objet de la norme",
+        "edicionDefecto": "Édition par défaut",
+        "edicionDefectoHint": "Celle que l'on suppose quand la source n'indique pas l'année. Ce n'est qu'un indice : aucune règle ne l'utilise, et un produit avec la racine garde la racine.",
+        "variantes": "Variantes possibles"
       },
       "codigoWarning": "ATTENTION : ne modifiez le code de la norme que pour des détails mineurs, comme inclure ou non le code pays ou l’année de version.\n\nNe changez jamais la norme elle-même, car elle est liée aux types d’éléments, aux checklists, aux champs personnalisés, etc.",
       "confirmDelete": "Supprimer la norme « {{codigo}} » ?",
@@ -3235,7 +3238,9 @@
       },
       "retiradaTag": "Retirée du référentiel",
       "retiradaNota": "Le référentiel sectoriel ne fournit plus cette norme : elle n'est plus proposée lors du choix des normes, mais elle reste dans les types, modèles, équipements et rapports qui la portent.",
-      "altaNota": "Les normes européennes (EN) arrivent du référentiel sectoriel à chaque mise à jour : ici, on n'ajoute que celles d'un autre système normatif, comme une réglementation régionale. S'il manque une norme européenne, demandez-la à Cubic."
+      "altaNota": "Les normes européennes (EN) arrivent du référentiel sectoriel à chaque mise à jour : ici, on n'ajoute que celles d'un autre système normatif, comme une réglementation régionale. S'il manque une norme européenne, demandez-la à Cubic.",
+      "raizTag": "Racine (sans année)",
+      "raizNota": "C'est une racine : la norme sans année, utilisée quand la source n'indique pas l'édition. Ses éditions en dépendent et, si un produit porte les deux, c'est l'édition qui compte. Une racine n'a pas de désignation nationale."
     },
     "campos": {
       "create": "Nouveau champ",
