@@ -3181,8 +3181,10 @@
             "guia_revision": "Guía de revisión",
             "guia_tallas": "Guía de tallas",
             "folleto": "Folleto o catálogo",
-            "otros": "Otro documento"
-          }
+            "otros": "Otro documento",
+            "checklist": "Checklist del fabricante"
+          },
+          "sustituido": "Sustituido el {{fecha}}"
         },
         "nElementos_one": "{{count}} elemento",
         "nElementos_other": "{{count}} elementos",

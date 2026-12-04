@@ -3019,8 +3019,10 @@
             "guia_revision": "Guide de vérification",
             "guia_tallas": "Guide des tailles",
             "folleto": "Brochure ou catalogue",
-            "otros": "Autre document"
-          }
+            "otros": "Autre document",
+            "checklist": "Liste de contrôle du fabricant"
+          },
+          "sustituido": "Remplacé le {{fecha}}"
         },
         "nElementos_one": "{{count}} élément",
         "nElementos_other": "{{count}} éléments",

@@ -3181,8 +3181,10 @@
             "guia_revision": "Inspection guide",
             "guia_tallas": "Size guide",
             "folleto": "Brochure or catalogue",
-            "otros": "Other document"
-          }
+            "otros": "Other document",
+            "checklist": "Manufacturer's checklist"
+          },
+          "sustituido": "Superseded on {{fecha}}"
         },
         "nElementos_one": "{{count}} item",
         "nElementos_other": "{{count}} items",
