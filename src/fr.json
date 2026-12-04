@@ -10814,5 +10814,8 @@
     "empresa_other": "{{count}} mois · des Paramètres techniques",
     "cliente_one": "{{count}} mois · hérité du client",
     "cliente_other": "{{count}} mois · hérité du client"
+  },
+  "topeFichas": {
+    "mensaje": "Le référentiel ne fournit plus de fiches aujourd'hui ; vous pourrez continuer à partir de {{hora}} le {{dia}}."
   }
 }

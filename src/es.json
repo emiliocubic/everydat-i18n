@@ -12559,5 +12559,8 @@
     "empresa_other": "{{count}} meses · de Parámetros técnicos",
     "cliente_one": "{{count}} mes · heredado del cliente",
     "cliente_other": "{{count}} meses · heredado del cliente"
+  },
+  "topeFichas": {
+    "mensaje": "El repositorio no da más fichas hoy; se podrá seguir a partir de las {{hora}} del {{dia}}."
   }
 }

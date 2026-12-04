@@ -12559,5 +12559,8 @@
     "empresa_other": "{{count}} months · from Technical parameters",
     "cliente_one": "{{count}} month · inherited from the client",
     "cliente_other": "{{count}} months · inherited from the client"
+  },
+  "topeFichas": {
+    "mensaje": "The repository won't give any more product sheets today; you can continue from {{hora}} on {{dia}}."
   }
 }
