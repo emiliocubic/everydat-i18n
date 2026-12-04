@@ -2986,7 +2986,7 @@
       "sheet": {
         "tipoTitle": "Element type",
         "tipoPlaceholder": "Choose the element type…",
-        "tipoHint": "The imported model will be linked to this type; you can change it when registering each element.",
+        "tipoHint": "The imported model will be linked to this type. If it needs changing, do it later in the model sheet or in Pending.",
         "tipoFijado": "Locked · standards match",
         "tipoSugerido": "Suggested · partial match",
         "tipoDiscrepancia": "The standards declared by the manufacturer do not match those specified for the selected element type. The manufacturer's standards take precedence over those set by the element type.",
@@ -2999,7 +2999,7 @@
         "iaFuente": "Data located with AI assistance. Confirm the source before importing:",
         "iaWeb": "manufacturer's website",
         "importBtn": "Import into catalogue",
-        "normasSinCatalogo": "The catalogue doesn't have {{normas}}: they won't be copied on import."
+        "normasSinCatalogo": "The catalogue does not have {{normas}} yet. On import we will try to bring them from the repository; any that do not arrive will not be linked to the model."
       },
       "title": "Models",
       "ficha": {
@@ -3129,7 +3129,7 @@
             "confirm": "Merge",
             "done": "References merged."
           },
-          "bajaDefinitivaHint": "Obsolete reference, discontinued a long time ago. It is not offered for new registrations and its installed units should not remain in use",
+          "bajaDefinitivaHint": "Reference the company has stopped using. It is not offered for new registrations, reference changes or clones. Its units keep their verdict, validity and status, but they show up as an exception so someone decides what to do with them.",
           "soloBajaDefinitiva": "It comes from the sector repository: only its permanent withdrawal can be changed here. That is the company's decision, and updating from the repository doesn't remove it.",
           "fueraRepositorio": "No longer in the repository since {{fecha}}. It stays as it was and its equipment loses nothing; if it comes back, it updates itself.",
           "fueraRepositorioMotivos": {
@@ -3175,7 +3175,7 @@
           "subir": "Add document",
           "subido": "Document added.",
           "enlazar": "Fetch the manufacturer's",
-          "enlazados": "{{n}} manufacturer documents linked.",
+          "enlazados": "{{n}} manufacturer documents on the sheet. The essential ones are copied into the installation once the model has units in the fleet.",
           "descargar": "Download",
           "enlaceFabricante": "Open on the manufacturer's site",
           "ver": "View",

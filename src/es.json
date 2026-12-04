@@ -2986,7 +2986,7 @@
       "sheet": {
         "tipoTitle": "Tipo de elemento",
         "tipoPlaceholder": "Elige el tipo de elemento…",
-        "tipoHint": "El modelo importado quedará asociado a este tipo; podrás cambiarlo al dar de alta cada elemento.",
+        "tipoHint": "El modelo importado quedará asociado a este tipo. Si hay que cambiarlo, se hace después en la ficha del modelo o en Pendientes.",
         "tipoFijado": "Fijado · la normativa coincide",
         "tipoSugerido": "Sugerido · coincidencia parcial",
         "tipoDiscrepancia": "La normativa informada por el fabricante no coincide con la normativa especificada para el tipo de elemento escogido. La indicada por el fabricante prevalecerá sobre la estipulada por el tipo de elemento.",
@@ -2999,7 +2999,7 @@
         "iaFuente": "Datos localizados con ayuda de la IA. Confirma la fuente antes de importar:",
         "iaWeb": "web del fabricante",
         "importBtn": "Importar al catálogo",
-        "normasSinCatalogo": "El catálogo no tiene {{normas}}: no se copiarán al importar."
+        "normasSinCatalogo": "El catálogo aún no tiene {{normas}}. Al importar se intentará traerlas del repositorio; las que no lleguen no quedarán asociadas al modelo."
       },
       "title": "Modelos",
       "ficha": {
@@ -3129,7 +3129,7 @@
             "confirm": "Unificar",
             "done": "Referencias unificadas."
           },
-          "bajaDefinitivaHint": "Referencia obsoleta, descatalogada hace mucho tiempo. No se ofrece para nuevas altas ni su parque puede seguir en uso",
+          "bajaDefinitivaHint": "Referencia que la empresa ha dejado de usar. No se ofrece en altas, cambios de referencia ni clonados. Sus equipos no cambian de veredicto, validez ni estado, pero salen como excepción para que se decida qué hacer con ellos.",
           "soloBajaDefinitiva": "Viene del repositorio sectorial: de ella solo se cambia la baja definitiva, que es decisión de la empresa y ponerse al día no la quita.",
           "fueraRepositorio": "Ya no está en el repositorio desde el {{fecha}}. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día sola.",
           "fueraRepositorioMotivos": {
@@ -3175,7 +3175,7 @@
           "subir": "Añadir documento",
           "subido": "Documento añadido.",
           "enlazar": "Traer la del fabricante",
-          "enlazados": "{{n}} documentos del fabricante enlazados.",
+          "enlazados": "{{n}} documentos del fabricante en la ficha. Los esenciales se copian en la instalación cuando el modelo tiene equipos en el parque.",
           "descargar": "Descargar",
           "enlaceFabricante": "Abrir en la web del fabricante",
           "ver": "Ver",
