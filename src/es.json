@@ -2967,7 +2967,7 @@
       "empty": "Busca un modelo o filtra por fabricante.",
       "emptyHint": "Escribe parte de un nombre o código (de modelo o referencia), o añade el filtro de fabricante.",
       "loadError": "No se pudieron cargar los modelos del repositorio.",
-      "upstreamError": "No hay conexión con el repositorio sectorial. Revisa la configuración del core (SECTORIAL_BASE_URL / SECTORIAL_TOKEN).",
+      "upstreamError": "El repositorio sectorial no responde ahora. Prueba más tarde; si sigue así, avisa a Cubic.",
       "imported": "Modelo importado al catálogo con {{n}} referencia(s).",
       "importError": "No se pudo importar el modelo.",
       "importAction": "Importar al catálogo",
@@ -3127,7 +3127,9 @@
             "nCampos": "{{n}} campos personalizados",
             "note": "Nunca se pisa un dato que la referencia conservada ya tenía.",
             "confirm": "Unificar",
-            "done": "Referencias unificadas."
+            "done": "Referencias unificadas.",
+            "descRepositorio": "«{{from}}» desaparece y sus equipos pasan a «{{to}}», del repositorio.",
+            "repositorio": "«{{to}}» viene del repositorio y no cambia: recibe los equipos, pero no los datos, los campos ni las normas de «{{from}}»."
           },
           "bajaDefinitivaHint": "Referencia que la empresa ha dejado de usar. No se ofrece en altas, cambios de referencia ni clonados. Sus equipos no cambian de veredicto, validez ni estado, pero salen como excepción para que se decida qué hacer con ellos.",
           "soloBajaDefinitiva": "Viene del repositorio sectorial: de ella solo se cambia la baja definitiva, que es decisión de la empresa y ponerse al día no la quita.",
@@ -3137,7 +3139,9 @@
             "sustituido": "Motivo: el fabricante la ha sustituido por otra; se guardan las dos.",
             "retirado_por_error": "Motivo: estaba en el repositorio por error. Ya no se ofrece para altas nuevas; sus equipos la conservan.",
             "fabricante_sale": "Motivo: el fabricante ha salido del repositorio; lo ya copiado se queda."
-          }
+          },
+          "ver": "Ver",
+          "llegadaAlUnificar": "Llegó a este modelo del repositorio al unificar en él uno propio. No se edita: unifícala en una referencia del repositorio (arrastra su cubito sobre ella) o bórrala si no tiene equipos."
         },
         "caract": {
           "title": "Caracterización",
@@ -3182,7 +3186,6 @@
           "abriendo": "Abriendo el documento…",
           "delRepositorio": "Los documentos del fabricante vienen del repositorio sectorial: su clase y a qué referencias aplican no se cambian aquí. Si algo está mal, pídeselo a Cubic.",
           "confirmDelete": "¿Quitar «{{nombre}}» de la ficha?",
-          "faltan": "Faltan documentos esenciales: {{tipos}}.",
           "aplicaA": "Aplica a {{ref}}",
           "cols": {
             "nombre": "Documento",
@@ -3205,7 +3208,13 @@
             "otros": "Otro documento",
             "checklist": "Checklist del fabricante"
           },
-          "sustituido": "Sustituido el {{fecha}}"
+          "sustituido": "Sustituido el {{fecha}}",
+          "fueraRepositorioMotivos": {
+            "descatalogado": "Motivo: el fabricante lo ha descatalogado.",
+            "sustituido": "Motivo: el fabricante lo ha sustituido por otro; se guardan los dos.",
+            "retirado_por_error": "Motivo: estaba en este modelo por error.",
+            "fabricante_sale": "Motivo: el fabricante ha salido del repositorio; lo ya copiado se queda."
+          }
         },
         "nElementos_one": "{{count}} elemento",
         "nElementos_other": "{{count}} elementos",

@@ -2806,7 +2806,7 @@
       "empty": "Recherchez un modèle ou filtrez par fabricant.",
       "emptyHint": "Saisissez une partie d'un nom ou d'un code (modèle ou référence), ou ajoutez le filtre fabricant.",
       "loadError": "Impossible de charger les modèles du référentiel.",
-      "upstreamError": "Pas de connexion au référentiel sectoriel. Vérifiez la configuration du core (SECTORIAL_BASE_URL / SECTORIAL_TOKEN).",
+      "upstreamError": "Le référentiel sectoriel ne répond pas pour le moment. Réessayez plus tard ; si cela continue, prévenez Cubic.",
       "imported": "Modèle importé dans le catalogue avec {{n}} référence(s).",
       "importError": "Le modèle n'a pas pu être importé.",
       "importAction": "Importer dans le catalogue",
@@ -2966,7 +2966,9 @@
             "nCampos": "{{n}} champs personnalisés",
             "note": "Une donnée déjà présente dans la référence conservée n'est jamais écrasée.",
             "confirm": "Unifier",
-            "done": "Références unifiées."
+            "done": "Références unifiées.",
+            "descRepositorio": "« {{from}} » disparaît et ses équipements passent à « {{to}} », du référentiel.",
+            "repositorio": "« {{to}} » vient du référentiel et ne change pas : elle reçoit les équipements, mais pas les données, les champs ni les normes de « {{from}} »."
           },
           "bajaDefinitivaHint": "Référence que l'entreprise a cessé d'utiliser. Elle n'est pas proposée lors des créations, des changements de référence ni des clonages. Ses équipements gardent leur verdict, leur validité et leur état, mais apparaissent comme exception pour qu'on décide quoi en faire.",
           "soloBajaDefinitiva": "Elle vient du référentiel sectoriel : seul son retrait définitif se modifie ici. C'est une décision de l'entreprise, et la mise à jour depuis le référentiel ne le retire pas.",
@@ -2975,7 +2977,9 @@
             "sustituido": "Motif : le fabricant l'a remplacée par une autre ; les deux sont conservées.",
             "retirado_por_error": "Motif : elle figurait dans le référentiel par erreur. Elle n'est plus proposée pour de nouveaux équipements ; ses équipements la conservent.",
             "fabricante_sale": "Motif : le fabricant a quitté le référentiel ; ce qui a déjà été copié reste."
-          }
+          },
+          "ver": "Voir",
+          "llegadaAlUnificar": "Elle est arrivée dans ce modèle du référentiel lors de l'unification d'un modèle propre. Elle ne se modifie pas : unifiez-la dans une référence du référentiel (faites glisser son cube dessus) ou supprimez-la si elle n'a pas d'équipements."
         },
         "caract": {
           "title": "Caractérisation",
@@ -3020,7 +3024,6 @@
           "abriendo": "Ouverture du document…",
           "delRepositorio": "Les documents du fabricant viennent du référentiel sectoriel : leur classe et les références auxquelles ils s’appliquent ne se modifient pas ici. Si quelque chose est incorrect, demandez-le à Cubic.",
           "confirmDelete": "Retirer « {{nombre}} » de la fiche ?",
-          "faltan": "Documents essentiels manquants : {{tipos}}.",
           "aplicaA": "S'applique à {{ref}}",
           "cols": {
             "nombre": "Document",
@@ -3043,7 +3046,13 @@
             "otros": "Autre document",
             "checklist": "Liste de contrôle du fabricant"
           },
-          "sustituido": "Remplacé le {{fecha}}"
+          "sustituido": "Remplacé le {{fecha}}",
+          "fueraRepositorioMotivos": {
+            "descatalogado": "Motif : le fabricant l’a retiré de son catalogue.",
+            "sustituido": "Motif : le fabricant l’a remplacé par un autre ; les deux sont conservés.",
+            "retirado_por_error": "Motif : il figurait sur ce modèle par erreur.",
+            "fabricante_sale": "Motif : le fabricant a quitté le référentiel ; ce qui a déjà été copié reste."
+          }
         },
         "nElementos_one": "{{count}} élément",
         "nElementos_other": "{{count}} éléments",

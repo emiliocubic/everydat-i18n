@@ -2967,7 +2967,7 @@
       "empty": "Search for a model or filter by manufacturer.",
       "emptyHint": "Type part of a name or code (model or reference), or add the manufacturer filter.",
       "loadError": "Could not load the models from the repository.",
-      "upstreamError": "No connection to the sector repository. Check the core configuration (SECTORIAL_BASE_URL / SECTORIAL_TOKEN).",
+      "upstreamError": "The sector repository is not responding right now. Try again later; if it keeps happening, let Cubic know.",
       "imported": "Model imported into the catalogue with {{n}} reference(s).",
       "importError": "The model could not be imported.",
       "importAction": "Import into catalogue",
@@ -3127,7 +3127,9 @@
             "nCampos": "{{n}} custom fields",
             "note": "Data the surviving reference already had is never overwritten.",
             "confirm": "Merge",
-            "done": "References merged."
+            "done": "References merged.",
+            "descRepositorio": "“{{from}}” disappears and its items move to “{{to}}”, from the repository.",
+            "repositorio": "“{{to}}” comes from the repository and doesn't change: it receives the items, but not the data, fields or standards of “{{from}}”."
           },
           "bajaDefinitivaHint": "Reference the company has stopped using. It is not offered for new registrations, reference changes or clones. Its units keep their verdict, validity and status, but they show up as an exception so someone decides what to do with them.",
           "soloBajaDefinitiva": "It comes from the sector repository: only its permanent withdrawal can be changed here. That is the company's decision, and updating from the repository doesn't remove it.",
@@ -3137,7 +3139,9 @@
             "sustituido": "Reason: the manufacturer replaced it with another one; both are kept.",
             "retirado_por_error": "Reason: it was in the repository by mistake. It is no longer offered for new equipment; its equipment keeps it.",
             "fabricante_sale": "Reason: the manufacturer has left the repository; what was already copied stays."
-          }
+          },
+          "ver": "View",
+          "llegadaAlUnificar": "It arrived in this repository model when one of your own models was merged into it. It can't be edited: merge it into a repository reference (drag its cube onto it) or delete it if it has no items."
         },
         "caract": {
           "title": "Characterization",
@@ -3182,7 +3186,6 @@
           "abriendo": "Opening the document…",
           "delRepositorio": "Manufacturer documents come from the sector repository: their class and the references they apply to are not changed here. If something is wrong, ask Cubic to fix it.",
           "confirmDelete": "Remove “{{nombre}}” from the record?",
-          "faltan": "Essential documents missing: {{tipos}}.",
           "aplicaA": "Applies to {{ref}}",
           "cols": {
             "nombre": "Document",
@@ -3205,7 +3208,13 @@
             "otros": "Other document",
             "checklist": "Manufacturer's checklist"
           },
-          "sustituido": "Superseded on {{fecha}}"
+          "sustituido": "Superseded on {{fecha}}",
+          "fueraRepositorioMotivos": {
+            "descatalogado": "Reason: the manufacturer has discontinued it.",
+            "sustituido": "Reason: the manufacturer has replaced it with another; both are kept.",
+            "retirado_por_error": "Reason: it was on this model by mistake.",
+            "fabricante_sale": "Reason: the manufacturer has left the repository; what was already copied stays."
+          }
         },
         "nElementos_one": "{{count}} item",
         "nElementos_other": "{{count}} items",
