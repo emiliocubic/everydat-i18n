@@ -2956,7 +2956,8 @@
             "confirm": "Unifier",
             "done": "Références unifiées."
           },
-          "bajaDefinitivaHint": "Référence obsolète, arrêtée depuis longtemps. Elle n'est pas proposée pour les nouveaux enregistrements et son parc ne devrait plus être utilisé"
+          "bajaDefinitivaHint": "Référence obsolète, arrêtée depuis longtemps. Elle n'est pas proposée pour les nouveaux enregistrements et son parc ne devrait plus être utilisé",
+          "soloBajaDefinitiva": "Elle vient du référentiel sectoriel : seul son retrait définitif se modifie ici. C'est une décision de l'entreprise, et la mise à jour depuis le référentiel ne le retire pas."
         },
         "caract": {
           "title": "Caractérisation",

@@ -3117,7 +3117,8 @@
             "confirm": "Merge",
             "done": "References merged."
           },
-          "bajaDefinitivaHint": "Obsolete reference, discontinued a long time ago. It is not offered for new registrations and its installed units should not remain in use"
+          "bajaDefinitivaHint": "Obsolete reference, discontinued a long time ago. It is not offered for new registrations and its installed units should not remain in use",
+          "soloBajaDefinitiva": "It comes from the sector repository: only its permanent withdrawal can be changed here. That is the company's decision, and updating from the repository doesn't remove it."
         },
         "caract": {
           "title": "Characterization",

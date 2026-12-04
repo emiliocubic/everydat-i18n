@@ -3117,7 +3117,8 @@
             "confirm": "Unificar",
             "done": "Referencias unificadas."
           },
-          "bajaDefinitivaHint": "Referencia obsoleta, descatalogada hace mucho tiempo. No se ofrece para nuevas altas ni su parque puede seguir en uso"
+          "bajaDefinitivaHint": "Referencia obsoleta, descatalogada hace mucho tiempo. No se ofrece para nuevas altas ni su parque puede seguir en uso",
+          "soloBajaDefinitiva": "Viene del repositorio sectorial: de ella solo se cambia la baja definitiva, que es decisión de la empresa y ponerse al día no la quita."
         },
         "caract": {
           "title": "Caracterización",
