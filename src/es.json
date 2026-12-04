@@ -3118,7 +3118,8 @@
             "done": "Referencias unificadas."
           },
           "bajaDefinitivaHint": "Referencia obsoleta, descatalogada hace mucho tiempo. No se ofrece para nuevas altas ni su parque puede seguir en uso",
-          "soloBajaDefinitiva": "Viene del repositorio sectorial: de ella solo se cambia la baja definitiva, que es decisión de la empresa y ponerse al día no la quita."
+          "soloBajaDefinitiva": "Viene del repositorio sectorial: de ella solo se cambia la baja definitiva, que es decisión de la empresa y ponerse al día no la quita.",
+          "fueraRepositorio": "Ya no está en el repositorio desde el {{fecha}}. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día sola."
         },
         "caract": {
           "title": "Caracterización",
@@ -3205,6 +3206,10 @@
           "validado": "Modelo validado",
           "referenciaChip": "Pendiente",
           "textoImportado": "Lo importó del repositorio alguien sin la capacidad Catálogo. Se puede usar ya; quien lleva la capacidad comprueba que el tipo es el correcto y lo valida."
+        },
+        "fueraRepositorio": {
+          "titulo": "Ya no está en el repositorio desde el {{fecha}}",
+          "texto": "El repositorio sectorial ha dejado de servirlo: lo ha retirado o el fabricante ha salido del repositorio. Se queda como estaba y sus equipos no pierden nada; si vuelve, se pone al día solo."
         }
       },
       "estructura": {

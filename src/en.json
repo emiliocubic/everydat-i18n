@@ -3118,7 +3118,8 @@
             "done": "References merged."
           },
           "bajaDefinitivaHint": "Obsolete reference, discontinued a long time ago. It is not offered for new registrations and its installed units should not remain in use",
-          "soloBajaDefinitiva": "It comes from the sector repository: only its permanent withdrawal can be changed here. That is the company's decision, and updating from the repository doesn't remove it."
+          "soloBajaDefinitiva": "It comes from the sector repository: only its permanent withdrawal can be changed here. That is the company's decision, and updating from the repository doesn't remove it.",
+          "fueraRepositorio": "No longer in the repository since {{fecha}}. It stays as it was and its equipment loses nothing; if it comes back, it updates itself."
         },
         "caract": {
           "title": "Characterization",
@@ -3205,6 +3206,10 @@
           "validado": "Model validated",
           "referenciaChip": "Pending",
           "textoImportado": "Imported from the repository by someone without the Catalogue capability. It can be used already; whoever holds the capability checks that the type is correct and validates it."
+        },
+        "fueraRepositorio": {
+          "titulo": "No longer in the repository since {{fecha}}",
+          "texto": "The sector repository has stopped serving it: it was withdrawn, or the manufacturer left the repository. It stays as it was and its equipment loses nothing; if it comes back, it updates itself."
         }
       },
       "estructura": {
