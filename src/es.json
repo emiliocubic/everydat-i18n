@@ -3368,7 +3368,8 @@
         "label": "Ver",
         "activas": "Solo normas activas",
         "ocultas": "Solo normas ocultas",
-        "todas": "Todas (activas y ocultas)"
+        "retiradas": "Solo retiradas del repositorio",
+        "todas": "Todas (activas, ocultas y retiradas)"
       },
       "sistema": {
         "en": "Norma Europea (EN) y sus equivalencias por países",
@@ -3377,7 +3378,10 @@
       "sec": {
         "caracterizacion": "Caracterización",
         "expresiones": "Expresiones de la norma"
-      }
+      },
+      "retiradaTag": "Retirada del repositorio",
+      "retiradaNota": "El repositorio sectorial ha dejado de servir esta norma: ya no se ofrece al elegir normas, pero sigue en los tipos, modelos, equipos e informes que la llevan.",
+      "altaNota": "Las normas europeas (EN) llegan del repositorio sectorial con cada actualización: aquí solo se dan de alta las de otro sistema normativo, como un reglamento autonómico. Si te falta una europea, pídesela a Cubic."
     },
     "campos": {
       "create": "Nuevo campo",

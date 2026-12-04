@@ -3207,7 +3207,8 @@
         "label": "Voir",
         "activas": "Normes actives uniquement",
         "ocultas": "Normes masquées uniquement",
-        "todas": "Toutes (actives et masquées)"
+        "retiradas": "Retirées du référentiel uniquement",
+        "todas": "Toutes (actives, masquées et retirées)"
       },
       "sistema": {
         "en": "Norme européenne (EN) et ses équivalences nationales",
@@ -3216,7 +3217,10 @@
       "sec": {
         "caracterizacion": "Caractérisation",
         "expresiones": "Expressions de la norme"
-      }
+      },
+      "retiradaTag": "Retirée du référentiel",
+      "retiradaNota": "Le référentiel sectoriel ne fournit plus cette norme : elle n'est plus proposée lors du choix des normes, mais elle reste dans les types, modèles, équipements et rapports qui la portent.",
+      "altaNota": "Les normes européennes (EN) arrivent du référentiel sectoriel à chaque mise à jour : ici, on n'ajoute que celles d'un autre système normatif, comme une réglementation régionale. S'il manque une norme européenne, demandez-la à Cubic."
     },
     "campos": {
       "create": "Nouveau champ",

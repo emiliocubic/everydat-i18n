@@ -3368,7 +3368,8 @@
         "label": "View",
         "activas": "Active standards only",
         "ocultas": "Hidden standards only",
-        "todas": "All (active and hidden)"
+        "retiradas": "Withdrawn from the repository only",
+        "todas": "All (active, hidden and withdrawn)"
       },
       "sistema": {
         "en": "European Standard (EN) and its national equivalents",
@@ -3377,7 +3378,10 @@
       "sec": {
         "caracterizacion": "Characterisation",
         "expresiones": "Standard expressions"
-      }
+      },
+      "retiradaTag": "Withdrawn from the repository",
+      "retiradaNota": "The sector repository no longer serves this standard: it is no longer offered when choosing standards, but it stays in the types, models, items and reports that use it.",
+      "altaNota": "European standards (EN) come from the sector repository with each update: here you only add standards from another system, such as a regional regulation. If a European one is missing, ask Cubic for it."
     },
     "campos": {
       "create": "New field",
