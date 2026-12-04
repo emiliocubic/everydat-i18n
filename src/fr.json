@@ -941,7 +941,8 @@
         "sin_cobertura": "Aucune visite planifiée ne le couvre",
         "referencia_baja": "Référence en retrait définitif : ne devrait plus être utilisée"
       },
-      "refBaja": "Réf. retirée"
+      "refBaja": "Réf. retirée",
+      "unSoloConjunto": "Pour ajouter des équipements à un ensemble, n'en cochez qu'un"
     },
     "orden": {
       "menu": "Trier par",
@@ -1346,7 +1347,18 @@
       "situacionHint": "L'état de l'ensemble est le pire de ses équipements.",
       "abrir": "Ouvrir l'ensemble",
       "colComponente": "Composant",
-      "normativaHereda": "Cet ensemble hérite des normes des équipements qui le composent."
+      "normativaHereda": "Cet ensemble hérite des normes des équipements qui le composent.",
+      "equiposDelConjunto": "Équipements de l'ensemble",
+      "colEquipo": "Équipement",
+      "anadirEquipos": "Ajouter des équipements à l'ensemble",
+      "anadirHint": "Les équipements isolés du même dossier. Ceux qui sont déjà dans un autre ensemble ne sont pas proposés : il faut d'abord les en retirer.",
+      "anadirVacio": "Il n'y a aucun équipement isolé dans ce dossier.",
+      "anadirBtn_one": "Ajouter {{count}} équipement",
+      "anadirBtn_other": "Ajouter {{count}} équipements",
+      "anadidos_one": "{{count}} équipement ajouté à l'ensemble.",
+      "anadidos_other": "{{count}} équipements ajoutés à l'ensemble.",
+      "anadirSeleccionConfirm": "Les équipements individuels seront ajoutés à l'ensemble inclus dans la sélection. Voulez-vous continuer ?",
+      "formaParte": "Fait partie de l'ensemble"
     },
     "tabla": {
       "buscar": "Rechercher par type, marque, modèle, n° de série ou localisation…",
@@ -7088,7 +7100,11 @@
         "irEjecucion": "Ouvrir l'exécution du projet",
         "solo_quien_valida": "Elle a été validée ou livrée : seule une personne habilitée à valider peut la corriger."
       },
-      "avisoRastro": "Cette vérification a été validée ou livrée. Si vous modifiez le résultat, l'historique de l'équipement affichera une note avec la date, votre nom et les deux résultats."
+      "avisoRastro": "Cette vérification a été validée ou livrée. Si vous modifiez le résultat, l'historique de l'équipement affichera une note avec la date, votre nom et les deux résultats.",
+      "resultadoConjuntoHint": "Le résultat de l'ensemble est le pire de ses équipements : il s'applique à tous et se modifie équipement par équipement ci-dessous.",
+      "validaHastaAptos": "Les aptes sont valides jusqu'au",
+      "miembrosSeccion": "Équipements de l'ensemble",
+      "miembro": "Équipement"
     },
     "medida": {
       "senaliza": "Signalé comme non utilisable",

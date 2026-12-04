@@ -1013,7 +1013,8 @@
         "sin_cobertura": "No planned visit covers it",
         "referencia_baja": "Reference permanently withdrawn: it should not remain in use"
       },
-      "refBaja": "Ref. withdrawn"
+      "refBaja": "Ref. withdrawn",
+      "unSoloConjunto": "To add items to a set, tick only one set"
     },
     "orden": {
       "menu": "Sort by",
@@ -1441,7 +1442,18 @@
       "situacionHint": "The set's status is the worst of its items.",
       "abrir": "Open the assembly",
       "colComponente": "Component",
-      "normativaHereda": "This set inherits the standards of the items that make it up."
+      "normativaHereda": "This set inherits the standards of the items that make it up.",
+      "equiposDelConjunto": "Items in the set",
+      "colEquipo": "Item",
+      "anadirEquipos": "Add items to the set",
+      "anadirHint": "Loose items from the same folder. Items already in another set are not offered: take them out of it first.",
+      "anadirVacio": "There are no loose items in this folder.",
+      "anadirBtn_one": "Add {{count}} item",
+      "anadirBtn_other": "Add {{count}} items",
+      "anadidos_one": "{{count}} item added to the set.",
+      "anadidos_other": "{{count}} items added to the set.",
+      "anadirSeleccionConfirm": "The individual items will be added to the set included in the selection. Do you want to continue?",
+      "formaParte": "Part of the set"
     },
     "tabla": {
       "buscar": "Search by type, brand, model, serial no. or location…",
@@ -8064,7 +8076,11 @@
         "irEjecucion": "Open the project's execution",
         "solo_quien_valida": "It was validated or delivered: only someone who can validate may correct it."
       },
-      "avisoRastro": "This inspection was validated or delivered. If you change the result, the equipment history will show a note with the date, your name and both results."
+      "avisoRastro": "This inspection was validated or delivered. If you change the result, the equipment history will show a note with the date, your name and both results.",
+      "resultadoConjuntoHint": "The set's result is the worst of its items: it is applied to all of them and changed item by item below.",
+      "validaHastaAptos": "Fit items valid until",
+      "miembrosSeccion": "Items in the set",
+      "miembro": "Item"
     },
     "medida": {
       "senaliza": "Tagged as not usable",

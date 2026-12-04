@@ -884,7 +884,8 @@
         "sin_cobertura": "No le llega ninguna visita planificada",
         "referencia_baja": "Referencia dada de baja definitiva: no debería seguir en uso"
       },
-      "refBaja": "Ref. en baja"
+      "refBaja": "Ref. en baja",
+      "unSoloConjunto": "Para añadir equipos a un conjunto, marca solo uno"
     },
     "orden": {
       "menu": "Ordenar por",
@@ -1312,7 +1313,18 @@
       "situacionHint": "La situación del conjunto es la peor de sus equipos.",
       "abrir": "Abrir el conjunto",
       "colComponente": "Componente",
-      "normativaHereda": "Este conjunto hereda la normativa de los equipos que lo componen."
+      "normativaHereda": "Este conjunto hereda la normativa de los equipos que lo componen.",
+      "equiposDelConjunto": "Equipos del conjunto",
+      "colEquipo": "Equipo",
+      "anadirEquipos": "Añadir equipos al conjunto",
+      "anadirHint": "Los equipos sueltos de su misma carpeta. Los que ya están en otro conjunto no se ofrecen: antes hay que sacarlos de allí.",
+      "anadirVacio": "No hay equipos sueltos en esta carpeta.",
+      "anadirBtn_one": "Añadir {{count}} equipo",
+      "anadirBtn_other": "Añadir {{count}} equipos",
+      "anadidos_one": "{{count}} equipo añadido al conjunto.",
+      "anadidos_other": "{{count}} equipos añadidos al conjunto.",
+      "anadirSeleccionConfirm": "Se añadirán los equipos individuales al conjunto incluido en la selección. ¿Desea continuar?",
+      "formaParte": "Forma parte del conjunto"
     },
     "tabla": {
       "buscar": "Buscar por tipo, marca, modelo, n.º de serie o localización…",
@@ -8064,7 +8076,11 @@
         "irEjecucion": "Abrir la ejecución del proyecto",
         "solo_quien_valida": "Estuvo validada o entregada: solo la corrige quien puede validar."
       },
-      "avisoRastro": "Esta revisión estuvo validada o entregada. Si cambias el resultado, el historial del equipo enseñará una nota con la fecha, tu nombre y los dos resultados."
+      "avisoRastro": "Esta revisión estuvo validada o entregada. Si cambias el resultado, el historial del equipo enseñará una nota con la fecha, tu nombre y los dos resultados.",
+      "resultadoConjuntoHint": "El del conjunto es el peor de sus equipos: se pone a todos y se cambia equipo a equipo abajo.",
+      "validaHastaAptos": "Los aptos valen hasta",
+      "miembrosSeccion": "Equipos del conjunto",
+      "miembro": "Equipo"
     },
     "medida": {
       "senaliza": "Se señaliza como no utilizable",
