@@ -12277,7 +12277,8 @@
       "aviso": "Aviso",
       "informe": "Informe",
       "propuesta": "Propuesta",
-      "parte": "Parte"
+      "parte": "Parte",
+      "ia_tope": "Tope de la IA"
     },
     "estados": {
       "pendiente": "Pendiente",

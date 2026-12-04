@@ -12277,7 +12277,8 @@
       "aviso": "Notice",
       "informe": "Report",
       "propuesta": "Proposal",
-      "parte": "Work order"
+      "parte": "Work order",
+      "ia_tope": "AI cap"
     },
     "estados": {
       "pendiente": "Pending",

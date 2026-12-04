@@ -10532,7 +10532,8 @@
       "aviso": "Avis",
       "informe": "Rapport",
       "propuesta": "Proposition",
-      "parte": "Bon d'intervention"
+      "parte": "Bon d'intervention",
+      "ia_tope": "Plafond de l'IA"
     },
     "estados": {
       "pendiente": "En attente",
