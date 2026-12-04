@@ -10584,7 +10584,8 @@
       "conAdjunto": "PDF joint et lien de téléchargement",
       "soloEnlace": "Lien de téléchargement seul",
       "descarga": "Téléchargement",
-      "anexos": "Annexes"
+      "anexos": "Annexes",
+      "descargarAnexo": "Télécharger {{nombre}}"
     },
     "sinEnvios": "Pas encore envoyé",
     "descargado_one": "téléchargé le {{fecha}}",
@@ -10632,7 +10633,7 @@
         "subido": "téléversé maintenant",
         "subir": "Téléverser un fichier",
         "elegir": "Choisir dans le référentiel",
-        "hint": "Les annexes sont jointes tant qu'elles tiennent, avec le PDF, dans {{max}} ; les autres se téléchargent depuis le lien de chaque destinataire. Ce que vous téléversez ici est conservé dans le dossier Rapports du site.",
+        "hint": "Les annexes sont jointes tant qu'elles tiennent, avec le PDF, dans {{max}} ; les autres se téléchargent depuis le lien de chaque destinataire. Ce que vous téléversez ici reste lié à cet envoi uniquement : il n'est pas conservé dans la documentation du site.",
         "elegirTitulo": "Choisir des annexes dans le référentiel",
         "elegirSub": "Vous ne pouvez ajouter que les documents que vous pouvez télécharger.",
         "donde": {

@@ -12329,7 +12329,8 @@
       "conAdjunto": "PDF adjunto y enlace de descarga",
       "soloEnlace": "Solo el enlace de descarga",
       "descarga": "Descarga",
-      "anexos": "Anexos"
+      "anexos": "Anexos",
+      "descargarAnexo": "Descargar {{nombre}}"
     },
     "sinEnvios": "Sin envíos todavía",
     "descargado_one": "descargado el {{fecha}}",
@@ -12377,7 +12378,7 @@
         "subido": "subido ahora",
         "subir": "Subir archivo",
         "elegir": "Elegir del repositorio",
-        "hint": "Los anexos van adjuntos mientras quepan, junto al PDF, en {{max}}; los demás se descargan desde el enlace de cada destinatario. Lo que subes aquí queda guardado en la carpeta Informes de la instalación.",
+        "hint": "Los anexos van adjuntos mientras quepan, junto al PDF, en {{max}}; los demás se descargan desde el enlace de cada destinatario. Lo que subes aquí queda unido solo a este envío: no se guarda en la documentación de la instalación.",
         "elegirTitulo": "Elegir anexos del repositorio",
         "elegirSub": "Solo puedes añadir los documentos que puedes descargar.",
         "donde": {

@@ -12329,7 +12329,8 @@
       "conAdjunto": "PDF attached and download link",
       "soloEnlace": "Download link only",
       "descarga": "Download",
-      "anexos": "Annexes"
+      "anexos": "Annexes",
+      "descargarAnexo": "Download {{nombre}}"
     },
     "sinEnvios": "Not sent yet",
     "descargado_one": "downloaded on {{fecha}}",
@@ -12377,7 +12378,7 @@
         "subido": "uploaded now",
         "subir": "Upload file",
         "elegir": "Choose from the repository",
-        "hint": "Annexes are attached while they fit, together with the PDF, in {{max}}; the rest can be downloaded from each recipient's link. What you upload here is kept in the site's Reports folder.",
+        "hint": "Annexes are attached while they fit, together with the PDF, in {{max}}; the rest can be downloaded from each recipient's link. What you upload here belongs to this sending only: it is not kept in the site's documentation.",
         "elegirTitulo": "Choose annexes from the repository",
         "elegirSub": "You can only add documents you are allowed to download.",
         "donde": {
