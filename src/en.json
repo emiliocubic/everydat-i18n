@@ -1575,7 +1575,8 @@
         "hist_auto_hint": "everything else",
         "files_img": "Images",
         "files_own": "Links to own documents",
-        "files_inh": "Links to model and type documents"
+        "files_inh": "Links to model and type documents",
+        "caract_comp": "System components"
       }
     },
     "avisoRepetido": {
