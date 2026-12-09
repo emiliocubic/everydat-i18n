@@ -6534,9 +6534,6 @@
     },
     "enConstruccion": {
       "tag": "Under construction",
-      "informes": "Inspection reports and conformity certificates, with the tenant's brand and in the client's language. They arrive with the reports layer.",
-      "documentos": "The instance's single archive: documents of clients, sites, items and inspections, with permissions per folder. The module already exists inside; the screen is missing.",
-      "explotacion": "Cross queries with filters over items and inspections, as in GestLínea. It arrives in its own layer.",
       "tagPrevista": "Planned",
       "notificaciones": "What's new in Everydat: improvements and changes in each release, which arrive continuously. With a badge in the menu while any is unread.",
       "repositorioSectorial": "The documents published by manufacturers (data sheets, manuals, declarations of conformity, certificates), looked up in the sector repository without copying them.",
@@ -6544,7 +6541,6 @@
       "calidadTitulo": "Data quality improvement tools",
       "calidad": "Find and fix incomplete, duplicated or inconsistent data, so that reports, notices and queries come out right.",
       "datosCuenta": "What is contracted and what is used: licence, modules, limits and actual usage of the instance.",
-      "configMarca": "How the company presents itself: trade name, logo, colours, legal entity details, language and electronic signature.",
       "notas": {
         "notificaciones": [
           {
@@ -6642,32 +6638,8 @@
               "Only the superadmin."
             ]
           }
-        ],
-        "configMarca": [
-          {
-            "titulo": "Today",
-            "puntos": [
-              "Until the screen is split, these settings live in Settings › Technical parameters, in the \"Brand and language\" group: trade name, colour, issuer details, logos, default language and seal."
-            ]
-          },
-          {
-            "titulo": "When it is split",
-            "puntos": [
-              "The whole \"Brand and language\" group will come here; Technical parameters keeps projects, reports, accreditations and budget.",
-              "What the menu proposal asks for and does not exist yet: typefaces and more colours."
-            ]
-          }
-        ],
-        "configTarifas": [
-          {
-            "titulo": "Today",
-            "puntos": [
-              "While this screen is being built, prices remain on the previous parameters screen, in the \"Budget parameters\" group."
-            ]
-          }
         ]
-      },
-      "configTarifas": "Prices of inspections by type and of the other products offered in proposals."
+      }
     },
     "sinPermiso": {
       "titulo": "No permission",
@@ -6701,7 +6673,7 @@
       "proyectos": "view projects",
       "propuestas": "view proposals",
       "papelera": "restore deleted items",
-      "mailCenter": "view the Mail Center"
+      "mailCenter": "view Communications"
     },
     "sinModulo": {
       "titulo": "Module not included",

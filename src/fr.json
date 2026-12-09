@@ -5698,10 +5698,7 @@
       "close": "Fermer"
     },
     "enConstruccion": {
-      "tag": "En construction",
-      "informes": "Les rapports de contrôle et les certificats de conformité, à la marque du tenant et dans la langue du client. Ils arrivent avec la couche des rapports.",
-      "documentos": "L'archive unique de l'instance : documents des clients, sites, équipements et contrôles, avec permissions par dossier. Le module existe déjà en interne ; l'écran manque.",
-      "explotacion": "Requêtes transversales avec filtres sur équipements et contrôles, comme dans GestLínea. Elle arrive dans sa couche."
+      "tag": "En construction"
     },
     "sinPermiso": {
       "titulo": "Sans permission",
@@ -5733,7 +5730,7 @@
       "proyectos": "voir les projets",
       "propuestas": "voir les propositions",
       "papelera": "restaurer les éléments supprimés",
-      "mailCenter": "consulter le Mail Center"
+      "mailCenter": "consulter les Communications"
     },
     "sinModulo": {
       "titulo": "Module non souscrit",

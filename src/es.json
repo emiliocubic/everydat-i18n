@@ -6534,9 +6534,6 @@
     },
     "enConstruccion": {
       "tag": "En construcción",
-      "informes": "Los informes de revisión y los certificados de conformidad, con la marca del tenant y en el idioma del cliente. Llegan con la capa de informes.",
-      "documentos": "El archivo único de la instancia: documentos de clientes, emplazamientos, equipos y revisiones, con permisos por carpeta. El módulo ya existe por dentro; falta la pantalla.",
-      "explotacion": "Consultas transversales con filtros sobre elementos y revisiones, como en GestLínea. Llega en su capa.",
       "tagPrevista": "Prevista",
       "notificaciones": "Las novedades de Everydat: mejoras y cambios de cada versión, que llegan de forma continua. Con una pastilla en el menú mientras haya alguna sin leer.",
       "repositorioSectorial": "Los documentos que publican los fabricantes (fichas técnicas, manuales, declaraciones de conformidad, certificados), consultados en el repositorio sectorial sin copiarlos.",
@@ -6544,7 +6541,6 @@
       "calidadTitulo": "Herramientas de mejora de calidad de datos",
       "calidad": "Encontrar y corregir datos incompletos, duplicados o incoherentes, para que informes, avisos y consultas salgan bien.",
       "datosCuenta": "Lo contratado y lo consumido: licencia, módulos, límites y uso real de la instancia.",
-      "configMarca": "Cómo se presenta la empresa: nombre comercial, logo, colores, datos de la razón social, idioma y firma electrónica.",
       "notas": {
         "notificaciones": [
           {
@@ -6642,32 +6638,8 @@
               "Solo el superadmin."
             ]
           }
-        ],
-        "configMarca": [
-          {
-            "titulo": "Hoy",
-            "puntos": [
-              "Mientras no se parta la pantalla, estos ajustes están en Configuración › Parámetros técnicos, en el grupo «Marca e idioma»: nombre comercial, color, datos del emisor, logos, idioma por defecto y sello."
-            ]
-          },
-          {
-            "titulo": "Cuando se parta",
-            "puntos": [
-              "Vendrá aquí el grupo «Marca e idioma» entero; Parámetros técnicos se queda con proyectos, informes, acreditaciones y presupuesto.",
-              "Lo que pide la propuesta de menú y aún no existe: tipografías y más colores."
-            ]
-          }
-        ],
-        "configTarifas": [
-          {
-            "titulo": "Hoy",
-            "puntos": [
-              "Mientras se construye esta pantalla, los precios siguen en la pantalla anterior de parámetros, grupo «Parámetros presupuestarios»."
-            ]
-          }
         ]
-      },
-      "configTarifas": "Precios de las revisiones por tipo y de los otros productos que se ofrecen en las propuestas."
+      }
     },
     "sinPermiso": {
       "titulo": "Sin permiso",
@@ -6701,7 +6673,7 @@
       "proyectos": "ver los proyectos",
       "propuestas": "ver las propuestas",
       "papelera": "recuperar lo eliminado",
-      "mailCenter": "ver el Mail Center"
+      "mailCenter": "ver Comunicaciones"
     },
     "sinModulo": {
       "titulo": "Módulo no contratado",
