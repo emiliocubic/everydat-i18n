@@ -4938,7 +4938,7 @@
           "cambiar_sobre_empresa": "Modifier le texte « À propos de notre entreprise »",
           "enviar_informe_one": "Envoyer la version {{numero}} du rapport {{informe}} à {{count}} contact",
           "enviar_informe_other": "Envoyer la version {{numero}} du rapport {{informe}} à {{count}} contacts",
-          "reenviar_envio_documento": "Renvoyer l'envoi {{envio}} du Mail Center",
+          "reenviar_envio_documento": "Renvoyer l'envoi {{envio}} depuis les Communications",
           "enviar_propuesta_one": "Envoyer la version {{numero}} de la proposition {{propuesta}} à {{count}} contact",
           "enviar_propuesta_other": "Envoyer la version {{numero}} de la proposition {{propuesta}} à {{count}} contacts",
           "enviar_parte_one": "Envoyer le bon {{parte}} à {{count}} contact",
@@ -6457,7 +6457,7 @@
       "envio": {
         "titulo": "Envoyer la version {{numero}}",
         "enviadas": "Envoyé au client",
-        "ninguna": "Aucune version envoyée par le Mail Center.",
+        "ninguna": "Aucune version envoyée par e-mail depuis l'application.",
         "avisos": "Avis de prochaine inspection",
         "sinAvisos": "Aucun avis de prochaine inspection n’a été envoyé pour ses sites.",
         "revision": "{{donde}} : {{fecha}}"
@@ -8400,7 +8400,7 @@
       "yaEmitidas_other": "{{count}} vérifications de ce rapport figurent déjà dans un autre rapport émis."
     },
     "listado": {
-      "enviadoHint": "Quand est parti le dernier e-mail accepté avec l'une de ses versions, par le Mail Center, ou quand il a été marqué remis par une autre voie.",
+      "enviadoHint": "Quand est parti le dernier e-mail accepté avec l'une de ses versions, depuis l'application, ou quand il a été marqué remis par une autre voie.",
       "verPdf": "Voir le PDF",
       "abriendo": "Ouverture du PDF…",
       "todosTipos": "Tous les types de rapport"
@@ -8413,7 +8413,7 @@
         "pendiente": "Non remis"
       },
       "marcar": "Marquer comme remis par une autre voie",
-      "marcarHint": "Pour ce qui a été remis hors du Mail Center : en main propre, par un autre e-mail… Il ne figure plus dans « Rapports non remis ».",
+      "marcarHint": "Pour ce qui a été remis hors de l'application : en main propre, par un autre e-mail… Il ne figure plus dans « Rapports non remis ».",
       "preguntaNota": "Comment a-t-il été remis ? Par exemple : « En main propre au chef de chantier ».",
       "marcadaOk": "Version marquée comme remise",
       "quitar": "Retirer la marque de remise",
@@ -10539,7 +10539,7 @@
     "no": "La licence de cette instance a expiré et elle est en lecture seule : on peut consulter, télécharger et exporter, mais pas créer ni modifier quoi que ce soit. Contactez Cubic."
   },
   "mailCenter": {
-    "titulo": "Mail Center",
+    "titulo": "Communications",
     "buscar": "Rechercher par destinataire ou objet…",
     "vacio": "Aucun e-mail n'a été envoyé",
     "vacioHint": "Tout ce que l'application envoie aux clients apparaît ici : pour l'instant, les avis automatiques.",
@@ -10575,7 +10575,7 @@
       "fin_vida": "Fin de vie"
     },
     "ficha": {
-      "volver": "Retour au Mail Center",
+      "volver": "Retour aux Communications",
       "reenviar": "Renvoyer",
       "reenviarConfirmar": "Le même e-mail sera renvoyé à {{a}}, comme un nouvel envoi. Celui-ci reste tel quel.",
       "reenviarEnCurso": "L'envoi est encore en cours : attendez de voir comment il se termine.",

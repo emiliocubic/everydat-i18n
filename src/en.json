@@ -5543,7 +5543,7 @@
           "quitar_permiso_carpeta_documentos": "Remove permission {{permiso}} from folder {{carpeta}}",
           "enviar_informe_one": "Send version {{numero}} of report {{informe}} to {{count}} contact",
           "enviar_informe_other": "Send version {{numero}} of report {{informe}} to {{count}} contacts",
-          "reenviar_envio_documento": "Resend email {{envio}} from the Mail Center",
+          "reenviar_envio_documento": "Resend email {{envio}} from Communications",
           "enviar_propuesta_one": "Send version {{numero}} of proposal {{propuesta}} to {{count}} contact",
           "enviar_propuesta_other": "Send version {{numero}} of proposal {{propuesta}} to {{count}} contacts",
           "enviar_parte_one": "Send work report {{parte}} to {{count}} contact",
@@ -7415,7 +7415,7 @@
       "envio": {
         "titulo": "Send version {{numero}}",
         "enviadas": "Sent to the client",
-        "ninguna": "No version sent through the Mail Center.",
+        "ninguna": "No version sent by email from the application.",
         "avisos": "Next inspection notices",
         "sinAvisos": "No next inspection notice has been sent for its sites.",
         "revision": "{{donde}}: {{fecha}}"
@@ -9736,7 +9736,7 @@
     "listado": {
       "todosClientes": "All clients",
       "todosEmplazamientos": "All sites",
-      "enviadoHint": "When the last accepted email with any of its versions went out, through the Mail Center, or when it was marked as delivered by other means.",
+      "enviadoHint": "When the last accepted email with any of its versions went out from the application, or when it was marked as delivered by other means.",
       "verPdf": "View the PDF",
       "abriendo": "Opening the PDF…",
       "todosTipos": "All report types"
@@ -9760,7 +9760,7 @@
         "pendiente": "Not delivered"
       },
       "marcar": "Mark as delivered by other means",
-      "marcarHint": "For what was delivered outside the Mail Center: by hand, by another email… It no longer shows in «Undelivered reports».",
+      "marcarHint": "For what was delivered outside the application: by hand, by another email… It no longer shows in «Undelivered reports».",
       "preguntaNota": "How was it delivered? For example: «By hand to the site manager».",
       "marcadaOk": "Version marked as delivered",
       "quitar": "Remove the delivered mark",
@@ -12265,7 +12265,7 @@
     "no": "The licence for this instance has expired and it is now read-only: you can view, download and export, but not add or change anything. Please contact Cubic."
   },
   "mailCenter": {
-    "titulo": "Mail Center",
+    "titulo": "Communications",
     "buscar": "Search by recipient or subject…",
     "vacio": "No emails have been sent",
     "vacioHint": "Everything the application sends to clients shows up here: for now, the automatic notices.",
@@ -12301,7 +12301,7 @@
       "fin_vida": "End of life"
     },
     "ficha": {
-      "volver": "Back to the Mail Center",
+      "volver": "Back to Communications",
       "reenviar": "Resend",
       "reenviarConfirmar": "The same email will be sent again to {{a}}, as a new send. This one stays as it is.",
       "reenviarEnCurso": "It is still being sent: wait to see how it ends.",

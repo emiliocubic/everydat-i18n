@@ -5543,7 +5543,7 @@
           "quitar_permiso_carpeta_documentos": "Quitar el permiso {{permiso}} de la carpeta {{carpeta}}",
           "enviar_informe_one": "Enviar la versión {{numero}} del informe {{informe}} a {{count}} contacto",
           "enviar_informe_other": "Enviar la versión {{numero}} del informe {{informe}} a {{count}} contactos",
-          "reenviar_envio_documento": "Reenviar el envío {{envio}} del Mail Center",
+          "reenviar_envio_documento": "Reenviar el envío {{envio}} de Comunicaciones",
           "enviar_propuesta_one": "Enviar la versión {{numero}} de la propuesta {{propuesta}} a {{count}} contacto",
           "enviar_propuesta_other": "Enviar la versión {{numero}} de la propuesta {{propuesta}} a {{count}} contactos",
           "enviar_parte_one": "Enviar el parte {{parte}} a {{count}} contacto",
@@ -7415,7 +7415,7 @@
       "envio": {
         "titulo": "Enviar la versión {{numero}}",
         "enviadas": "Enviado al cliente",
-        "ninguna": "Ninguna versión enviada por el Mail Center.",
+        "ninguna": "Ninguna versión enviada por correo desde la aplicación.",
         "avisos": "Avisos de próxima revisión",
         "sinAvisos": "No ha salido ningún aviso de próxima revisión a sus instalaciones.",
         "revision": "{{donde}}: {{fecha}}"
@@ -9736,7 +9736,7 @@
     "listado": {
       "todosClientes": "Todos los clientes",
       "todosEmplazamientos": "Todos los emplazamientos",
-      "enviadoHint": "Cuándo salió el último correo aceptado con alguna de sus versiones, por el Mail Center, o cuándo se marcó entregada por otra vía.",
+      "enviadoHint": "Cuándo salió el último correo aceptado con alguna de sus versiones, enviado desde la aplicación, o cuándo se marcó entregada por otra vía.",
       "verPdf": "Ver el PDF",
       "abriendo": "Abriendo el PDF…",
       "todosTipos": "Todos los tipos de informe"
@@ -9760,7 +9760,7 @@
         "pendiente": "Sin entregar"
       },
       "marcar": "Marcar entregada por otra vía",
-      "marcarHint": "Para lo que se entregó sin el Mail Center: en mano, por otro correo… Deja de salir en «Informes sin entregar».",
+      "marcarHint": "Para lo que se entregó fuera de la aplicación: en mano, por otro correo… Deja de salir en «Informes sin entregar».",
       "preguntaNota": "¿Cómo se entregó? Por ejemplo: «En mano al jefe de obra».",
       "marcadaOk": "Versión marcada como entregada",
       "quitar": "Quitar la marca de entregada",
@@ -12265,7 +12265,7 @@
     "no": "La licencia de esta instancia ha vencido y está en solo lectura: se puede consultar, descargar y exportar, pero no dar de alta ni cambiar nada. Contacta con Cubic."
   },
   "mailCenter": {
-    "titulo": "Mail Center",
+    "titulo": "Comunicaciones",
     "buscar": "Buscar por destinatario o asunto…",
     "vacio": "No ha salido ningún correo",
     "vacioHint": "Aquí aparece todo lo que la aplicación manda a los clientes: hoy, los avisos automáticos.",
@@ -12301,7 +12301,7 @@
       "fin_vida": "Fin de vida"
     },
     "ficha": {
-      "volver": "Volver al Mail Center",
+      "volver": "Volver a Comunicaciones",
       "reenviar": "Reenviar",
       "reenviarConfirmar": "Se mandará otra vez el mismo correo a {{a}}, como un envío nuevo. Este se queda como está.",
       "reenviarEnCurso": "Aún se está mandando: espera a ver cómo termina.",
