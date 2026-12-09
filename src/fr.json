@@ -893,7 +893,7 @@
       "errorGuardar": "Impossible d’enregistrer",
       "enlaceTrasGuardar": "Pourra être envoyé une fois la fiche enregistrée avec le compte du portail",
       "enlaceError": "Impossible de l’envoyer",
-      "contrasenaPorEnlace": "Personne ne définit son mot de passe : en lui donnant le compte, il reçoit ce lien pour le définir, et vous pouvez le lui renvoyer d'ici.",
+      "contrasenaPorEnlace": "Si vous ne définissez pas son mot de passe, en lui donnant le compte il reçoit ce lien pour le définir ; vous pouvez le lui renvoyer d'ici.",
       "creadoIncompleto": "Le contact est créé, mais tout ce qui était coché dans «Clients associés» n’a pas été enregistré : {{detalle}} Vérifiez ce qui reste et enregistrez à nouveau."
     },
     "eliminar": {
@@ -8137,6 +8137,7 @@
       "login_blocked_service": "Connexion bloquée (compte de service)",
       "password_changed": "Mot de passe modifié",
       "password_reset": "Mot de passe réinitialisé",
+      "password_set": "Mot de passe défini par une autre personne",
       "impersonate_start": "Usurpation démarrée",
       "impersonate_stop": "Usurpation terminée",
       "profile_updated": "Profil mis à jour",

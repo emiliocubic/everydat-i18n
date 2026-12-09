@@ -965,7 +965,7 @@
       "errorGuardar": "Could not save",
       "enlaceTrasGuardar": "Can be sent once the record is saved with the portal account",
       "enlaceError": "Could not be sent",
-      "contrasenaPorEnlace": "Nobody sets their password: when given the account they receive this link to set it, and you can send it again from here.",
+      "contrasenaPorEnlace": "If you don't set their password, when given the account they receive this link to set it; you can send it again from here.",
       "creadoIncompleto": "The contact has been created, but not everything ticked under «Associated clients» was saved: {{detalle}} Check what is there and save again."
     },
     "eliminar": {
@@ -9101,6 +9101,7 @@
       "login_blocked_service": "Sign in blocked (service account)",
       "password_changed": "Password changed",
       "password_reset": "Password reset",
+      "password_set": "Password set by someone else",
       "impersonate_start": "Impersonation started",
       "impersonate_stop": "Impersonation ended",
       "profile_updated": "Profile updated",

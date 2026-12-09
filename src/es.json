@@ -836,7 +836,7 @@
       "errorGuardar": "Error al guardar",
       "enlaceTrasGuardar": "Se podrá mandar cuando la ficha esté guardada con la cuenta del portal",
       "enlaceError": "No se ha podido mandar",
-      "contrasenaPorEnlace": "Nadie le pone la contraseña: al darle la cuenta le llega este enlace para que la ponga, y desde aquí se le vuelve a mandar.",
+      "contrasenaPorEnlace": "Si no le pones la contraseña, al darle la cuenta le llega este enlace para que la ponga; desde aquí se le vuelve a mandar.",
       "creadoIncompleto": "El contacto ya está creado, pero no se ha guardado todo lo marcado en «Clientes asociados»: {{detalle}} Revisa lo que ha quedado y vuelve a guardar."
     },
     "eliminar": {
@@ -9101,6 +9101,7 @@
       "login_blocked_service": "Acceso bloqueado (cuenta de servicio)",
       "password_changed": "Contraseña cambiada",
       "password_reset": "Contraseña restablecida",
+      "password_set": "Contraseña puesta por otra persona",
       "impersonate_start": "Suplantación iniciada",
       "impersonate_stop": "Suplantación finalizada",
       "profile_updated": "Perfil actualizado",
