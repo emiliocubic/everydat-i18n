@@ -6280,7 +6280,13 @@
           "gradoNinguna": "Su normativa no casa con ese tipo",
           "quitarPasan_zero": "«{{valor}}» sale de la lista: ningún equipo lo lleva y las referencias del catálogo que lo llevan pasan a «{{a}}»",
           "quitarVacian_zero": "«{{valor}}» sale de la lista: ningún equipo lo lleva y las referencias del catálogo que lo llevan se quedan sin el dato",
-          "quitarRetira_zero": "«{{valor}}» se retira: deja de ofrecerse, y las referencias del catálogo que lo llevan lo conservan"
+          "quitarRetira_zero": "«{{valor}}» se retira: deja de ofrecerse, y las referencias del catálogo que lo llevan lo conservan",
+          "noViaja": "«{{se_queda}}» viene del repositorio y no cambia: solo pasan los equipos, sin {{lista}} de «{{desaparece}}»",
+          "noViajaNormas_one": "la norma",
+          "noViajaNormas_other": "las {{count}} normas",
+          "noViajaCampos_one": "el campo",
+          "noViajaCampos_other": "los {{count}} campos",
+          "noViajaEan": "el EAN"
         },
         "reactivar": {
           "capacidades": "Vuelve con {{lista}}",

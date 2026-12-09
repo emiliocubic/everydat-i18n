@@ -6280,7 +6280,13 @@
           "gradoNinguna": "Its standards do not match that type",
           "quitarPasan_zero": "«{{valor}}» leaves the list: no item uses it, and the catalogue references that have it move to «{{a}}»",
           "quitarVacian_zero": "«{{valor}}» leaves the list: no item uses it, and the catalogue references that have it are left without the value",
-          "quitarRetira_zero": "«{{valor}}» is retired: no longer offered, and the catalogue references that have it keep it"
+          "quitarRetira_zero": "«{{valor}}» is retired: no longer offered, and the catalogue references that have it keep it",
+          "noViaja": "«{{se_queda}}» comes from the repository and doesn't change: only the items move, without {{lista}} of «{{desaparece}}»",
+          "noViajaNormas_one": "the standard",
+          "noViajaNormas_other": "the {{count}} standards",
+          "noViajaCampos_one": "the field",
+          "noViajaCampos_other": "the {{count}} fields",
+          "noViajaEan": "the EAN"
         },
         "reactivar": {
           "capacidades": "Comes back with {{lista}}",
