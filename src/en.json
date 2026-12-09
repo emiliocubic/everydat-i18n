@@ -9422,7 +9422,8 @@
       "anadido": "Added"
     },
     "seVanConLoEliminado_one": "One document only belongs here: it goes to the bin with it and comes back if it is restored.",
-    "seVanConLoEliminado_other": "{{count}} documents only belong here: they go to the bin with it and come back if it is restored."
+    "seVanConLoEliminado_other": "{{count}} documents only belong here: they go to the bin with it and come back if it is restored.",
+    "pesado": "Over {{mb}} MB: it will be slow to open, especially in the app"
   },
   "informes": {
     "titulo": "Reports",

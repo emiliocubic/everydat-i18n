@@ -10081,7 +10081,8 @@
       "anadido": "Ajouté"
     },
     "seVanConLoEliminado_one": "Un document n'est rattaché qu'ici : il part à la corbeille avec et revient s'il est restauré.",
-    "seVanConLoEliminado_other": "{{count}} documents ne sont rattachés qu'ici : ils partent à la corbeille avec et reviennent s'il est restauré."
+    "seVanConLoEliminado_other": "{{count}} documents ne sont rattachés qu'ici : ils partent à la corbeille avec et reviennent s'il est restauré.",
+    "pesado": "Plus de {{mb}} Mo : il sera lent à ouvrir, surtout dans l'application"
   },
   "preguntasIa": {
     "intro": "Ce qu'un utilisateur demanderait à Sherpa dans chaque domaine, s'il sait y répondre aujourd'hui et ce qui manque au serveur pour y répondre. Les principales sont les suggestions que Sherpa propose à l'ouverture sur les écrans de leur domaine ; dans un domaine sans questions principales, il propose les habituelles.",

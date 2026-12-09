@@ -9422,7 +9422,8 @@
       "anadido": "Añadido"
     },
     "seVanConLoEliminado_one": "Un documento solo cuelga de aquí: se va a la papelera con ello y vuelve si se recupera.",
-    "seVanConLoEliminado_other": "{{count}} documentos solo cuelgan de aquí: se van a la papelera con ello y vuelven si se recupera."
+    "seVanConLoEliminado_other": "{{count}} documentos solo cuelgan de aquí: se van a la papelera con ello y vuelven si se recupera.",
+    "pesado": "Pesa más de {{mb}} MB: tardará en abrirse, sobre todo en la app"
   },
   "informes": {
     "titulo": "Informes",
