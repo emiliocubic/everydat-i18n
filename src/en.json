@@ -12450,7 +12450,9 @@
     "titulo": "Warning",
     "aviso_zero": "An intervention of this type dated today already exists. Check that it is not a duplicate of the same event.",
     "aviso_one": "An intervention of this type dated only {{count}} day ago already exists. Check that it is not a duplicate of the same event.",
-    "aviso_other": "An intervention of this type dated only {{count}} days ago already exists. Check that it is not a duplicate of the same event."
+    "aviso_other": "An intervention of this type dated only {{count}} days ago already exists. Check that it is not a duplicate of the same event.",
+    "instalacionTitulo": "WARNING",
+    "instalacion": "An installation already exists for this equipment, dated {{fecha}}."
   },
   "usoChecklists": {
     "campo": "Checklists",

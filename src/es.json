@@ -12450,7 +12450,9 @@
     "titulo": "Atención",
     "aviso_zero": "Ya existe una actuación de este tipo fechada hoy mismo, compruebe que no se trata de una duplicación del mismo evento.",
     "aviso_one": "Ya existe una actuación de este tipo fechada hace solo {{count}} día, compruebe que no se trata de una duplicación del mismo evento.",
-    "aviso_other": "Ya existe una actuación de este tipo fechada hace solo {{count}} días, compruebe que no se trata de una duplicación del mismo evento."
+    "aviso_other": "Ya existe una actuación de este tipo fechada hace solo {{count}} días, compruebe que no se trata de una duplicación del mismo evento.",
+    "instalacionTitulo": "AVISO",
+    "instalacion": "Ya existe una instalación para este equipo, fechada el día {{fecha}}."
   },
   "usoChecklists": {
     "campo": "Checklists",

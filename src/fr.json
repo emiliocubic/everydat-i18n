@@ -10724,7 +10724,9 @@
     "titulo": "Attention",
     "aviso_zero": "Une intervention de ce type datée d’aujourd’hui existe déjà. Vérifiez qu’il ne s’agit pas d’un doublon du même événement.",
     "aviso_one": "Une intervention de ce type datée d’il y a seulement {{count}} jour existe déjà. Vérifiez qu’il ne s’agit pas d’un doublon du même événement.",
-    "aviso_other": "Une intervention de ce type datée d’il y a seulement {{count}} jours existe déjà. Vérifiez qu’il ne s’agit pas d’un doublon du même événement."
+    "aviso_other": "Une intervention de ce type datée d’il y a seulement {{count}} jours existe déjà. Vérifiez qu’il ne s’agit pas d’un doublon du même événement.",
+    "instalacionTitulo": "AVERTISSEMENT",
+    "instalacion": "Une installation existe déjà pour cet équipement, datée du {{fecha}}."
   },
   "usoChecklists": {
     "campo": "Check-lists",
