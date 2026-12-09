@@ -3924,7 +3924,6 @@
       "vidaUtil": "Vida útil máxima (años)",
       "vidaUtilShort": "Vida útil máx. {{n}} años",
       "fechasEmpty": "Ninguna fecha de referencia en uso.",
-      "fechasHint": "Qué fechas se piden y su vida útil se configuran en <0>Caracterización</0>, en modo global o por tipo.",
       "imagen": {
         "hint": "Imagen del tipo",
         "guardaPrimero": "Guarda el tipo para añadirle imagen",
@@ -6537,7 +6536,6 @@
       "tag": "En construcción",
       "informes": "Los informes de revisión y los certificados de conformidad, con la marca del tenant y en el idioma del cliente. Llegan con la capa de informes.",
       "documentos": "El archivo único de la instancia: documentos de clientes, emplazamientos, equipos y revisiones, con permisos por carpeta. El módulo ya existe por dentro; falta la pantalla.",
-      "mailCenter": "El registro de avisos automáticos y el envío manual de correos a los clientes, como en GestLínea. Llega con la capa de avisos.",
       "explotacion": "Consultas transversales con filtros sobre elementos y revisiones, como en GestLínea. Llega en su capa.",
       "tagPrevista": "Prevista",
       "notificaciones": "Las novedades de Everydat: mejoras y cambios de cada versión, que llegan de forma continua. Con una pastilla en el menú mientras haya alguna sin leer.",
@@ -11048,8 +11046,7 @@
       "aria": "Vistas de acreditaciones",
       "documentos": "Listado y descargas",
       "matriz": "Control de fechas",
-      "pendientes": "Renovaciones",
-      "configuracion": "Personalización"
+      "pendientes": "Renovaciones"
     },
     "estado": {
       "vigente": "Vigente",
@@ -11102,7 +11099,7 @@
       "ver": "Ver el fichero",
       "descargarSeleccion": "Descargar en un ZIP",
       "descargarEmpresa": "Acreditaciones de la empresa",
-      "descargarEmpresaHint": "Descarga en un ZIP los documentos de empresa que sirven hoy (vigentes, próximos a caducar o sin caducidad)."
+      "descargarEmpresaHint": "Descarga en un ZIP los documentos de empresa que sirven hoy: los vigentes, aunque estén a punto de caducar, y los que no caducan."
     },
     "form": {
       "etiqueta": "Documento acreditativo",
@@ -11117,7 +11114,7 @@
       "buscarPersona": "Buscar persona…",
       "buscarTipo": "Buscar tipo de acreditación…",
       "elegirEntidad": "Elige quién lo emite",
-      "entidadHelp": "Una entidad del listado o una marca del catálogo. Si no está, dala de alta antes (Personalización o Catálogo).",
+      "entidadHelp": "Una entidad del listado o una marca del catálogo. Si no está, dala de alta antes: las entidades, en Configuración › tu empresa › Acreditaciones; las marcas, en el Catálogo.",
       "nombreHelp": "Cómo se llama el documento, por ejemplo «Diploma curso trabajos en altura, 8 h».",
       "validezHelp": "La que figura en el documento. Si se deja vacía, no caduca.",
       "ficheroHelp": "Un único fichero, PDF o imagen. Si tiene anverso y reverso, en un solo PDF.",
@@ -11185,7 +11182,6 @@
       "activoHelp": "Un tipo desactivado deja de ofrecerse en documentos nuevos y se conserva en los que ya lo llevan.",
       "documentos": "Documentos",
       "deSerie": "De serie",
-      "deSerieHint": "Viene en el juego predefinido de Everydat. Se puede renombrar y desactivar.",
       "activar": "Activar",
       "activado": "Activado.",
       "desactivado": "Desactivado.",
@@ -11215,7 +11211,7 @@
       "tab": "Acreditaciones",
       "subir": "Subir documento",
       "descargar": "Descargar sus acreditaciones",
-      "descargarHint": "Descarga en un ZIP los documentos de esta persona que sirven hoy (vigentes, próximos a caducar o sin caducidad).",
+      "descargarHint": "Descarga en un ZIP los documentos de esta persona que sirven hoy: los vigentes, aunque estén a punto de caducar, y los que no caducan.",
       "situacion": "Situación por tipo de acreditación",
       "historico": "Histórico",
       "cubre": "Documento que la cubre",

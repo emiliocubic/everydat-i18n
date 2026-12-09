@@ -3924,7 +3924,6 @@
       "vidaUtil": "Max. service life (years)",
       "vidaUtilShort": "Max. service life {{n}} years",
       "fechasEmpty": "No reference date in use.",
-      "fechasHint": "Which dates are requested and their service life are set in <0>Characterization</0>, globally or per type.",
       "imagen": {
         "hint": "Type image",
         "guardaPrimero": "Save the type to add an image",
@@ -6537,7 +6536,6 @@
       "tag": "Under construction",
       "informes": "Inspection reports and conformity certificates, with the tenant's brand and in the client's language. They arrive with the reports layer.",
       "documentos": "The instance's single archive: documents of clients, sites, items and inspections, with permissions per folder. The module already exists inside; the screen is missing.",
-      "mailCenter": "The log of automatic notices and manual e-mails to clients, as in GestLínea. It arrives with the notices layer.",
       "explotacion": "Cross queries with filters over items and inspections, as in GestLínea. It arrives in its own layer.",
       "tagPrevista": "Planned",
       "notificaciones": "What's new in Everydat: improvements and changes in each release, which arrive continuously. With a badge in the menu while any is unread.",
@@ -11048,8 +11046,7 @@
       "aria": "Accreditation views",
       "documentos": "List and downloads",
       "matriz": "Date control",
-      "pendientes": "Renewals",
-      "configuracion": "Customisation"
+      "pendientes": "Renewals"
     },
     "estado": {
       "vigente": "Valid",
@@ -11102,7 +11099,7 @@
       "ver": "View file",
       "descargarSeleccion": "Download as ZIP",
       "descargarEmpresa": "Company accreditations",
-      "descargarEmpresaHint": "Downloads as a ZIP the company documents that are good today (valid, expiring soon or with no expiry)."
+      "descargarEmpresaHint": "Downloads as a ZIP the company documents that are good today: the valid ones, even if about to expire, and those with no expiry."
     },
     "form": {
       "etiqueta": "Accreditation document",
@@ -11117,7 +11114,7 @@
       "buscarPersona": "Search person…",
       "buscarTipo": "Search accreditation type…",
       "elegirEntidad": "Choose who issues it",
-      "entidadHelp": "A body from the list or a brand from the catalogue. If it is not there, add it first (Customisation or Catalogue).",
+      "entidadHelp": "A body from the list or a brand from the catalogue. If it is not there, add it first: bodies in Settings › your company › Accreditations; brands in the Catalogue.",
       "nombreHelp": "What the document is called, e.g. «Work at height course diploma, 8 h».",
       "validezHelp": "As stated on the document. If left empty, it does not expire.",
       "ficheroHelp": "A single file, PDF or image. If it has two sides, in a single PDF.",
@@ -11185,7 +11182,6 @@
       "activoHelp": "A deactivated type is no longer offered for new documents and is kept in the ones that already use it.",
       "documentos": "Documents",
       "deSerie": "Built-in",
-      "deSerieHint": "Comes with Everydat's predefined set. It can be renamed and deactivated.",
       "activar": "Activate",
       "activado": "Activated.",
       "desactivado": "Deactivated.",
@@ -11215,7 +11211,7 @@
       "tab": "Accreditations",
       "subir": "Upload document",
       "descargar": "Download their accreditations",
-      "descargarHint": "Downloads as a ZIP this person's documents that are good today (valid, expiring soon or with no expiry).",
+      "descargarHint": "Downloads as a ZIP this person's documents that are good today: the valid ones, even if about to expire, and those with no expiry.",
       "situacion": "Situation by accreditation type",
       "historico": "History",
       "cubre": "Covering document",

@@ -3760,7 +3760,6 @@
       "vidaUtil": "Durée de vie max. (années)",
       "vidaUtilShort": "Durée de vie max. {{n}} ans",
       "fechasEmpty": "Aucune date de référence utilisée.",
-      "fechasHint": "Les dates demandées et leur durée de vie se règlent dans <0>Caractérisation</0>, en mode global ou par type.",
       "imagen": {
         "hint": "Image du type",
         "guardaPrimero": "Enregistrez le type pour ajouter une image",
@@ -5702,7 +5701,6 @@
       "tag": "En construction",
       "informes": "Les rapports de contrôle et les certificats de conformité, à la marque du tenant et dans la langue du client. Ils arrivent avec la couche des rapports.",
       "documentos": "L'archive unique de l'instance : documents des clients, sites, équipements et contrôles, avec permissions par dossier. Le module existe déjà en interne ; l'écran manque.",
-      "mailCenter": "Le registre des avis automatiques et l'envoi manuel de courriels aux clients, comme dans GestLínea. Il arrive avec la couche des avis.",
       "explotacion": "Requêtes transversales avec filtres sur équipements et contrôles, comme dans GestLínea. Elle arrive dans sa couche."
     },
     "sinPermiso": {
@@ -9663,8 +9661,7 @@
       "aria": "Vues des habilitations",
       "documentos": "Liste et téléchargements",
       "matriz": "Suivi des dates",
-      "pendientes": "Renouvellements",
-      "configuracion": "Personnalisation"
+      "pendientes": "Renouvellements"
     },
     "estado": {
       "vigente": "En vigueur",
@@ -9717,7 +9714,7 @@
       "ver": "Voir le fichier",
       "descargarSeleccion": "Télécharger en ZIP",
       "descargarEmpresa": "Habilitations de l'entreprise",
-      "descargarEmpresaHint": "Télécharge en ZIP les documents de l'entreprise valables aujourd'hui (en vigueur, expirant bientôt ou sans expiration)."
+      "descargarEmpresaHint": "Télécharge en ZIP les documents de l'entreprise valables aujourd'hui : ceux en vigueur, même sur le point d'expirer, et ceux sans expiration."
     },
     "form": {
       "etiqueta": "Document d'habilitation",
@@ -9732,7 +9729,7 @@
       "buscarPersona": "Rechercher une personne…",
       "buscarTipo": "Rechercher un type d'habilitation…",
       "elegirEntidad": "Choisissez l'émetteur",
-      "entidadHelp": "Un organisme de la liste ou une marque du catalogue. S'il n'y est pas, créez-le d'abord (Personnalisation ou Catalogue).",
+      "entidadHelp": "Un organisme de la liste ou une marque du catalogue. S'il n'y est pas, créez-le d'abord : les organismes dans Configuration › votre entreprise › Accréditations ; les marques dans le Catalogue.",
       "nombreHelp": "Le nom du document, par exemple « Diplôme travaux en hauteur, 8 h ».",
       "validezHelp": "Celle indiquée sur le document. Vide, il n'expire pas.",
       "ficheroHelp": "Un seul fichier, PDF ou image. Recto-verso dans un seul PDF.",
@@ -9800,7 +9797,6 @@
       "activoHelp": "Un type désactivé n'est plus proposé pour les nouveaux documents et reste dans ceux qui l'utilisent.",
       "documentos": "Documents",
       "deSerie": "Prédéfini",
-      "deSerieHint": "Fait partie du jeu prédéfini d'Everydat. Il peut être renommé et désactivé.",
       "activar": "Activer",
       "activado": "Activé.",
       "desactivado": "Désactivé.",
@@ -9830,7 +9826,7 @@
       "tab": "Habilitations",
       "subir": "Déposer un document",
       "descargar": "Télécharger ses habilitations",
-      "descargarHint": "Télécharge en ZIP les documents de cette personne valables aujourd'hui (en vigueur, expirant bientôt ou sans expiration).",
+      "descargarHint": "Télécharge en ZIP les documents de cette personne valables aujourd'hui : ceux en vigueur, même sur le point d'expirer, et ceux sans expiration.",
       "situacion": "Situation par type d'habilitation",
       "historico": "Historique",
       "cubre": "Document qui la couvre",
