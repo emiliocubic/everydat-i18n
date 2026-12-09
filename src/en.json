@@ -4415,6 +4415,16 @@
         "hint": "Each document comes in the version in these languages or, if there is none, the one that includes them alongside others. Instructions, declaration of conformity, checklist and inspection guide always come, in whatever language there is (English if available). The change applies at once and deletes nothing.",
         "ninguno": "Choose at least one language.",
         "cjk": "Chinese, Japanese or Korean"
+      },
+      "multicomponente": {
+        "titulo": "Multi-component systems",
+        "desc": "Whether the company works with multi-component systems: equipment such as a lifeline, with its anchors, cable and shuttle.",
+        "usar": "Use multi-component systems",
+        "noUsar": "Do not use multi-component systems",
+        "hintUsar": "Each model can be made multi-component from its record, and its components can be recorded on each item.",
+        "hintNoUsar": "No model can be multi-component and nothing about components is shown: neither in the catalogue nor when registering items.",
+        "hayModelos_one": "There is one multi-component model: to stop using them, switch it off first in its record.",
+        "hayModelos_other": "There are {{count}} multi-component models: to stop using them, switch them off first in their records."
       }
     },
     "caracterizacion": {
@@ -5565,7 +5575,8 @@
           "marcar_informe_entregado": "Mark version {{numero}} of report {{informe}} as delivered by other means (note: {{nota}})",
           "marcar_informe_entregado_sinNota": "Mark version {{numero}} of report {{informe}} as delivered by other means",
           "desmarcar_informe_entregado": "Remove the “delivered by other means” mark from version {{numero}} of report {{informe}}",
-          "cambiar_idiomas_documentos": "Change the languages of manufacturer documents"
+          "cambiar_idiomas_documentos": "Change the languages of manufacturer documents",
+          "cambiar_uso_multicomponente": "Change whether multi-component systems are used"
         },
         "persona": "This is {{nombre}} ({{email}})",
         "pasaAClientes": "They see no clients today: they will start seeing the ones assigned to them.",
@@ -6379,7 +6390,8 @@
             "bloque_quitado_other": "The block «{{sujeto}}» is removed with its {{count}} products",
             "apto_naranja": "A pass with a notice or qualifier, in orange in the report",
             "usa_checklists": "Checklists by default",
-            "idiomas_documentos": "Languages of manufacturer documents"
+            "idiomas_documentos": "Languages of manufacturer documents",
+            "usa_multicomponente": "Uses multi-component systems"
           },
           "valor": {
             "si": "yes",

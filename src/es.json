@@ -4415,6 +4415,16 @@
         "hint": "De cada documento sale la versión en estos idiomas o, si no la hay, la que los incluye junto a otros. Las instrucciones, la declaración de conformidad, el checklist y la guía de revisión salen siempre, en el idioma que haya (en inglés si lo hay). Cambiarlo vale al momento y no borra nada.",
         "ninguno": "Elige al menos un idioma.",
         "cjk": "Chino, japonés o coreano"
+      },
+      "multicomponente": {
+        "titulo": "Sistemas multicomponente",
+        "desc": "Si la empresa trabaja con sistemas multicomponente: equipos como una línea de vida, con sus anclajes, su cable y su carro.",
+        "usar": "Usar sistemas multicomponente",
+        "noUsar": "No usar sistemas multicomponente",
+        "hintUsar": "Cada modelo puede ser multicomponente desde su ficha, y sus componentes se pueden apuntar en cada equipo.",
+        "hintNoUsar": "Ningún modelo puede ser multicomponente y no se ve nada de componentes: ni en el catálogo ni al dar de alta equipos.",
+        "hayModelos_one": "Hay un modelo multicomponente: para dejar de usarlos, apágalo antes en su ficha.",
+        "hayModelos_other": "Hay {{count}} modelos multicomponente: para dejar de usarlos, apágalos antes en su ficha."
       }
     },
     "caracterizacion": {
@@ -5565,7 +5575,8 @@
           "marcar_informe_entregado": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía (nota: {{nota}})",
           "marcar_informe_entregado_sinNota": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía",
           "desmarcar_informe_entregado": "Quitar la marca «entregada por otra vía» de la versión {{numero}} del informe {{informe}}",
-          "cambiar_idiomas_documentos": "Cambiar los idiomas de los documentos del fabricante"
+          "cambiar_idiomas_documentos": "Cambiar los idiomas de los documentos del fabricante",
+          "cambiar_uso_multicomponente": "Cambiar si se usan sistemas multicomponente"
         },
         "persona": "Es {{nombre}} ({{email}})",
         "pasaAClientes": "Hoy no ve ningún cliente: pasará a ver los que se le asignen.",
@@ -6379,7 +6390,8 @@
             "bloque_quitado_other": "Se quita el bloque «{{sujeto}}» con sus {{count}} productos",
             "apto_naranja": "El apto con aviso o matización, en naranja en el informe",
             "usa_checklists": "Con checklists de serie",
-            "idiomas_documentos": "Idiomas de los documentos del fabricante"
+            "idiomas_documentos": "Idiomas de los documentos del fabricante",
+            "usa_multicomponente": "Usa sistemas multicomponente"
           },
           "valor": {
             "si": "sí",

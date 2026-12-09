@@ -4233,6 +4233,16 @@
         "usar": "Utiliser les bons de travail",
         "hintOn": "Activés : l'exécution du projet affiche sa bande de bons.",
         "hintOff": "Désactivés : rien n'est affiché sur les bons et on ne peut pas en créer. Ceux qui existent restent tels quels."
+      },
+      "multicomponente": {
+        "titulo": "Systèmes multicomposants",
+        "desc": "Si l'entreprise travaille avec des systèmes multicomposants : des équipements comme une ligne de vie, avec ses ancrages, son câble et son coulisseau.",
+        "usar": "Utiliser les systèmes multicomposants",
+        "noUsar": "Ne pas utiliser les systèmes multicomposants",
+        "hintUsar": "Chaque modèle peut devenir multicomposant depuis sa fiche, et ses composants peuvent être saisis sur chaque équipement.",
+        "hintNoUsar": "Aucun modèle ne peut être multicomposant et rien ne s'affiche sur les composants : ni dans le catalogue ni lors de l'enregistrement des équipements.",
+        "hayModelos_one": "Il y a un modèle multicomposant : pour ne plus les utiliser, désactivez-le d'abord dans sa fiche.",
+        "hayModelos_other": "Il y a {{count}} modèles multicomposants : pour ne plus les utiliser, désactivez-les d'abord dans leurs fiches."
       }
     },
     "caracterizacion": {
@@ -4952,7 +4962,8 @@
           "cambiar_uso_checklists": "Modifier l'utilisation des check-lists par défaut",
           "marcar_informe_entregado": "Marquer la version {{numero}} du rapport {{informe}} comme remise par une autre voie (note : {{nota}})",
           "marcar_informe_entregado_sinNota": "Marquer la version {{numero}} du rapport {{informe}} comme remise par une autre voie",
-          "desmarcar_informe_entregado": "Retirer la marque « remise par une autre voie » de la version {{numero}} du rapport {{informe}}"
+          "desmarcar_informe_entregado": "Retirer la marque « remise par une autre voie » de la version {{numero}} du rapport {{informe}}",
+          "cambiar_uso_multicomponente": "Modifier l'utilisation des systèmes multicomposants"
         },
         "persona": "C'est {{nombre}} ({{email}})",
         "pasaAClientes": "Cette personne ne voit aucun client aujourd'hui : elle verra ceux qui lui sont attribués.",
@@ -5561,7 +5572,8 @@
             "bloque_quitado_one": "Le bloc « {{sujeto}} » est retiré avec son produit",
             "bloque_quitado_other": "Le bloc « {{sujeto}} » est retiré avec ses {{count}} produits",
             "apto_naranja": "Le conforme avec avis ou réserve, en orange dans le rapport",
-            "usa_checklists": "Check-lists par défaut"
+            "usa_checklists": "Check-lists par défaut",
+            "usa_multicomponente": "Utilise les systèmes multicomposants"
           },
           "valor": {
             "si": "oui",
