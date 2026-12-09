@@ -4406,6 +4406,13 @@
         "usar": "Use work reports",
         "hintOn": "On: the project's execution shows its work reports band.",
         "hintOff": "Off: nothing about work reports is shown and none can be created. Existing ones stay as they were."
+      },
+      "documentos": {
+        "titulo": "Manufacturer documentation",
+        "desc": "Which languages the documents coming from the manufacturer repository are shown and kept in.",
+        "hint": "Each document comes in the version in these languages or, if there is none, the one that includes them alongside others. Instructions, declaration of conformity, checklist and inspection guide always come, in whatever language there is (English if available). The change applies at once and deletes nothing.",
+        "ninguno": "Choose at least one language.",
+        "cjk": "Chinese, Japanese or Korean"
       }
     },
     "caracterizacion": {
@@ -5555,7 +5562,8 @@
           "cambiar_uso_checklists": "Change whether checklists are used by default",
           "marcar_informe_entregado": "Mark version {{numero}} of report {{informe}} as delivered by other means (note: {{nota}})",
           "marcar_informe_entregado_sinNota": "Mark version {{numero}} of report {{informe}} as delivered by other means",
-          "desmarcar_informe_entregado": "Remove the “delivered by other means” mark from version {{numero}} of report {{informe}}"
+          "desmarcar_informe_entregado": "Remove the “delivered by other means” mark from version {{numero}} of report {{informe}}",
+          "cambiar_idiomas_documentos": "Change the languages of manufacturer documents"
         },
         "persona": "This is {{nombre}} ({{email}})",
         "pasaAClientes": "They see no clients today: they will start seeing the ones assigned to them.",
@@ -6368,7 +6376,8 @@
             "bloque_quitado_one": "The block «{{sujeto}}» is removed with its product",
             "bloque_quitado_other": "The block «{{sujeto}}» is removed with its {{count}} products",
             "apto_naranja": "A pass with a notice or qualifier, in orange in the report",
-            "usa_checklists": "Checklists by default"
+            "usa_checklists": "Checklists by default",
+            "idiomas_documentos": "Languages of manufacturer documents"
           },
           "valor": {
             "si": "yes",

@@ -4406,6 +4406,13 @@
         "usar": "Usar partes de trabajo",
         "hintOn": "Activados: la ejecución del proyecto lleva su banda de partes.",
         "hintOff": "Desactivados: no se enseña nada de partes y no se pueden crear. Los que ya hubiera se quedan como estaban."
+      },
+      "documentos": {
+        "titulo": "Documentación del fabricante",
+        "desc": "En qué idiomas se ven y se guardan los documentos que llegan del repositorio de fabricantes.",
+        "hint": "De cada documento sale la versión en estos idiomas o, si no la hay, la que los incluye junto a otros. Las instrucciones, la declaración de conformidad, el checklist y la guía de revisión salen siempre, en el idioma que haya (en inglés si lo hay). Cambiarlo vale al momento y no borra nada.",
+        "ninguno": "Elige al menos un idioma.",
+        "cjk": "Chino, japonés o coreano"
       }
     },
     "caracterizacion": {
@@ -5555,7 +5562,8 @@
           "cambiar_uso_checklists": "Cambiar si se trabaja con checklists de serie",
           "marcar_informe_entregado": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía (nota: {{nota}})",
           "marcar_informe_entregado_sinNota": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía",
-          "desmarcar_informe_entregado": "Quitar la marca «entregada por otra vía» de la versión {{numero}} del informe {{informe}}"
+          "desmarcar_informe_entregado": "Quitar la marca «entregada por otra vía» de la versión {{numero}} del informe {{informe}}",
+          "cambiar_idiomas_documentos": "Cambiar los idiomas de los documentos del fabricante"
         },
         "persona": "Es {{nombre}} ({{email}})",
         "pasaAClientes": "Hoy no ve ningún cliente: pasará a ver los que se le asignen.",
@@ -6368,7 +6376,8 @@
             "bloque_quitado_one": "Se quita el bloque «{{sujeto}}» con su producto",
             "bloque_quitado_other": "Se quita el bloque «{{sujeto}}» con sus {{count}} productos",
             "apto_naranja": "El apto con aviso o matización, en naranja en el informe",
-            "usa_checklists": "Con checklists de serie"
+            "usa_checklists": "Con checklists de serie",
+            "idiomas_documentos": "Idiomas de los documentos del fabricante"
           },
           "valor": {
             "si": "sí",
