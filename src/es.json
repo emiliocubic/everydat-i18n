@@ -1456,6 +1456,8 @@
     "sistema": {
       "notaAlta": "Despiece del modelo. Completarlo no es obligatorio para crear el elemento: puedes dejarlo a medias y terminarlo después desde su ficha.",
       "notaUnidades": "Seleccione solo UNA unidad si el alta es de sistemas o equipos multicomponente.",
+      "sinComponentes": "Sin componentes",
+      "sinComponentesHint": "Los sistemas multicomponente se dan de alta sin sus componentes, y tantos como se quiera. Los componentes se pueden rellenar después desde la ficha de cada uno.",
       "estructurales": "Componentes estructurales",
       "funcionales": "Componentes funcionales",
       "funcionalesHint": "Equipos con nº de serie propio ya dados de alta en esta carpeta. Al asignarlos forman un conjunto con el sistema.",

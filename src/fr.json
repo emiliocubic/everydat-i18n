@@ -1449,6 +1449,8 @@
     "sistema": {
       "notaAlta": "Nomenclature du modèle. La compléter n'est pas obligatoire pour créer l'élément : vous pouvez la terminer plus tard depuis sa fiche.",
       "notaUnidades": "Sélectionnez une SEULE unité pour enregistrer des systèmes ou équipements multicomposants.",
+      "sinComponentes": "Sans composants",
+      "sinComponentesHint": "Les systèmes multicomposants sont enregistrés sans leurs composants, autant que vous le souhaitez. Les composants peuvent être complétés plus tard depuis la fiche de chacun.",
       "estructurales": "Composants structurels",
       "funcionales": "Composants fonctionnels",
       "funcionalesHint": "Équipements avec leur propre numéro de série déjà enregistrés dans ce dossier. Une fois affectés, ils forment un ensemble avec le système.",

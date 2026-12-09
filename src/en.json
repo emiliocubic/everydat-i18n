@@ -1585,6 +1585,8 @@
     "sistema": {
       "notaAlta": "Model breakdown. Completing it is not required to create the item: you can leave it half done and finish it later from its record.",
       "notaUnidades": "Select only ONE unit when registering multi-component systems or equipment.",
+      "sinComponentes": "Without components",
+      "sinComponentesHint": "Multi-component systems are registered without their components, as many as you like. The components can be filled in later from each one's record.",
       "estructurales": "Structural components",
       "funcionales": "Functional components",
       "funcionalesHint": "Equipment with its own serial number already registered in this folder. When assigned they form a set with the system.",
