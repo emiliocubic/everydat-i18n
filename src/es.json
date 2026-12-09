@@ -3224,7 +3224,11 @@
             "sustituido": "Motivo: el fabricante lo ha sustituido por otro; se guardan los dos.",
             "retirado_por_error": "Motivo: estaba en este modelo por error.",
             "fabricante_sale": "Motivo: el fabricante ha salido del repositorio; lo ya copiado se queda."
-          }
+          },
+          "fabricados": "Equipos fabricados: {{desde}} – {{hasta}}",
+          "fabricadosDesde": "Equipos fabricados: desde {{desde}}",
+          "fabricadosAyuda": "Según el repositorio, los equipos fabricados en esas fechas llevan esta declaración. Es aproximado. No es una caducidad: sigue valiendo para esos equipos toda su vida útil.",
+          "fabricadosSinFinal": "Equipos fabricados: desde {{desde}} (el final aún no se sabe)"
         },
         "nElementos_one": "{{count}} elemento",
         "nElementos_other": "{{count}} elementos",

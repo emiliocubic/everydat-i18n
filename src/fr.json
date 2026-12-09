@@ -3062,7 +3062,11 @@
             "sustituido": "Motif : le fabricant l’a remplacé par un autre ; les deux sont conservés.",
             "retirado_por_error": "Motif : il figurait sur ce modèle par erreur.",
             "fabricante_sale": "Motif : le fabricant a quitté le référentiel ; ce qui a déjà été copié reste."
-          }
+          },
+          "fabricados": "Équipements fabriqués : {{desde}} – {{hasta}}",
+          "fabricadosDesde": "Équipements fabriqués : depuis le {{desde}}",
+          "fabricadosAyuda": "Selon le référentiel, les équipements fabriqués entre ces dates sont livrés avec cette déclaration. C'est approximatif. Ce n'est pas une date d'expiration : elle reste valable pour ces équipements pendant toute leur durée de vie.",
+          "fabricadosSinFinal": "Équipements fabriqués : depuis le {{desde}} (date de fin encore inconnue)"
         },
         "nElementos_one": "{{count}} élément",
         "nElementos_other": "{{count}} éléments",

@@ -3224,7 +3224,11 @@
             "sustituido": "Reason: the manufacturer has replaced it with another; both are kept.",
             "retirado_por_error": "Reason: it was on this model by mistake.",
             "fabricante_sale": "Reason: the manufacturer has left the repository; what was already copied stays."
-          }
+          },
+          "fabricados": "Equipment manufactured: {{desde}} – {{hasta}}",
+          "fabricadosDesde": "Equipment manufactured: from {{desde}}",
+          "fabricadosAyuda": "According to the repository, equipment manufactured between these dates comes with this declaration. It is approximate. It is not an expiry date: it remains valid for that equipment throughout its service life.",
+          "fabricadosSinFinal": "Equipment manufactured: from {{desde}} (end date not yet known)"
         },
         "nElementos_one": "{{count}} item",
         "nElementos_other": "{{count}} items",
