@@ -1412,7 +1412,8 @@
       "predefinidas": "Fichas predefinidas",
       "ficha": {
         "titulo": "Ficha técnica",
-        "hint": "Identificación, características y situación actual"
+        "hint": "Identificación, características y situación actual",
+        "hintSistema": "Identificación, características, situación actual y componentes"
       },
       "historial": {
         "titulo": "Historial de revisiones",

@@ -1541,7 +1541,8 @@
       "predefinidas": "Predefined sheets",
       "ficha": {
         "titulo": "Technical sheet",
-        "hint": "Identification, specifications and current status"
+        "hint": "Identification, specifications and current status",
+        "hintSistema": "Identification, specifications, current status and components"
       },
       "historial": {
         "titulo": "Inspection history",
