@@ -9312,7 +9312,8 @@
       "revision": "Inspection",
       "modelo": "Model",
       "proyecto": "Project",
-      "actuacion": "Intervention"
+      "actuacion": "Intervention",
+      "conjunto": "Set"
     },
     "permiso": {
       "usuario": "User",
@@ -9411,8 +9412,9 @@
       "cols": {
         "titulo": "Title",
         "fichero": "File name",
-        "eliminado": "Deleted on",
-        "tamano": "Size"
+        "eliminado": "Deleted",
+        "tamano": "Size",
+        "ubicacion": "Location"
       },
       "eliminar": "Delete permanently",
       "eliminarTitulo": "Delete «{{nombre}}» permanently?",
@@ -9437,7 +9439,8 @@
       "descripcion": "Description",
       "fichero": "File",
       "tipoMime": "Type",
-      "subida": "Uploaded"
+      "subida": "Uploaded",
+      "archivo": "File"
     },
     "mover": {
       "accion": "Move to…",
@@ -9448,7 +9451,8 @@
       "destino": "Destination: {{nombre}}",
       "sinDestino": "Choose a folder.",
       "mover": "Move",
-      "movido": "Moved to “{{nombre}}”."
+      "movido": "Moved to “{{nombre}}”.",
+      "arrastrar": "Drag it onto a folder in this list to move it."
     },
     "elegir": {
       "anadir": "Add",

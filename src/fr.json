@@ -10025,7 +10025,8 @@
   },
   "documentos": {
     "campos": {
-      "subida": "Ajouté"
+      "subida": "Ajouté",
+      "archivo": "Fichier"
     },
     "carpeta": {
       "permisos": "Permissions du dossier"
@@ -10061,8 +10062,9 @@
       "cols": {
         "titulo": "Titre",
         "fichero": "Nom du fichier",
-        "eliminado": "Date de suppression",
-        "tamano": "Taille"
+        "eliminado": "Supprimé",
+        "tamano": "Taille",
+        "ubicacion": "Emplacement"
       },
       "eliminar": "Supprimer définitivement",
       "eliminarTitulo": "Supprimer « {{nombre}} » définitivement ?",
@@ -10078,7 +10080,8 @@
       "destino": "Destination : {{nombre}}",
       "sinDestino": "Choisissez un dossier.",
       "mover": "Déplacer",
-      "movido": "Déplacé vers « {{nombre}} »."
+      "movido": "Déplacé vers « {{nombre}} ».",
+      "arrastrar": "Faites-le glisser sur un dossier de cette liste pour le déplacer."
     },
     "repositorio": {
       "entidadTitulo": "Rechercher des documents par fiche"

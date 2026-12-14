@@ -9312,7 +9312,8 @@
       "revision": "Revisión",
       "modelo": "Modelo",
       "proyecto": "Proyecto",
-      "actuacion": "Actuación"
+      "actuacion": "Actuación",
+      "conjunto": "Conjunto"
     },
     "permiso": {
       "usuario": "Usuario",
@@ -9411,8 +9412,9 @@
       "cols": {
         "titulo": "Título",
         "fichero": "Nombre de archivo",
-        "eliminado": "Fecha de eliminación",
-        "tamano": "Tamaño"
+        "eliminado": "Eliminado",
+        "tamano": "Tamaño",
+        "ubicacion": "Ubicación"
       },
       "eliminar": "Eliminar definitivamente",
       "eliminarTitulo": "¿Eliminar «{{nombre}}» definitivamente?",
@@ -9437,7 +9439,8 @@
       "descripcion": "Descripción",
       "fichero": "Fichero",
       "tipoMime": "Tipo",
-      "subida": "Subida"
+      "subida": "Subida",
+      "archivo": "Archivo"
     },
     "mover": {
       "accion": "Mover a…",
@@ -9448,7 +9451,8 @@
       "destino": "Destino: {{nombre}}",
       "sinDestino": "Elige una carpeta.",
       "mover": "Mover",
-      "movido": "Movido a «{{nombre}}»."
+      "movido": "Movido a «{{nombre}}».",
+      "arrastrar": "Arrástralo a una carpeta de esta lista para moverlo."
     },
     "elegir": {
       "anadir": "Añadir",
