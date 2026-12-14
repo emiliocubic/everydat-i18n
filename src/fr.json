@@ -4669,11 +4669,6 @@
       "send": "Envoyer",
       "disclaimer": "Les réponses peuvent contenir des erreurs.",
       "descargaFallida": "Je n'ai pas pu télécharger le fichier : {{motivo}}",
-      "chips": {
-        "weekly": "Résumé hebdomadaire",
-        "reviews": "Prochaines inspections",
-        "report": "Générer un rapport"
-      },
       "plan": {
         "title": "En attente de confirmation",
         "confirm": "Confirmer",
@@ -5691,7 +5686,15 @@
       "opciones": {
         "respuesta": "Choisissez une option",
         "siguientes": "Étapes suivantes"
-      }
+      },
+      "lugar": {
+        "titulo": "Placer Sherpa",
+        "ventana": "Dans une fenêtre séparée",
+        "abajo": "En bas",
+        "derecha": "À droite",
+        "bloqueada": "Le navigateur a bloqué la nouvelle fenêtre. Autorisez les fenêtres pop-up pour cette page afin d’y placer Sherpa."
+      },
+      "sugerencias": "Suggestions"
     },
     "scan": {
       "title": "Scanner un code",

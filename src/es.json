@@ -5199,11 +5199,6 @@
       "send": "Enviar",
       "disclaimer": "Las respuestas pueden contener errores.",
       "descargaFallida": "No he podido bajar el fichero: {{motivo}}",
-      "chips": {
-        "weekly": "Resumen semanal",
-        "reviews": "Próximas revisiones",
-        "report": "Generar informe"
-      },
       "plan": {
         "title": "Pendiente de confirmar",
         "confirm": "Confirmar",
@@ -6578,7 +6573,15 @@
       "opciones": {
         "respuesta": "Elige una opción",
         "siguientes": "Siguientes pasos"
-      }
+      },
+      "lugar": {
+        "titulo": "Colocar Sherpa",
+        "ventana": "En otra ventana",
+        "abajo": "Abajo",
+        "derecha": "A la derecha",
+        "bloqueada": "El navegador no ha dejado abrir otra ventana. Permite las ventanas emergentes de esta página para colocar ahí a Sherpa."
+      },
+      "sugerencias": "Sugerencias"
     },
     "scan": {
       "title": "Escanear código",
