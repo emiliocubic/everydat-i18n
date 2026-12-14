@@ -4961,7 +4961,8 @@
           "marcar_informe_entregado": "Marquer la version {{numero}} du rapport {{informe}} comme remise par une autre voie (note : {{nota}})",
           "marcar_informe_entregado_sinNota": "Marquer la version {{numero}} du rapport {{informe}} comme remise par une autre voie",
           "desmarcar_informe_entregado": "Retirer la marque « remise par une autre voie » de la version {{numero}} du rapport {{informe}}",
-          "cambiar_uso_multicomponente": "Modifier l'utilisation des systèmes multicomposants"
+          "cambiar_uso_multicomponente": "Modifier l'utilisation des systèmes multicomposants",
+          "reactivar_propuesta": "Réactiver la proposition {{propuesta}} : elle redevient ouverte, telle qu'elle était, et réapparaît dans À venir"
         },
         "persona": "C'est {{nombre}} ({{email}})",
         "pasaAClientes": "Cette personne ne voit aucun client aujourd'hui : elle verra ceux qui lui sont attribués.",
@@ -6134,7 +6135,9 @@
       "kpiValidacion": "Validation",
       "deEjecutado": "de l'exécuté",
       "delTotal": "du total",
-      "validadasDe": "{{n}} validées sur {{total}} faites"
+      "validadasDe": "{{n}} validées sur {{total}} faites",
+      "verImagenesTodas": "Déplier les images de toutes les lignes",
+      "ocultarImagenesTodas": "Replier les images de toutes les lignes"
     },
     "certificacion": {
       "progreso": "Certification",
@@ -6213,7 +6216,9 @@
       "verComentarios": "Ouvrir le contrôle avec les commentaires dépliés",
       "crearInforme": "Créer le rapport du projet",
       "colCertificacion": "Certification",
-      "validarEquipo": "Valide tout ce que cet équipement a fait pour le projet"
+      "validarEquipo": "Valide tout ce que cet équipement a fait pour le projet",
+      "validadaLectura": "Validé par la personne qui certifie : ne peut plus être modifié",
+      "sinValidarLectura": "En attente de validation par la personne qui certifie"
     },
     "vistas": {
       "futuros": "À venir",
@@ -6771,7 +6776,12 @@
         "aceptar": "Accepter (créer le projet)",
         "notaEliminar": "La proposition sera supprimée avec toutes ses données, et les échéances qu'elle couvrait reviendront dans la liste des dates sans proposition. C'est donc l'option adaptée aux propositions créées par erreur.",
         "notaDescartar": "Si vous voulez confirmer que le projet NE SE FERA PAS, utilisez ÉCARTER plutôt que SUPPRIMER."
-      }
+      },
+      "reactivar": "Réactiver",
+      "reactivarTitle": "Le client a changé d'avis : elle redevient ouverte, telle qu'elle était",
+      "reactivarConfirm": "La proposition redevient ouverte telle qu'elle était (versions, validité et probabilité) et réapparaît dans À venir › Propositions. Le motif de l'abandon reste dans le suivi. La réactiver ?",
+      "reactivarCaducada": "Attention : sa validité est déjà dépassée, elle reviendra donc expirée tant que vous ne lui en donnerez pas une autre.",
+      "reactivada": "Proposition réactivée : elle est de nouveau dans À venir."
     },
     "cierre": {
       "inicio": "Date de début",

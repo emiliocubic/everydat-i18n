@@ -5617,7 +5617,8 @@
           "marcar_informe_entregado_sinNota": "Mark version {{numero}} of report {{informe}} as delivered by other means",
           "desmarcar_informe_entregado": "Remove the “delivered by other means” mark from version {{numero}} of report {{informe}}",
           "cambiar_idiomas_documentos": "Change the languages of manufacturer documents",
-          "cambiar_uso_multicomponente": "Change whether multi-component systems are used"
+          "cambiar_uso_multicomponente": "Change whether multi-component systems are used",
+          "reactivar_propuesta": "Reactivate proposal {{propuesta}}: it goes back to open, as it was, and shows again in Upcoming"
         },
         "persona": "This is {{nombre}} ({{email}})",
         "pasaAClientes": "They see no clients today: they will start seeing the ones assigned to them.",
@@ -7113,7 +7114,9 @@
       "kpiValidacion": "Validation",
       "deEjecutado": "of what is done",
       "delTotal": "of the total",
-      "validadasDe": "{{n}} validated of {{total}} done"
+      "validadasDe": "{{n}} validated of {{total}} done",
+      "verImagenesTodas": "Show the images of every row",
+      "ocultarImagenesTodas": "Hide the images of every row"
     },
     "certificacion": {
       "progreso": "Certification",
@@ -7206,7 +7209,9 @@
       "verComentarios": "Open the inspection with its comments expanded",
       "crearInforme": "Create project report",
       "colCertificacion": "Certification",
-      "validarEquipo": "Validates everything this item has had done for the project"
+      "validarEquipo": "Validates everything this item has had done for the project",
+      "validadaLectura": "Validated by whoever certifies: it can no longer be changed",
+      "sinValidarLectura": "Waiting to be validated by whoever certifies"
     },
     "vistas": {
       "futuros": "Upcoming",
@@ -7764,7 +7769,12 @@
         "aceptar": "Accept (create project)",
         "notaEliminar": "The proposal will be deleted with all its data, and the due dates it covered will go back to the list of dates without a proposal. It is therefore the right option for proposals created by mistake.",
         "notaDescartar": "If what you want is to confirm that the project WILL NOT BE DONE, use DISCARD instead of DELETE."
-      }
+      },
+      "reactivar": "Reactivate",
+      "reactivarTitle": "The client has changed their mind: it goes back to open, as it was",
+      "reactivarConfirm": "The proposal goes back to open as it was (versions, validity and probability) and shows again in Upcoming › Proposals. The reason it was discarded stays in the follow-up. Reactivate it?",
+      "reactivarCaducada": "Note: its validity has already passed, so it will come back expired until you give it a new one.",
+      "reactivada": "Proposal reactivated: it is back in Upcoming."
     },
     "cierre": {
       "inicio": "Start date",

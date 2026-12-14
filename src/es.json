@@ -5617,7 +5617,8 @@
           "marcar_informe_entregado_sinNota": "Marcar la versión {{numero}} del informe {{informe}} como entregada por otra vía",
           "desmarcar_informe_entregado": "Quitar la marca «entregada por otra vía» de la versión {{numero}} del informe {{informe}}",
           "cambiar_idiomas_documentos": "Cambiar los idiomas de los documentos del fabricante",
-          "cambiar_uso_multicomponente": "Cambiar si se usan sistemas multicomponente"
+          "cambiar_uso_multicomponente": "Cambiar si se usan sistemas multicomponente",
+          "reactivar_propuesta": "Reactivar la propuesta {{propuesta}}: vuelve a abierta, tal como estaba, y sale otra vez en Futuros"
         },
         "persona": "Es {{nombre}} ({{email}})",
         "pasaAClientes": "Hoy no ve ningún cliente: pasará a ver los que se le asignen.",
@@ -7113,7 +7114,9 @@
       "kpiValidacion": "Validación",
       "deEjecutado": "de lo ejecutado",
       "delTotal": "del total",
-      "validadasDe": "{{n}} validadas de {{total}} hechas"
+      "validadasDe": "{{n}} validadas de {{total}} hechas",
+      "verImagenesTodas": "Desplegar las imágenes de todas las filas",
+      "ocultarImagenesTodas": "Plegar las imágenes de todas las filas"
     },
     "certificacion": {
       "progreso": "Certificación",
@@ -7206,7 +7209,9 @@
       "verComentarios": "Abrir la revisión con los comentarios desplegados",
       "crearInforme": "Crear informe del proyecto",
       "colCertificacion": "Certificación",
-      "validarEquipo": "Valida todo lo que este equipo ha hecho para el proyecto"
+      "validarEquipo": "Valida todo lo que este equipo ha hecho para el proyecto",
+      "validadaLectura": "Validado por quien certifica: ya no se puede cambiar",
+      "sinValidarLectura": "Pendiente de que lo valide quien certifica"
     },
     "vistas": {
       "futuros": "Futuros",
@@ -7764,7 +7769,12 @@
         "aceptar": "Aceptar (crear proyecto)",
         "notaEliminar": "Se eliminará la propuesta con todos sus datos, y los vencimientos de fechas que incluyese volverán al listado de fechas sin propuesta. Es por tanto la opción adecuada para propuestas creadas por error.",
         "notaDescartar": "Si lo que quieres es confirmar que NO SE HARÁ el proyecto, utiliza la opción DESCARTAR en vez de ELIMINAR."
-      }
+      },
+      "reactivar": "Reactivar",
+      "reactivarTitle": "El cliente ha cambiado de opinión: vuelve a abierta, tal como estaba",
+      "reactivarConfirm": "La propuesta vuelve a abierta tal como estaba (versiones, validez y probabilidad) y sale otra vez en Futuros › Propuestas. El motivo del descarte queda en el seguimiento. ¿Reactivarla?",
+      "reactivarCaducada": "Ojo: su validez ya pasó, así que volverá caducada hasta que le pongas otra.",
+      "reactivada": "Propuesta reactivada: vuelve a estar en Futuros."
     },
     "cierre": {
       "inicio": "Fecha de inicio",
