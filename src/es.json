@@ -243,7 +243,8 @@
       "verMas": "Ver {{n}} más",
       "verMenos": "Ver menos",
       "vacioPendientes": "Nada pendiente en los últimos {{rango}} días."
-    }
+    },
+    "sinBloques": "Con las capacidades que llevas, el panel de control no tiene bloques que enseñarte."
   },
   "agent": {
     "title": "Asistente IA",
@@ -2289,7 +2290,8 @@
         "cerrar": "Cerrar (Esc)",
         "sinVista": "Este archivo no se puede ver aquí: descárgalo para abrirlo.",
         "deshacer": "Deshacer"
-      }
+      },
+      "abrirCliente": "Abrir la ficha de {{nombre}}"
     },
     "grupos": {
       "contadores": "Contadores",
@@ -12456,6 +12458,10 @@
         "elegidos_other": "{{count}} anexos elegidos",
         "listo": "Hecho"
       }
+    },
+    "filtroTipo": {
+      "revision": "Aviso de próxima revisión",
+      "fin_vida": "Aviso de fin de vida útil"
     }
   },
   "logsFicha": {

@@ -231,7 +231,8 @@
       "verMas": "Voir {{n}} de plus",
       "verMenos": "Voir moins",
       "vacioPendientes": "Rien en attente ces {{rango}} derniers jours."
-    }
+    },
+    "sinBloques": "Avec vos capacités actuelles, le tableau de bord n'a aucun bloc à vous montrer."
   },
   "agent": {
     "title": "Assistant IA",
@@ -2269,7 +2270,8 @@
         "cerrar": "Fermer (Échap)",
         "sinVista": "Ce fichier ne peut pas être affiché ici : téléchargez-le pour l’ouvrir.",
         "deshacer": "Annuler"
-      }
+      },
+      "abrirCliente": "Ouvrir la fiche de {{nombre}}"
     },
     "grupos": {
       "contadores": "Compteurs",
@@ -10695,6 +10697,10 @@
         "elegidos_other": "{{count}} annexes choisies",
         "listo": "Terminé"
       }
+    },
+    "filtroTipo": {
+      "revision": "Avis de prochaine inspection",
+      "fin_vida": "Avis de fin de vie"
     }
   },
   "logsFicha": {

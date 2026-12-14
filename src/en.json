@@ -243,7 +243,8 @@
       "verMas": "Show {{n}} more",
       "verMenos": "Show less",
       "vacioPendientes": "Nothing pending in the last {{rango}} days."
-    }
+    },
+    "sinBloques": "With your current capabilities, the dashboard has no blocks to show you."
   },
   "agent": {
     "title": "AI Assistant",
@@ -2418,7 +2419,8 @@
         "cerrar": "Close (Esc)",
         "sinVista": "This file can't be viewed here: download it to open it.",
         "deshacer": "Undo"
-      }
+      },
+      "abrirCliente": "Open {{nombre}}'s record"
     },
     "grupos": {
       "contadores": "Counters",
@@ -12456,6 +12458,10 @@
         "elegidos_other": "{{count}} annexes chosen",
         "listo": "Done"
       }
+    },
+    "filtroTipo": {
+      "revision": "Next inspection notice",
+      "fin_vida": "End-of-life notice"
     }
   },
   "logsFicha": {
