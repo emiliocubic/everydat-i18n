@@ -10661,8 +10661,7 @@
         "sin_caducidad": "Sin caducidad"
       },
       "caducaPronto": "Caduca pronto",
-      "elegirAnexos": "Elegir anexos",
-      "elegirAcreditaciones": "Elegir acreditaciones"
+      "elegirAnexos": "Elegir anexos"
     },
     "fichas": {
       "coleccionDesc": "Elige la cantidad de información a mostrar por cada revisión.",
@@ -12479,7 +12478,8 @@
           "obra": "Instalación del informe",
           "cliente": "Cliente",
           "generales": "Documentos generales",
-          "otra": "Otra ficha"
+          "otra": "Otra ficha",
+          "acreditaciones": "Acreditaciones"
         },
         "otraFicha": "Buscar otra ficha",
         "elegidos_one": "{{count}} anexo elegido",
