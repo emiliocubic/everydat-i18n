@@ -5595,6 +5595,8 @@
           "mover_carpeta_documentos_raiz": "Move folder {{carpeta}}, with everything in it, to the root of its place",
           "borrar_carpeta_documentos": "Delete folder {{carpeta}}: it goes to the recycle bin",
           "recuperar_carpeta_documentos": "Restore folder {{carpeta}} from the recycle bin",
+          "candado_carpeta_documentos": "Lock folder {{carpeta}}: only Office can open it",
+          "candado_carpeta_documentos_quitar": "Unlock folder {{carpeta}}: every internal user who reaches it can open it",
           "editar_documento": "Change file {{archivo}}: {{cambios}}",
           "mover_documento": "Move file {{archivo}} to folder {{carpeta}}",
           "mover_documento_raiz": "Move file {{archivo}} to the root of its place",

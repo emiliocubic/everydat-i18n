@@ -5595,6 +5595,8 @@
           "mover_carpeta_documentos_raiz": "Mover la carpeta {{carpeta}}, con lo que tiene dentro, a la raíz de su sitio",
           "borrar_carpeta_documentos": "Borrar la carpeta {{carpeta}}: va a la papelera",
           "recuperar_carpeta_documentos": "Sacar de la papelera la carpeta {{carpeta}}",
+          "candado_carpeta_documentos": "Poner candado a la carpeta {{carpeta}}: solo la abre Oficina",
+          "candado_carpeta_documentos_quitar": "Quitar el candado de la carpeta {{carpeta}}: la abren todos los internos que la alcanzan",
           "editar_documento": "Cambiar el archivo {{archivo}}: {{cambios}}",
           "mover_documento": "Mover el archivo {{archivo}} a la carpeta {{carpeta}}",
           "mover_documento_raiz": "Mover el archivo {{archivo}} a la raíz de su sitio",
