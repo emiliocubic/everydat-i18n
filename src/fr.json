@@ -4646,9 +4646,10 @@
     },
     "notif": {
       "title": "Notifications",
-      "markAll": "Tout marquer comme lu",
-      "seeAll": "Voir tout",
-      "vacio": "Aucune notification"
+      "solicitudes_one": "{{count}} demande de validation de produit en attente",
+      "solicitudes_other": "{{count}} demandes de validation de produit en attente",
+      "generales_one": "{{count}} notification générale non lue",
+      "generales_other": "{{count}} notifications générales non lues"
     },
     "user": {
       "role": "Rôle",
@@ -10875,5 +10876,34 @@
   },
   "topeAssets": {
     "mensaje": "Le référentiel ne fournit plus de fichiers aujourd'hui ; vous pourrez ouvrir ce document à partir de {{hora}} le {{dia}}."
+  },
+  "notificaciones": {
+    "campos": {
+      "fecha": "Date et heure",
+      "titulo": "Notification",
+      "detalle": "Détail",
+      "enlace": "Lien",
+      "tipo": "Type",
+      "estado": "État"
+    },
+    "estados": {
+      "no_leida": "Non lue",
+      "leida": "Lue",
+      "todas": "Toutes"
+    },
+    "tipos": {
+      "acreditaciones": "Habilitations",
+      "sherpa": "Propositions de Sherpa",
+      "correos": "E-mails non distribués",
+      "pegatinas": "Étiquettes",
+      "planificador": "Planificateur",
+      "sistema": "Système"
+    },
+    "gestionar": "Traiter maintenant",
+    "marcarLeidas": "Marquer comme lues",
+    "yaLeidas": "Celles sélectionnées sont déjà lues",
+    "vacio": "Aucune notification",
+    "vacioHint": "Les alertes internes de l'application arrivent ici : habilitations qui expirent, e-mails non distribués, propositions de Sherpa à accepter…",
+    "error": "Impossible de les marquer comme lues"
   }
 }

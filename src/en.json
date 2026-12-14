@@ -5176,9 +5176,10 @@
     },
     "notif": {
       "title": "Notifications",
-      "markAll": "Mark all as read",
-      "seeAll": "See all",
-      "vacio": "No notifications"
+      "solicitudes_one": "{{count}} pending product validation request",
+      "solicitudes_other": "{{count}} pending product validation requests",
+      "generales_one": "{{count}} unread general notification",
+      "generales_other": "{{count}} unread general notifications"
     },
     "user": {
       "role": "Role",
@@ -6608,29 +6609,12 @@
     "enConstruccion": {
       "tag": "Under construction",
       "tagPrevista": "Planned",
-      "notificaciones": "What's new in Everydat: improvements and changes in each release, which arrive continuously. With a badge in the menu while any is unread.",
       "repositorioSectorial": "The documents published by manufacturers (data sheets, manuals, declarations of conformity, certificates), looked up in the sector repository without copying them.",
       "importacion": "Bulk-load the data of a company coming from another program or from spreadsheets: clients, sites, items and their inspection history.",
       "calidadTitulo": "Data quality improvement tools",
       "calidad": "Find and fix incomplete, duplicated or inconsistent data, so that reports, notices and queries come out right.",
       "datosCuenta": "What is contracted and what is used: licence, modules, limits and actual usage of the instance.",
       "notas": {
-        "notificaciones": [
-          {
-            "titulo": "Approach",
-            "puntos": [
-              "Release notes are written by Cubic, not by the company: each release ships its notes and the deployment loads them. Each user has their own read mark.",
-              "The bell in the top bar and this page read the same thing: the bell shows the latest ones and \"See all\" brings you here.",
-              "Short notes, in user language, linking to the screen that changes. They can be targeted at holders of a capability: catalogue notes only to whoever manages it."
-            ]
-          },
-          {
-            "titulo": "What it is not",
-            "puntos": [
-              "Work notices (expiries, work orders, validations) belong to the notices layer, with their own design. They may share this page in another tab, not the same list."
-            ]
-          }
-        ],
         "repositorioSectorial": [
           {
             "titulo": "Today",
@@ -12653,5 +12637,34 @@
   },
   "topeAssets": {
     "mensaje": "The repository won't give any more files today; you can open this document from {{hora}} on {{dia}}."
+  },
+  "notificaciones": {
+    "campos": {
+      "fecha": "Date and time",
+      "titulo": "Notification",
+      "detalle": "Details",
+      "enlace": "Link",
+      "tipo": "Type",
+      "estado": "Status"
+    },
+    "estados": {
+      "no_leida": "Unread",
+      "leida": "Read",
+      "todas": "All"
+    },
+    "tipos": {
+      "acreditaciones": "Accreditations",
+      "sherpa": "Sherpa proposals",
+      "correos": "Undelivered emails",
+      "pegatinas": "Stickers",
+      "planificador": "Planner",
+      "sistema": "System"
+    },
+    "gestionar": "Handle now",
+    "marcarLeidas": "Mark as read",
+    "yaLeidas": "The selected ones are already read",
+    "vacio": "No notifications",
+    "vacioHint": "Internal alerts from the application arrive here: expiring accreditations, undelivered emails, Sherpa proposals waiting to be accepted…",
+    "error": "Could not mark them as read"
   }
 }

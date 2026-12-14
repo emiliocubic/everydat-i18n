@@ -5176,9 +5176,10 @@
     },
     "notif": {
       "title": "Notificaciones",
-      "markAll": "Marcar todas como leídas",
-      "seeAll": "Ver todas",
-      "vacio": "Sin notificaciones"
+      "solicitudes_one": "{{count}} solicitud de validación de producto pendiente",
+      "solicitudes_other": "{{count}} solicitudes de validación de producto pendientes",
+      "generales_one": "{{count}} notificación general pendiente",
+      "generales_other": "{{count}} notificaciones generales pendientes"
     },
     "user": {
       "role": "Rol",
@@ -6608,29 +6609,12 @@
     "enConstruccion": {
       "tag": "En construcción",
       "tagPrevista": "Prevista",
-      "notificaciones": "Las novedades de Everydat: mejoras y cambios de cada versión, que llegan de forma continua. Con una pastilla en el menú mientras haya alguna sin leer.",
       "repositorioSectorial": "Los documentos que publican los fabricantes (fichas técnicas, manuales, declaraciones de conformidad, certificados), consultados en el repositorio sectorial sin copiarlos.",
       "importacion": "Cargar de golpe los datos de una empresa que llega de otro programa o de hojas de cálculo: clientes, emplazamientos, elementos y su historial de revisiones.",
       "calidadTitulo": "Herramientas de mejora de calidad de datos",
       "calidad": "Encontrar y corregir datos incompletos, duplicados o incoherentes, para que informes, avisos y consultas salgan bien.",
       "datosCuenta": "Lo contratado y lo consumido: licencia, módulos, límites y uso real de la instancia.",
       "notas": {
-        "notificaciones": [
-          {
-            "titulo": "Cómo enfocarlo",
-            "puntos": [
-              "Las novedades las escribe Cubic, no la empresa: cada versión trae su nota de novedades y el despliegue la carga. Cada usuario tiene su marca de leído.",
-              "La campana de la barra superior y esta página leen lo mismo: la campana enseña las últimas y «Ver todas» trae aquí.",
-              "Notas cortas, en lenguaje de usuario, con enlace a la pantalla que cambia. Se pueden dirigir a quien lleve una capacidad: las del catálogo, solo a quien lo gestiona."
-            ]
-          },
-          {
-            "titulo": "Lo que no es",
-            "puntos": [
-              "Los avisos del trabajo (caducidades, partes, validaciones) son de la capa de avisos, con su propio diseño. Pueden compartir esta página en otra pestaña, no la misma lista."
-            ]
-          }
-        ],
         "repositorioSectorial": [
           {
             "titulo": "Hoy",
@@ -12653,5 +12637,34 @@
   },
   "topeAssets": {
     "mensaje": "El repositorio no da más ficheros hoy; este documento se podrá abrir a partir de las {{hora}} del {{dia}}."
+  },
+  "notificaciones": {
+    "campos": {
+      "fecha": "Fecha y hora",
+      "titulo": "Notificación",
+      "detalle": "Detalle",
+      "enlace": "Enlace",
+      "tipo": "Tipo",
+      "estado": "Estado"
+    },
+    "estados": {
+      "no_leida": "No leída",
+      "leida": "Leída",
+      "todas": "Todas"
+    },
+    "tipos": {
+      "acreditaciones": "Acreditaciones",
+      "sherpa": "Propuestas de Sherpa",
+      "correos": "Correos que no llegan",
+      "pegatinas": "Pegatinas",
+      "planificador": "Planificador",
+      "sistema": "Sistema"
+    },
+    "gestionar": "Gestionar ahora",
+    "marcarLeidas": "Marcar como leídas",
+    "yaLeidas": "Las marcadas ya están leídas",
+    "vacio": "No hay notificaciones",
+    "vacioHint": "Aquí llegan los avisos internos de la aplicación: acreditaciones que caducan, correos que no llegan, propuestas de Sherpa por aceptar…",
+    "error": "No se han podido marcar como leídas"
   }
 }
