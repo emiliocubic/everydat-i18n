@@ -6582,7 +6582,8 @@
         "derecha": "A la derecha",
         "bloqueada": "El navegador no ha dejado abrir otra ventana. Permite las ventanas emergentes de esta página para colocar ahí a Sherpa."
       },
-      "sugerencias": "Sugerencias"
+      "sugerencias": "Sugerencias",
+      "abrir": "Abrir Sherpa"
     },
     "scan": {
       "title": "Escanear código",

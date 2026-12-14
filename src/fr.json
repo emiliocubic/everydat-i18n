@@ -5695,7 +5695,8 @@
         "derecha": "À droite",
         "bloqueada": "Le navigateur a bloqué la nouvelle fenêtre. Autorisez les fenêtres pop-up pour cette page afin d’y placer Sherpa."
       },
-      "sugerencias": "Suggestions"
+      "sugerencias": "Suggestions",
+      "abrir": "Ouvrir Sherpa"
     },
     "scan": {
       "title": "Scanner un code",

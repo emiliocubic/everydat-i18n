@@ -6582,7 +6582,8 @@
         "derecha": "On the right",
         "bloqueada": "Your browser blocked the new window. Allow pop-ups for this page to place Sherpa there."
       },
-      "sugerencias": "Suggestions"
+      "sugerencias": "Suggestions",
+      "abrir": "Open Sherpa"
     },
     "scan": {
       "title": "Scan code",
