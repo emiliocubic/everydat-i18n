@@ -10661,8 +10661,7 @@
         "sin_caducidad": "No expiry"
       },
       "caducaPronto": "Expiring soon",
-      "elegirAnexos": "Choose attachments",
-      "elegirAcreditaciones": "Choose accreditations"
+      "elegirAnexos": "Choose attachments"
     },
     "fichas": {
       "coleccionDesc": "Choose how much information to show for each inspection.",
@@ -12481,7 +12480,8 @@
           "obra": "Report's site",
           "cliente": "Client",
           "generales": "General documents",
-          "otra": "Another record"
+          "otra": "Another record",
+          "acreditaciones": "Accreditations"
         },
         "otraFicha": "Search another record",
         "elegidos_one": "{{count}} annex chosen",
