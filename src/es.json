@@ -6733,7 +6733,8 @@
       "proyectos": "ver los proyectos",
       "propuestas": "ver las propuestas",
       "papelera": "recuperar lo eliminado",
-      "mailCenter": "ver Comunicaciones"
+      "mailCenter": "ver Comunicaciones",
+      "informesFicha": "entrar en la ficha de los informes"
     },
     "sinModulo": {
       "titulo": "Módulo no contratado",
@@ -9565,7 +9566,9 @@
       "anexosResumen": "Documentos: {{n}} · {{como}}",
       "anexosListaHint": "Una lista con un enlace por documento, que lo baja sin entrar en la aplicación.",
       "anexosIncrustadosHint": "Cada PDF entra en el informe página a página y cada imagen en su hoja. Lo demás (un DWG, una hoja de cálculo) va como enlace.",
-      "anexosIraComoEnlace": "Irá como enlace"
+      "anexosIraComoEnlace": "Irá como enlace",
+      "estadoBorrador": "Informe en borrador",
+      "estadoEmitido": "Informe emitido"
     },
     "contenido": {
       "nRevisiones_one": "{{count}} revisión",
@@ -9837,7 +9840,7 @@
     "vistas": {
       "titulo": "Qué se ve",
       "todos": "Todos",
-      "sin_entregar": "Informes sin entregar",
+      "sin_entregar": "Emitidos sin entregar",
       "sin_informe": "Actuaciones sin informe",
       "sinEntregarVacio": "Todo entregado",
       "sinEntregarVacioHint": "Ningún informe tiene su versión vigente sin entregar."
@@ -10638,7 +10641,9 @@
         "caducado": "Caducado",
         "sin_caducidad": "Sin caducidad"
       },
-      "caducaPronto": "Caduca pronto"
+      "caducaPronto": "Caduca pronto",
+      "elegirAnexos": "Elegir anexos",
+      "elegirAcreditaciones": "Elegir acreditaciones"
     },
     "fichas": {
       "coleccionDesc": "Elige la cantidad de información a mostrar por cada revisión.",
@@ -12436,7 +12441,7 @@
       },
       "saludoAutomatico": "El saludo y la despedida los pone la aplicación automáticamente.",
       "forma": {
-        "titulo": "Cómo va el informe",
+        "titulo": "Cómo se adjunta el informe al mensaje",
         "enlace": "Informe disponible desde el mensaje, sólo a través de enlace para descarga",
         "adjunto": "Informe disponible desde el mensaje, como enlace para descarga y también como archivo pdf adjunto al mensaje (tamaño del pdf: {{peso}})",
         "noCabe": "El PDF pesa {{peso}}, más de {{max}}: solo puede ir por el enlace."
@@ -12460,7 +12465,8 @@
         "otraFicha": "Buscar otra ficha",
         "elegidos_one": "{{count}} anexo elegido",
         "elegidos_other": "{{count}} anexos elegidos",
-        "listo": "Hecho"
+        "listo": "Hecho",
+        "noCaben": "Los archivos anexos superan los {{max}}: los que no caben no irán adjuntos al correo y solo se podrán descargar desde el enlace que lleva el propio correo."
       }
     },
     "filtroTipo": {

@@ -5755,7 +5755,8 @@
       "proyectos": "voir les projets",
       "propuestas": "voir les propositions",
       "papelera": "restaurer les éléments supprimés",
-      "mailCenter": "consulter les Communications"
+      "mailCenter": "consulter les Communications",
+      "informesFicha": "ouvrir la fiche des rapports"
     },
     "sinModulo": {
       "titulo": "Module non souscrit",
@@ -8313,7 +8314,9 @@
       "anexosResumen": "Documents : {{n}} · {{como}}",
       "anexosListaHint": "Une liste avec un lien par document, qui le télécharge sans se connecter.",
       "anexosIncrustadosHint": "Chaque PDF entre dans le rapport page par page et chaque image sur sa page. Le reste (un DWG, un tableur) est fourni en lien.",
-      "anexosIraComoEnlace": "Sera fourni en lien"
+      "anexosIraComoEnlace": "Sera fourni en lien",
+      "estadoBorrador": "Rapport en brouillon",
+      "estadoEmitido": "Rapport émis"
     },
     "campos": {
       "firmar": "Signature électronique",
@@ -8450,7 +8453,7 @@
     "vistas": {
       "titulo": "Affichage",
       "todos": "Tous",
-      "sin_entregar": "Rapports non remis",
+      "sin_entregar": "Émis non remis",
       "sin_informe": "Interventions sans rapport",
       "sinEntregarVacio": "Tout est remis",
       "sinEntregarVacioHint": "Aucun rapport n'a sa version en vigueur non remise."
@@ -9238,7 +9241,9 @@
         "caducado": "Expirée",
         "sin_caducidad": "Sans expiration"
       },
-      "caducaPronto": "Expire bientôt"
+      "caducaPronto": "Expire bientôt",
+      "elegirAnexos": "Choisir les annexes",
+      "elegirAcreditaciones": "Choisir des accréditations"
     },
     "fichas": {
       "coleccionDesc": "Choisissez la quantité d'informations à afficher pour chaque vérification.",
@@ -10674,7 +10679,7 @@
       },
       "saludoAutomatico": "La salutation et la formule de politesse sont ajoutées automatiquement par l'application.",
       "forma": {
-        "titulo": "Comment le rapport est envoyé",
+        "titulo": "Comment le rapport est joint au message",
         "enlace": "Rapport disponible depuis le message, uniquement par un lien de téléchargement",
         "adjunto": "Rapport disponible depuis le message, par un lien de téléchargement et aussi en fichier PDF joint au message (taille du PDF : {{peso}})",
         "noCabe": "Le PDF pèse {{peso}}, plus de {{max}} : il ne peut passer que par le lien."
@@ -10698,7 +10703,8 @@
         "otraFicha": "Chercher une autre fiche",
         "elegidos_one": "{{count}} annexe choisie",
         "elegidos_other": "{{count}} annexes choisies",
-        "listo": "Terminé"
+        "listo": "Terminé",
+        "noCaben": "Les pièces jointes dépassent {{max}} : celles qui ne tiennent pas ne seront pas jointes au courriel et ne pourront être téléchargées que depuis le lien du courriel."
       }
     },
     "filtroTipo": {

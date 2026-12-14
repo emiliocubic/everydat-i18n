@@ -6733,7 +6733,8 @@
       "proyectos": "view projects",
       "propuestas": "view proposals",
       "papelera": "restore deleted items",
-      "mailCenter": "view Communications"
+      "mailCenter": "view Communications",
+      "informesFicha": "open the report records"
     },
     "sinModulo": {
       "titulo": "Module not included",
@@ -9565,7 +9566,9 @@
       "anexosResumen": "Documents: {{n}} · {{como}}",
       "anexosListaHint": "A list with one link per document, which downloads it without signing in.",
       "anexosIncrustadosHint": "Each PDF goes into the report page by page and each image on its own page. Anything else (a DWG, a spreadsheet) goes as a link.",
-      "anexosIraComoEnlace": "Will go as a link"
+      "anexosIraComoEnlace": "Will go as a link",
+      "estadoBorrador": "Draft report",
+      "estadoEmitido": "Issued report"
     },
     "contenido": {
       "nRevisiones_one": "{{count}} inspection",
@@ -9837,7 +9840,7 @@
     "vistas": {
       "titulo": "What to show",
       "todos": "All",
-      "sin_entregar": "Undelivered reports",
+      "sin_entregar": "Issued, not delivered",
       "sin_informe": "Work without a report",
       "sinEntregarVacio": "Everything delivered",
       "sinEntregarVacioHint": "No report has its current version undelivered."
@@ -10638,7 +10641,9 @@
         "caducado": "Expired",
         "sin_caducidad": "No expiry"
       },
-      "caducaPronto": "Expiring soon"
+      "caducaPronto": "Expiring soon",
+      "elegirAnexos": "Choose attachments",
+      "elegirAcreditaciones": "Choose accreditations"
     },
     "fichas": {
       "coleccionDesc": "Choose how much information to show for each inspection.",
@@ -12436,7 +12441,7 @@
       },
       "saludoAutomatico": "The greeting and the sign-off are added automatically by the application.",
       "forma": {
-        "titulo": "How the report is sent",
+        "titulo": "How the report is attached to the message",
         "enlace": "Report available from the message, only through a download link",
         "adjunto": "Report available from the message, as a download link and also as a PDF file attached to the message (PDF size: {{peso}})",
         "noCabe": "The PDF is {{peso}}, more than {{max}}: it can only go through the link."
@@ -12460,7 +12465,8 @@
         "otraFicha": "Search another record",
         "elegidos_one": "{{count}} annex chosen",
         "elegidos_other": "{{count}} annexes chosen",
-        "listo": "Done"
+        "listo": "Done",
+        "noCaben": "The attached files exceed {{max}}: those that don't fit won't be attached to the email and can only be downloaded from the link in the email itself."
       }
     },
     "filtroTipo": {
