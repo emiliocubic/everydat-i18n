@@ -5598,13 +5598,6 @@
           "editar_documento": "Cambiar el archivo {{archivo}}: {{cambios}}",
           "mover_documento": "Mover el archivo {{archivo}} a la carpeta {{carpeta}}",
           "mover_documento_raiz": "Mover el archivo {{archivo}} a la raíz de su sitio",
-          "vincular_documento": "Hacer que el archivo {{archivo}} salga también en el {{ficha}}",
-          "desvincular_documento": "Quitar el archivo {{archivo}} del {{ficha}} (el archivo no se borra)",
-          "desvincular_documento_vinculo": "vínculo {{id}}",
-          "dar_permiso_archivo": "Dar a {{a}} permiso para {{nivel}} el archivo {{archivo}}",
-          "dar_permiso_carpeta_documentos": "Dar a {{a}} permiso para {{nivel}} la carpeta {{carpeta}} y lo de dentro que la sigue",
-          "quitar_permiso_archivo": "Quitar el permiso {{permiso}} del archivo {{archivo}}",
-          "quitar_permiso_carpeta_documentos": "Quitar el permiso {{permiso}} de la carpeta {{carpeta}}",
           "enviar_informe_one": "Enviar la versión {{numero}} del informe {{informe}} a {{count}} contacto",
           "enviar_informe_other": "Enviar la versión {{numero}} del informe {{informe}} a {{count}} contactos",
           "reenviar_envio_documento": "Reenviar el envío {{envio}} de Comunicaciones",
@@ -6538,30 +6531,12 @@
           }
         },
         "documentos": {
-          "todos": "todos los internos",
-          "rol": "el rol {{id}}",
-          "persona": "la persona {{id}}",
-          "rolSinNombre": "un rol",
-          "personaSinNombre": "una persona",
-          "nivel": {
-            "lectura": "ver",
-            "descarga": "descargar"
-          },
           "ficha": {
             "cliente": "cliente {{id}}",
             "emplazamiento": "emplazamiento {{id}}",
             "proyecto": "proyecto {{id}}",
             "elemento": "equipo {{id}}"
-          },
-          "da": "{{quien}} podrá {{nivel}}.",
-          "daTodos": "Todos los internos podrán {{nivel}}.",
-          "primeroCarpeta": "Es su primer permiso: deja de seguir los de «{{carpeta}}» y deja de verlo quien no esté en su lista.",
-          "primeroSerie": "Es su primer permiso: hasta ahora lo veían y lo descargaban todos los internos; desde ahora, solo quien esté en su lista.",
-          "quienDaQueda": "Tú quedas en la lista con «descargar», para no quedarte fuera; luego se puede quitar.",
-          "quita": "{{quien}} deja de tener por esta lista el permiso para {{nivel}}.",
-          "quitaTodos": "Todos los internos dejan de tener por esta lista el permiso para {{nivel}}.",
-          "ultimoCarpeta": "Es su último permiso: vuelve a seguir los permisos de «{{carpeta}}».",
-          "ultimoSerie": "Es su último permiso: vuelve a la regla de serie, que lo ven y lo descargan todos los internos."
+          }
         }
       },
       "deleteChat": "Borrar conversación",
@@ -9307,14 +9282,7 @@
     "migas": "Ruta de carpetas",
     "vacio": "No hay carpetas ni archivos aquí.",
     "galeriaVacia": "Todavía no hay nada aquí.",
-    "restringida": "Carpeta restringida",
     "pagina": "Página {{actual}} de {{total}}",
-    "clase": {
-      "label": "Clase",
-      "documento": "Documento",
-      "plano": "Plano",
-      "foto": "Foto"
-    },
     "entidad": {
       "cliente": "Cliente",
       "emplazamiento": "Emplazamiento",
@@ -9326,24 +9294,13 @@
       "actuacion": "Actuación",
       "conjunto": "Conjunto"
     },
-    "permiso": {
-      "usuario": "Usuario",
-      "rol": "Rol",
-      "todos": "Todo el personal interno"
-    },
-    "nivel": {
-      "lectura": "Ver",
-      "descarga": "Descargar",
-      "gestion": "Gestionar"
-    },
     "carpeta": {
       "nueva": "Nueva carpeta",
       "nuevaPrompt": "Nombre de la carpeta",
       "renombrar": "Renombrar",
       "renombrarPrompt": "Nuevo nombre de la carpeta",
       "borrarConfirm": "Se elimina la carpeta «{{nombre}}». Solo se puede si está vacía.",
-      "borrarError": "No se ha podido eliminar la carpeta.",
-      "permisos": "Permisos de la carpeta"
+      "borrarError": "No se ha podido eliminar la carpeta."
     },
     "archivo": {
       "borrarConfirm": "Se elimina «{{nombre}}». Podrás recuperarlo desde la papelera."
@@ -9371,38 +9328,10 @@
     },
     "drawer": {
       "datos": "Qué es",
-      "vinculos": "Dónde aparece",
-      "vinculosAyuda": "Un archivo existe una vez y aparece en todas las fichas a las que se vincula.",
-      "sinVinculos": "Sin vínculos: es un documento general.",
-      "desvincular": "Quitar el vínculo",
       "tipoEntidad": "Tipo de ficha",
       "buscar": "Buscar por nombre",
-      "permisos": "Quién lo ve",
-      "hereda": "Hereda los permisos de su carpeta.",
-      "propios": "Tiene permisos propios: la herencia está rota.",
-      "sinPermisos": "Sin permisos propios.",
-      "restringir": "Restringir este archivo",
-      "nivel": "Nivel del permiso",
-      "buscarSujeto": "Dar permiso a una persona o rol",
-      "primerPermiso": "El primer permiso rompe la herencia: desde ese momento solo entra quien esté en la lista. Tú te quedas en ella con «Descargar», salvo que lo que des ya te lo deje.",
       "subidoPor": "Subido por {{nombre}} el {{fecha}}",
-      "subidoEl": "Subido el {{fecha}}",
-      "permisosCarpeta": "Quién la ve",
-      "heredaCarpeta": "Hereda los permisos de la carpeta de arriba; en la raíz, la regla de serie: la ve todo el personal interno.",
-      "restringirCarpeta": "Restringir esta carpeta"
-    },
-    "rol": {
-      "superadmin": "Superadmin",
-      "interno": "Personal interno",
-      "colaborador_externo": "Colaboradores externos",
-      "usuario_invitado": "Usuarios invitados",
-      "certificacion": "Certificación",
-      "planificacion": "Planificación",
-      "revisor": "Revisor",
-      "oficina": "Oficina",
-      "comercial": "Comercial",
-      "catalogo": "Catálogo",
-      "personal": "Personal"
+      "subidoEl": "Subido el {{fecha}}"
     },
     "papelera": {
       "titulo": "Papelera",
@@ -9480,6 +9409,17 @@
       "texto": "Texto",
       "imagen": "Imagen {{ext}}",
       "plano": "Plano {{ext}}"
+    },
+    "candado": {
+      "titulo": "Candado: solo Oficina",
+      "accion": "Candado de la carpeta",
+      "quienLaVe": "Quién la ve",
+      "ayuda": "Con candado, la carpeta y todo lo que lleva dentro solo la ven quienes llevan Oficina. Sin él, todo el personal interno.",
+      "fijo": "Esta carpeta lleva siempre el candado: solo la ven quienes llevan Oficina.",
+      "puestoEstado": "Puesto",
+      "sinCandado": "Sin candado",
+      "puesto": "Candado puesto: solo la ven quienes llevan Oficina",
+      "quitado": "Candado quitado: la ve todo el personal interno"
     }
   },
   "informes": {

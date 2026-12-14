@@ -5598,13 +5598,6 @@
           "editar_documento": "Change file {{archivo}}: {{cambios}}",
           "mover_documento": "Move file {{archivo}} to folder {{carpeta}}",
           "mover_documento_raiz": "Move file {{archivo}} to the root of its place",
-          "vincular_documento": "Make file {{archivo}} also appear in {{ficha}}",
-          "desvincular_documento": "Remove file {{archivo}} from {{ficha}} (the file is not deleted)",
-          "desvincular_documento_vinculo": "link {{id}}",
-          "dar_permiso_archivo": "Give {{a}} permission to {{nivel}} file {{archivo}}",
-          "dar_permiso_carpeta_documentos": "Give {{a}} permission to {{nivel}} folder {{carpeta}} and what inside follows it",
-          "quitar_permiso_archivo": "Remove permission {{permiso}} from file {{archivo}}",
-          "quitar_permiso_carpeta_documentos": "Remove permission {{permiso}} from folder {{carpeta}}",
           "enviar_informe_one": "Send version {{numero}} of report {{informe}} to {{count}} contact",
           "enviar_informe_other": "Send version {{numero}} of report {{informe}} to {{count}} contacts",
           "reenviar_envio_documento": "Resend email {{envio}} from Communications",
@@ -6538,30 +6531,12 @@
           }
         },
         "documentos": {
-          "todos": "all internal staff",
-          "rol": "role {{id}}",
-          "persona": "person {{id}}",
-          "rolSinNombre": "a role",
-          "personaSinNombre": "a person",
-          "nivel": {
-            "lectura": "view",
-            "descarga": "download"
-          },
           "ficha": {
             "cliente": "client {{id}}",
             "emplazamiento": "site {{id}}",
             "proyecto": "project {{id}}",
             "elemento": "item {{id}}"
-          },
-          "da": "{{quien}} will be able to {{nivel}} it.",
-          "daTodos": "All internal staff will be able to {{nivel}} it.",
-          "primeroCarpeta": "It is its first permission: it stops following those of “{{carpeta}}”, and whoever is not on its list stops seeing it.",
-          "primeroSerie": "It is its first permission: until now all internal staff could view and download it; from now on, only those on its list.",
-          "quienDaQueda": "You stay on the list with “download”, so you are not locked out; it can be removed later.",
-          "quita": "{{quien}} no longer has permission to {{nivel}} it through this list.",
-          "quitaTodos": "All internal staff no longer have permission to {{nivel}} it through this list.",
-          "ultimoCarpeta": "It is its last permission: it goes back to following the permissions of “{{carpeta}}”.",
-          "ultimoSerie": "It is its last permission: it goes back to the default rule, under which all internal staff can view and download it."
+          }
         }
       },
       "deleteChat": "Delete conversation",
@@ -9307,14 +9282,7 @@
     "migas": "Folder path",
     "vacio": "No folders or files here.",
     "galeriaVacia": "Nothing here yet.",
-    "restringida": "Restricted folder",
     "pagina": "Page {{actual}} of {{total}}",
-    "clase": {
-      "label": "Kind",
-      "documento": "Document",
-      "plano": "Drawing",
-      "foto": "Photo"
-    },
     "entidad": {
       "cliente": "Client",
       "emplazamiento": "Site",
@@ -9326,24 +9294,13 @@
       "actuacion": "Intervention",
       "conjunto": "Set"
     },
-    "permiso": {
-      "usuario": "User",
-      "rol": "Role",
-      "todos": "All internal staff"
-    },
-    "nivel": {
-      "lectura": "View",
-      "descarga": "Download",
-      "gestion": "Manage"
-    },
     "carpeta": {
       "nueva": "New folder",
       "nuevaPrompt": "Folder name",
       "renombrar": "Rename",
       "renombrarPrompt": "New folder name",
       "borrarConfirm": "Delete the folder “{{nombre}}”. Only possible if it is empty.",
-      "borrarError": "The folder could not be deleted.",
-      "permisos": "Folder permissions"
+      "borrarError": "The folder could not be deleted."
     },
     "archivo": {
       "borrarConfirm": "Delete “{{nombre}}”. You can restore it from the bin."
@@ -9371,38 +9328,10 @@
     },
     "drawer": {
       "datos": "What it is",
-      "vinculos": "Where it appears",
-      "vinculosAyuda": "A file exists once and shows up in every record it is linked to.",
-      "sinVinculos": "No links: this is a general document.",
-      "desvincular": "Remove link",
       "tipoEntidad": "Record type",
       "buscar": "Search by name",
-      "permisos": "Who can see it",
-      "hereda": "Inherits permissions from its folder.",
-      "propios": "Has its own permissions: inheritance is broken.",
-      "sinPermisos": "No permissions of its own.",
-      "restringir": "Restrict this file",
-      "nivel": "Permission level",
-      "buscarSujeto": "Give access to a person or role",
-      "primerPermiso": "The first permission breaks inheritance: from then on only those on the list get in. You stay on it with “Download”, unless what you grant already lets you.",
       "subidoPor": "Uploaded by {{nombre}} on {{fecha}}",
-      "subidoEl": "Uploaded on {{fecha}}",
-      "permisosCarpeta": "Who can see it",
-      "heredaCarpeta": "Inherits the permissions of the folder above; at the root, the default rule: all internal staff can see it.",
-      "restringirCarpeta": "Restrict this folder"
-    },
-    "rol": {
-      "superadmin": "Superadmin",
-      "interno": "Internal staff",
-      "colaborador_externo": "External contractors",
-      "usuario_invitado": "Guest users",
-      "certificacion": "Certification",
-      "planificacion": "Planning",
-      "revisor": "Inspector",
-      "oficina": "Office",
-      "comercial": "Sales",
-      "catalogo": "Catalogue",
-      "personal": "Staff"
+      "subidoEl": "Uploaded on {{fecha}}"
     },
     "papelera": {
       "titulo": "Bin",
@@ -9480,6 +9409,17 @@
       "texto": "Text",
       "imagen": "{{ext}} image",
       "plano": "{{ext}} drawing"
+    },
+    "candado": {
+      "titulo": "Lock: Office only",
+      "accion": "Folder lock",
+      "quienLaVe": "Who can see it",
+      "ayuda": "With the lock on, the folder and everything inside it can only be seen by people with Office. Without it, by all internal staff.",
+      "fijo": "This folder is always locked: only people with Office can see it.",
+      "puestoEstado": "On",
+      "sinCandado": "No lock",
+      "puesto": "Lock on: only people with Office can see it",
+      "quitado": "Lock off: all internal staff can see it"
     }
   },
   "informes": {
