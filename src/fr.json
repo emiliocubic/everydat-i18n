@@ -232,7 +232,7 @@
       "verMenos": "Voir moins",
       "vacioPendientes": "Rien en attente ces {{rango}} derniers jours."
     },
-    "sinBloques": "Avec vos capacités actuelles, le tableau de bord n'a aucun bloc à vous montrer."
+    "accesos": "Vos raccourcis"
   },
   "agent": {
     "title": "Assistant IA",
@@ -9252,7 +9252,8 @@
         "sin_caducidad": "Sans expiration"
       },
       "caducaPronto": "Expire bientôt",
-      "elegirAnexos": "Choisir les annexes"
+      "elegirAnexos": "Choisir les annexes",
+      "elegirAcreditaciones": "Choisir des accréditations"
     },
     "fichas": {
       "coleccionDesc": "Choisissez la quantité d'informations à afficher pour chaque vérification.",
@@ -10614,7 +10615,8 @@
       "informe": "Rapport",
       "propuesta": "Proposition",
       "parte": "Bon d'intervention",
-      "ia_tope": "Plafond de l'IA"
+      "ia_tope": "Plafond de l'IA",
+      "contrasena": "Réinitialisation du mot de passe"
     },
     "estados": {
       "pendiente": "En attente",
@@ -10661,7 +10663,8 @@
       "soloEnlace": "Lien de téléchargement seul",
       "descarga": "Téléchargement",
       "anexos": "Annexes",
-      "descargarAnexo": "Télécharger {{nombre}}"
+      "descargarAnexo": "Télécharger {{nombre}}",
+      "sinCuerpoContrasena": "Cet e-mail contient le lien pour définir le mot de passe : son texte n'est donc pas conservé."
     },
     "sinEnvios": "Pas encore envoyé",
     "descargado_one": "téléchargé le {{fecha}}",
@@ -10716,8 +10719,7 @@
           "obra": "Site du rapport",
           "cliente": "Client",
           "generales": "Documents généraux",
-          "otra": "Autre fiche",
-          "acreditaciones": "Accréditations"
+          "otra": "Autre fiche"
         },
         "otraFicha": "Chercher une autre fiche",
         "elegidos_one": "{{count}} annexe choisie",

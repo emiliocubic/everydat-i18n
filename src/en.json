@@ -244,7 +244,7 @@
       "verMenos": "Show less",
       "vacioPendientes": "Nothing pending in the last {{rango}} days."
     },
-    "sinBloques": "With your current capabilities, the dashboard has no blocks to show you."
+    "accesos": "Your shortcuts"
   },
   "agent": {
     "title": "AI Assistant",
@@ -10661,7 +10661,8 @@
         "sin_caducidad": "No expiry"
       },
       "caducaPronto": "Expiring soon",
-      "elegirAnexos": "Choose attachments"
+      "elegirAnexos": "Choose attachments",
+      "elegirAcreditaciones": "Choose accreditations"
     },
     "fichas": {
       "coleccionDesc": "Choose how much information to show for each inspection.",
@@ -12376,7 +12377,8 @@
       "informe": "Report",
       "propuesta": "Proposal",
       "parte": "Work order",
-      "ia_tope": "AI cap"
+      "ia_tope": "AI cap",
+      "contrasena": "Password reset"
     },
     "estados": {
       "pendiente": "Pending",
@@ -12423,7 +12425,8 @@
       "soloEnlace": "Download link only",
       "descarga": "Download",
       "anexos": "Annexes",
-      "descargarAnexo": "Download {{nombre}}"
+      "descargarAnexo": "Download {{nombre}}",
+      "sinCuerpoContrasena": "This email carries the link to set the password, so its text is not stored."
     },
     "sinEnvios": "Not sent yet",
     "descargado_one": "downloaded on {{fecha}}",
@@ -12478,8 +12481,7 @@
           "obra": "Report's site",
           "cliente": "Client",
           "generales": "General documents",
-          "otra": "Another record",
-          "acreditaciones": "Accreditations"
+          "otra": "Another record"
         },
         "otraFicha": "Search another record",
         "elegidos_one": "{{count}} annex chosen",
