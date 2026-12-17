@@ -5682,7 +5682,16 @@
           "desmarcar_informe_entregado": "Quitar la marca «entregada por otra vía» de la versión {{numero}} del informe {{informe}}",
           "cambiar_idiomas_documentos": "Cambiar los idiomas de los documentos del fabricante",
           "cambiar_uso_multicomponente": "Cambiar si se usan sistemas multicomponente",
-          "reactivar_propuesta": "Reactivar la propuesta {{propuesta}}: vuelve a abierta, tal como estaba, y sale otra vez en Futuros"
+          "reactivar_propuesta": "Reactivar la propuesta {{propuesta}}: vuelve a abierta, tal como estaba, y sale otra vez en Futuros",
+          "vincular_contacto_cliente_personal": "Meter al contacto {{contacto}} en el personal del cliente {{cliente}}, sin ser contacto suyo: no recibe sus envíos ni sus avisos",
+          "vincular_contacto_cliente_personal_cargo": "Meter al contacto {{contacto}} en el personal del cliente {{cliente}}, como «{{cargo}}», sin ser contacto suyo: no recibe sus envíos ni sus avisos",
+          "crear_persona_sin_acceso": "Dar de alta a {{nombre}} en Usuarios, sin acceso a Everydat: no entra, no gasta plaza y no le llega ningún correo",
+          "asignar_epis_one": "Asignar {{count}} EPI a la persona {{persona}}, desde hoy",
+          "asignar_epis_other": "Asignar {{count}} EPIs a la persona {{persona}}, desde hoy",
+          "asignar_epis_desde_one": "Asignar {{count}} EPI a la persona {{persona}}, que lo lleva desde el {{fecha}}",
+          "asignar_epis_desde_other": "Asignar {{count}} EPIs a la persona {{persona}}, que los lleva desde el {{fecha}}",
+          "quitar_epis_one": "Quitar {{count}} EPI a quien lo lleva, desde hoy: lo que llevó queda en su historial",
+          "quitar_epis_other": "Quitar {{count}} EPIs a quien los lleva, desde hoy: lo que llevaron queda en su historial"
         },
         "persona": "Es {{nombre}} ({{email}})",
         "pasaAClientes": "Hoy no ve ningún cliente: pasará a ver los que se le asignen.",
@@ -6608,6 +6617,16 @@
             "proyecto": "proyecto {{id}}",
             "elemento": "equipo {{id}}"
           }
+        },
+        "epis": {
+          "seLeQuita": "Se le quita a {{nombre}}: {{lista}}",
+          "kit_one": "Entra con su kit: {{lista}}",
+          "kit_other": "Entran con su kit: {{lista}}",
+          "yaLoLleva_one": "Ya lo lleva: {{lista}}",
+          "yaLoLleva_other": "Ya los lleva: {{lista}}",
+          "nadie_one": "No lo lleva nadie: {{lista}}",
+          "nadie_other": "No los lleva nadie: {{lista}}",
+          "no": "No se puede asignar {{nombre}}: {{motivo}}"
         }
       },
       "deleteChat": "Borrar conversación",

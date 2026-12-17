@@ -5031,7 +5031,16 @@
           "marcar_informe_entregado_sinNota": "Marquer la version {{numero}} du rapport {{informe}} comme remise par une autre voie",
           "desmarcar_informe_entregado": "Retirer la marque « remise par une autre voie » de la version {{numero}} du rapport {{informe}}",
           "cambiar_uso_multicomponente": "Modifier l'utilisation des systèmes multicomposants",
-          "reactivar_propuesta": "Réactiver la proposition {{propuesta}} : elle redevient ouverte, telle qu'elle était, et réapparaît dans À venir"
+          "reactivar_propuesta": "Réactiver la proposition {{propuesta}} : elle redevient ouverte, telle qu'elle était, et réapparaît dans À venir",
+          "vincular_contacto_cliente_personal": "Ajouter le contact {{contacto}} au personnel du client {{cliente}}, sans être son contact : il ne reçoit ni ses envois ni ses avis",
+          "vincular_contacto_cliente_personal_cargo": "Ajouter le contact {{contacto}} au personnel du client {{cliente}}, comme « {{cargo}} », sans être son contact : il ne reçoit ni ses envois ni ses avis",
+          "crear_persona_sin_acceso": "Créer {{nombre}} dans Utilisateurs sans accès à Everydat : il ne se connecte pas, n’occupe pas de place et ne reçoit aucun e-mail",
+          "asignar_epis_one": "Attribuer {{count}} EPI à la personne {{persona}}, à partir d’aujourd’hui",
+          "asignar_epis_other": "Attribuer {{count}} EPI à la personne {{persona}}, à partir d’aujourd’hui",
+          "asignar_epis_desde_one": "Attribuer {{count}} EPI à la personne {{persona}}, qui l’a depuis le {{fecha}}",
+          "asignar_epis_desde_other": "Attribuer {{count}} EPI à la personne {{persona}}, qui les a depuis le {{fecha}}",
+          "quitar_epis_one": "Retirer {{count}} EPI à qui le porte, à partir d’aujourd’hui : l’historique est conservé",
+          "quitar_epis_other": "Retirer {{count}} EPI à qui les porte, à partir d’aujourd’hui : l’historique est conservé"
         },
         "persona": "C'est {{nombre}} ({{email}})",
         "pasaAClientes": "Cette personne ne voit aucun client aujourd'hui : elle verra ceux qui lui sont attribués.",
@@ -5744,6 +5753,16 @@
             "nuevo": "Nouveau texte : {{texto}}",
             "vacio": "vide"
           }
+        },
+        "epis": {
+          "seLeQuita": "Retiré à {{nombre}} : {{lista}}",
+          "kit_one": "Vient avec son kit : {{lista}}",
+          "kit_other": "Viennent avec leur kit : {{lista}}",
+          "yaLoLleva_one": "Il l’a déjà : {{lista}}",
+          "yaLoLleva_other": "Il les a déjà : {{lista}}",
+          "nadie_one": "Personne ne l’a : {{lista}}",
+          "nadie_other": "Personne ne les a : {{lista}}",
+          "no": "{{nombre}} ne peut pas être attribué : {{motivo}}"
         }
       },
       "deleteChat": "Supprimer la conversation",

@@ -5682,7 +5682,16 @@
           "desmarcar_informe_entregado": "Remove the “delivered by other means” mark from version {{numero}} of report {{informe}}",
           "cambiar_idiomas_documentos": "Change the languages of manufacturer documents",
           "cambiar_uso_multicomponente": "Change whether multi-component systems are used",
-          "reactivar_propuesta": "Reactivate proposal {{propuesta}}: it goes back to open, as it was, and shows again in Upcoming"
+          "reactivar_propuesta": "Reactivate proposal {{propuesta}}: it goes back to open, as it was, and shows again in Upcoming",
+          "vincular_contacto_cliente_personal": "Add contact {{contacto}} to the staff of customer {{cliente}}, not as a contact: they get none of its emails or notices",
+          "vincular_contacto_cliente_personal_cargo": "Add contact {{contacto}} to the staff of customer {{cliente}}, as “{{cargo}}”, not as a contact: they get none of its emails or notices",
+          "crear_persona_sin_acceso": "Add {{nombre}} to Users without access to Everydat: they cannot sign in, use no seat and get no email",
+          "asignar_epis_one": "Assign {{count}} PPE item to person {{persona}}, from today",
+          "asignar_epis_other": "Assign {{count}} PPE items to person {{persona}}, from today",
+          "asignar_epis_desde_one": "Assign {{count}} PPE item to person {{persona}}, who has had it since {{fecha}}",
+          "asignar_epis_desde_other": "Assign {{count}} PPE items to person {{persona}}, who has had them since {{fecha}}",
+          "quitar_epis_one": "Take {{count}} PPE item back from whoever has it, from today: the history is kept",
+          "quitar_epis_other": "Take {{count}} PPE items back from whoever has them, from today: the history is kept"
         },
         "persona": "This is {{nombre}} ({{email}})",
         "pasaAClientes": "They see no clients today: they will start seeing the ones assigned to them.",
@@ -6608,6 +6617,16 @@
             "proyecto": "project {{id}}",
             "elemento": "item {{id}}"
           }
+        },
+        "epis": {
+          "seLeQuita": "Taken from {{nombre}}: {{lista}}",
+          "kit_one": "Comes with its kit: {{lista}}",
+          "kit_other": "Come with their kit: {{lista}}",
+          "yaLoLleva_one": "Already has it: {{lista}}",
+          "yaLoLleva_other": "Already has them: {{lista}}",
+          "nadie_one": "Nobody has it: {{lista}}",
+          "nadie_other": "Nobody has them: {{lista}}",
+          "no": "{{nombre}} cannot be assigned: {{motivo}}"
         }
       },
       "deleteChat": "Delete conversation",
