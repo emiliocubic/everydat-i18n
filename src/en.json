@@ -12740,7 +12740,8 @@
       "confirmar_one": "Assign {{count}} PPE item",
       "confirmar_other": "Assign {{count}} PPE items",
       "hecho_one": "{{count}} PPE item assigned to {{nombre}}",
-      "hecho_other": "{{count}} PPE items assigned to {{nombre}}"
+      "hecho_other": "{{count}} PPE items assigned to {{nombre}}",
+      "externo": "external collaborator"
     },
     "quitar": {
       "accion": "Take from whoever wears it",

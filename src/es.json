@@ -12740,7 +12740,8 @@
       "confirmar_one": "Asignar {{count}} EPI",
       "confirmar_other": "Asignar {{count}} EPIs",
       "hecho_one": "{{count}} EPI asignado a {{nombre}}",
-      "hecho_other": "{{count}} EPIs asignados a {{nombre}}"
+      "hecho_other": "{{count}} EPIs asignados a {{nombre}}",
+      "externo": "colaborador externo"
     },
     "quitar": {
       "accion": "Quitar a quien lo lleva",

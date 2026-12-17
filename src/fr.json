@@ -11032,7 +11032,8 @@
       "confirmar_one": "Attribuer {{count}} EPI",
       "confirmar_other": "Attribuer {{count}} EPI",
       "hecho_one": "{{count}} EPI attribué à {{nombre}}",
-      "hecho_other": "{{count}} EPI attribués à {{nombre}}"
+      "hecho_other": "{{count}} EPI attribués à {{nombre}}",
+      "externo": "collaborateur externe"
     },
     "quitar": {
       "accion": "Retirer à qui le porte",
