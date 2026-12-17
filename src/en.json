@@ -569,7 +569,8 @@
         "comunicaciones": "Communications",
         "logs": "Logs",
         "selector": "Section",
-        "selectorAria": "Client sections"
+        "selectorAria": "Client sections",
+        "personal": "Staff"
       },
       "placeholder": "This section is navigable but not yet designed.",
       "eliminar": "Delete",
@@ -579,7 +580,8 @@
         "parametros": "Working parameters",
         "notas": "Notes",
         "grupos": "Client groups",
-        "contactos": "Invited users / contacts"
+        "contactos": "Invited users / contacts",
+        "personal": "Customer staff"
       },
       "fields": {
         "estado": "Status",
@@ -718,6 +720,19 @@
           "en": "English",
           "fr": "French"
         }
+      },
+      "personal": {
+        "nueva": "Add person",
+        "colPuesto": "Position",
+        "colContacto": "Contact",
+        "esContacto": "Is a contact of this customer",
+        "vacio": "This customer has no staff yet."
+      },
+      "quitarMarca": {
+        "titulo": "{{nombre}} is no longer a contact of {{cliente}}",
+        "pierde": "Will stop receiving from this customer:",
+        "sigue": "Stays on their staff, and portal access does not change.",
+        "boton": "Remove the mark"
       }
     },
     "title": "Customers",
@@ -873,7 +888,8 @@
       "clientes": "Customers",
       "ultimoAcceso": "Last sign-in",
       "fechaAlta": "Created on",
-      "cuentaTitulo": "Has a user account"
+      "cuentaTitulo": "Has a user account",
+      "dni": "ID number"
     },
     "sheet": {
       "tabs": {
@@ -930,7 +946,10 @@
         "restoEmplazamiento": "Rest of the site",
         "marcarZona": "Give access to {{name}}",
         "quitarZona": "Remove access to {{name}}",
-        "sinPermisoPortal": "Only someone with the portal permission can change what this person receives and where they enter the portal."
+        "sinPermisoPortal": "Only someone with the portal permission can change what this person receives and where they enter the portal.",
+        "esContacto": "Contact",
+        "esContactoTip": "Is a contact of {{name}}: can receive its mailings and notices. Without the mark they are just its staff.",
+        "noEsContacto": "Not a contact of this customer: gets none of its mailings or notices"
       },
       "comentariosPlaceholder": "Internal notes about the contact",
       "telefonoPlaceholder": "+34 600 000 000",
@@ -967,7 +986,10 @@
       "enlaceTrasGuardar": "Can be sent once the record is saved with the portal account",
       "enlaceError": "Could not be sent",
       "contrasenaPorEnlace": "If you don't set their password, when given the account they receive this link to set it; you can send it again from here.",
-      "creadoIncompleto": "The contact has been created, but not everything ticked under «Associated clients» was saved: {{detalle}} Check what is there and save again."
+      "creadoIncompleto": "The contact has been created, but not everything ticked under «Associated clients» was saved: {{detalle}} Check what is there and save again.",
+      "dniPlaceholder": "Optional",
+      "esContactoDe": "Is a contact of {{cliente}}",
+      "esContactoAyuda": "Without the mark they are just staff: they get none of its mailings or notices and are not listed among the contacts of its sites."
     },
     "eliminar": {
       "accion": "Delete contact",
@@ -980,6 +1002,11 @@
       "notify_revision": "Next-inspection notices for {{ambito}}",
       "notify_caducidad": "End-of-life notices for {{ambito}}",
       "acceso": "Portal access to {{ambito}}"
+    },
+    "filtroPersonal": {
+      "label": "Show",
+      "soloContactos": "Contacts only",
+      "todos": "All staff"
     }
   },
   "invitados": {

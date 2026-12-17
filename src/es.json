@@ -440,7 +440,8 @@
         "comunicaciones": "Comunicaciones",
         "logs": "Logs",
         "selector": "Sección",
-        "selectorAria": "Secciones del cliente"
+        "selectorAria": "Secciones del cliente",
+        "personal": "Personal"
       },
       "placeholder": "Esta sección es navegable pero aún no está diseñada.",
       "eliminar": "Eliminar",
@@ -450,7 +451,8 @@
         "parametros": "Parámetros de trabajo",
         "notas": "Notas",
         "grupos": "Grupos del cliente",
-        "contactos": "Usuarios invitados / contactos"
+        "contactos": "Usuarios invitados / contactos",
+        "personal": "Personal del cliente"
       },
       "fields": {
         "estado": "Estado",
@@ -589,6 +591,19 @@
           "en": "Inglés",
           "fr": "Francés"
         }
+      },
+      "personal": {
+        "nueva": "Añadir persona",
+        "colPuesto": "Puesto",
+        "colContacto": "Contacto",
+        "esContacto": "Es contacto de este cliente",
+        "vacio": "Este cliente aún no tiene a nadie en su personal."
+      },
+      "quitarMarca": {
+        "titulo": "{{nombre}} deja de ser contacto de {{cliente}}",
+        "pierde": "Dejará de recibir de este cliente:",
+        "sigue": "Sigue en su personal, y el acceso al portal no cambia.",
+        "boton": "Quitar la marca"
       }
     },
     "title": "Clientes",
@@ -744,7 +759,8 @@
       "clientes": "Clientes",
       "ultimoAcceso": "Último acceso",
       "fechaAlta": "Fecha de alta",
-      "cuentaTitulo": "Tiene cuenta de usuario"
+      "cuentaTitulo": "Tiene cuenta de usuario",
+      "dni": "DNI"
     },
     "sheet": {
       "tabs": {
@@ -801,7 +817,10 @@
         "restoEmplazamiento": "Resto del emplazamiento",
         "marcarZona": "Dar acceso a {{name}}",
         "quitarZona": "Quitar el acceso a {{name}}",
-        "sinPermisoPortal": "Lo que recibe y dónde entra en el portal solo lo cambia quien tiene el permiso del portal."
+        "sinPermisoPortal": "Lo que recibe y dónde entra en el portal solo lo cambia quien tiene el permiso del portal.",
+        "esContacto": "Contacto",
+        "esContactoTip": "Es contacto de {{name}}: puede recibir sus envíos y avisos. Sin la marca es solo personal suyo.",
+        "noEsContacto": "No es contacto de este cliente: no recibe sus envíos ni sus avisos"
       },
       "comentariosPlaceholder": "Anotaciones internas sobre el contacto",
       "telefonoPlaceholder": "+34 600 000 000",
@@ -838,7 +857,10 @@
       "enlaceTrasGuardar": "Se podrá mandar cuando la ficha esté guardada con la cuenta del portal",
       "enlaceError": "No se ha podido mandar",
       "contrasenaPorEnlace": "Si no le pones la contraseña, al darle la cuenta le llega este enlace para que la ponga; desde aquí se le vuelve a mandar.",
-      "creadoIncompleto": "El contacto ya está creado, pero no se ha guardado todo lo marcado en «Clientes asociados»: {{detalle}} Revisa lo que ha quedado y vuelve a guardar."
+      "creadoIncompleto": "El contacto ya está creado, pero no se ha guardado todo lo marcado en «Clientes asociados»: {{detalle}} Revisa lo que ha quedado y vuelve a guardar.",
+      "dniPlaceholder": "Opcional",
+      "esContactoDe": "Es contacto de {{cliente}}",
+      "esContactoAyuda": "Sin la marca es solo personal suyo: no recibe sus envíos ni sus avisos ni sale entre los contactos de sus instalaciones."
     },
     "eliminar": {
       "accion": "Eliminar contacto",
@@ -851,6 +873,11 @@
       "notify_revision": "Los avisos de próxima revisión de {{ambito}}",
       "notify_caducidad": "Los avisos de fin de vida útil de {{ambito}}",
       "acceso": "El acceso al portal en {{ambito}}"
+    },
+    "filtroPersonal": {
+      "label": "Ver",
+      "soloContactos": "Solo contactos",
+      "todos": "Todo el personal"
     }
   },
   "invitados": {

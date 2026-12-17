@@ -557,7 +557,8 @@
         "comunicaciones": "Communications",
         "logs": "Journaux",
         "selector": "Section",
-        "selectorAria": "Sections du client"
+        "selectorAria": "Sections du client",
+        "personal": "Personnel"
       },
       "placeholder": "Cette section est navigable mais pas encore concue.",
       "eliminar": "Supprimer",
@@ -567,7 +568,8 @@
         "parametros": "Parametres de travail",
         "notas": "Notes",
         "grupos": "Groupes du client",
-        "contactos": "Utilisateurs invites / contacts"
+        "contactos": "Utilisateurs invites / contacts",
+        "personal": "Personnel du client"
       },
       "fields": {
         "estado": "Etat",
@@ -705,6 +707,19 @@
           "en": "Anglais",
           "fr": "Français"
         }
+      },
+      "personal": {
+        "nueva": "Ajouter une personne",
+        "colPuesto": "Poste",
+        "colContacto": "Contact",
+        "esContacto": "Est un contact de ce client",
+        "vacio": "Ce client n'a encore personne dans son personnel."
+      },
+      "quitarMarca": {
+        "titulo": "{{nombre}} n'est plus un contact de {{cliente}}",
+        "pierde": "Ne recevra plus de ce client :",
+        "sigue": "Reste dans son personnel, et l'accès au portail ne change pas.",
+        "boton": "Retirer la marque"
       }
     },
     "title": "Clients",
@@ -807,7 +822,8 @@
       "clientes": "Clients",
       "ultimoAcceso": "Dernière connexion",
       "fechaAlta": "Date de création",
-      "cuentaTitulo": "A un compte utilisateur"
+      "cuentaTitulo": "A un compte utilisateur",
+      "dni": "N° d'identité"
     },
     "sheet": {
       "tabs": {
@@ -858,7 +874,10 @@
         "soloContactoNota": "Les colonnes Accès web nécessitent que le contact soit un « Utilisateur application ».",
         "cargoPlaceholder": "Fonction",
         "cargoAria": "Fonction chez {{name}}",
-        "sinPermisoPortal": "Seule une personne ayant l'autorisation du portail peut modifier ce que reçoit ce contact et où il accède au portail."
+        "sinPermisoPortal": "Seule une personne ayant l'autorisation du portail peut modifier ce que reçoit ce contact et où il accède au portail.",
+        "esContacto": "Contact",
+        "esContactoTip": "Est un contact de {{name}} : peut recevoir ses envois et avis. Sans la marque, c'est seulement son personnel.",
+        "noEsContacto": "N'est pas un contact de ce client : ne reçoit ni ses envois ni ses avis"
       },
       "comentariosPlaceholder": "Notes internes sur le contact",
       "telefonoPlaceholder": "+34 600 000 000",
@@ -895,7 +914,10 @@
       "enlaceTrasGuardar": "Pourra être envoyé une fois la fiche enregistrée avec le compte du portail",
       "enlaceError": "Impossible de l’envoyer",
       "contrasenaPorEnlace": "Si vous ne définissez pas son mot de passe, en lui donnant le compte il reçoit ce lien pour le définir ; vous pouvez le lui renvoyer d'ici.",
-      "creadoIncompleto": "Le contact est créé, mais tout ce qui était coché dans «Clients associés» n’a pas été enregistré : {{detalle}} Vérifiez ce qui reste et enregistrez à nouveau."
+      "creadoIncompleto": "Le contact est créé, mais tout ce qui était coché dans «Clients associés» n’a pas été enregistré : {{detalle}} Vérifiez ce qui reste et enregistrez à nouveau.",
+      "dniPlaceholder": "Facultatif",
+      "esContactoDe": "Est un contact de {{cliente}}",
+      "esContactoAyuda": "Sans la marque, c'est seulement son personnel : ne reçoit ni ses envois ni ses avis et n'apparaît pas parmi les contacts de ses sites."
     },
     "eliminar": {
       "accion": "Supprimer le contact",
@@ -908,6 +930,11 @@
       "notify_revision": "Les avis de prochaine vérification de {{ambito}}",
       "notify_caducidad": "Les avis de fin de vie de {{ambito}}",
       "acceso": "L'accès au portail sur {{ambito}}"
+    },
+    "filtroPersonal": {
+      "label": "Afficher",
+      "soloContactos": "Contacts uniquement",
+      "todos": "Tout le personnel"
     }
   },
   "invitados": {
