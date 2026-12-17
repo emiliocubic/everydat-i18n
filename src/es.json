@@ -474,7 +474,8 @@
         "recibirNotif": "Recibir notificaciones",
         "alertaCliente": "Alerta del cliente",
         "cargo": "Cargo",
-        "idioma": "Idioma"
+        "idioma": "Idioma",
+        "somosNosotros": "Somos nosotros"
       },
       "app": {
         "off": "Sin portal",
@@ -597,13 +598,23 @@
         "colPuesto": "Puesto",
         "colContacto": "Contacto",
         "esContacto": "Es contacto de este cliente",
-        "vacio": "Este cliente aún no tiene a nadie en su personal."
+        "vacio": "Este cliente aún no tiene a nadie en su personal.",
+        "casa": "La gente de la casa",
+        "casaAyuda": "Sale de Usuarios: los internos, los colaboradores externos y los que no usan Everydat. Se dan de alta y se cambian en su ficha de usuario.",
+        "casaVacia": "Aún no hay nadie en Usuarios.",
+        "externo": "externo",
+        "otros": "Otro personal de este cliente",
+        "vacioCasa": "Nadie más que la gente de la casa."
       },
       "quitarMarca": {
         "titulo": "{{nombre}} deja de ser contacto de {{cliente}}",
         "pierde": "Dejará de recibir de este cliente:",
         "sigue": "Sigue en su personal, y el acceso al portal no cambia.",
         "boton": "Quitar la marca"
+      },
+      "somosNosotros": {
+        "si": "Es la propia empresa",
+        "ayuda": "Su pestaña Personal enseña a la gente de la casa, que se gestiona en Usuarios. Solo un cliente puede llevar esta marca."
       }
     },
     "title": "Clientes",

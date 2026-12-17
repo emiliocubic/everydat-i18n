@@ -603,7 +603,8 @@
         "recibirNotif": "Receive notifications",
         "alertaCliente": "Client alert",
         "cargo": "Role",
-        "idioma": "Language"
+        "idioma": "Language",
+        "somosNosotros": "This is us"
       },
       "app": {
         "off": "No portal",
@@ -726,13 +727,23 @@
         "colPuesto": "Position",
         "colContacto": "Contact",
         "esContacto": "Is a contact of this customer",
-        "vacio": "This customer has no staff yet."
+        "vacio": "This customer has no staff yet.",
+        "casa": "Our own people",
+        "casaAyuda": "Taken from Users: internal users, external contractors and those who do not use Everydat. They are added and edited in their user record.",
+        "casaVacia": "There is nobody in Users yet.",
+        "externo": "external",
+        "otros": "Other staff of this customer",
+        "vacioCasa": "Nobody besides our own people."
       },
       "quitarMarca": {
         "titulo": "{{nombre}} is no longer a contact of {{cliente}}",
         "pierde": "Will stop receiving from this customer:",
         "sigue": "Stays on their staff, and portal access does not change.",
         "boton": "Remove the mark"
+      },
+      "somosNosotros": {
+        "si": "It is our own company",
+        "ayuda": "Its Staff tab shows our own people, who are managed in Users. Only one customer can have this mark."
       }
     },
     "title": "Customers",

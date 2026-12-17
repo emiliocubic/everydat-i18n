@@ -590,7 +590,8 @@
         "appCliente": "App client",
         "recibirNotif": "Recevoir les notifications",
         "alertaCliente": "Alerte client",
-        "idioma": "Langue"
+        "idioma": "Langue",
+        "somosNosotros": "C'est nous"
       },
       "app": {
         "off": "Sans portail",
@@ -713,13 +714,23 @@
         "colPuesto": "Poste",
         "colContacto": "Contact",
         "esContacto": "Est un contact de ce client",
-        "vacio": "Ce client n'a encore personne dans son personnel."
+        "vacio": "Ce client n'a encore personne dans son personnel.",
+        "casa": "Les gens de la maison",
+        "casaAyuda": "Issus des Utilisateurs : les internes, les collaborateurs externes et ceux qui n'utilisent pas Everydat. On les crée et on les modifie dans leur fiche utilisateur.",
+        "casaVacia": "Il n'y a encore personne dans Utilisateurs.",
+        "externo": "externe",
+        "otros": "Autre personnel de ce client",
+        "vacioCasa": "Personne d'autre que les gens de la maison."
       },
       "quitarMarca": {
         "titulo": "{{nombre}} n'est plus un contact de {{cliente}}",
         "pierde": "Ne recevra plus de ce client :",
         "sigue": "Reste dans son personnel, et l'accès au portail ne change pas.",
         "boton": "Retirer la marque"
+      },
+      "somosNosotros": {
+        "si": "C'est notre propre entreprise",
+        "ayuda": "Son onglet Personnel affiche les gens de la maison, gérés dans Utilisateurs. Un seul client peut porter cette marque."
       }
     },
     "title": "Clients",
