@@ -1776,7 +1776,9 @@
       "nombreCompleto": "Full name",
       "created_at": "Created on",
       "last_login_at": "Last login",
-      "capacidades": "Capabilities"
+      "capacidades": "Capabilities",
+      "dni": "ID number",
+      "puesto": "Job title"
     },
     "detail": {
       "tabDatos": "User data"
@@ -1785,7 +1787,8 @@
       "soporte_cubic": "Cubic Support",
       "tenant": "Internal worker",
       "colaborador_externo": "External collaborator",
-      "invitado": "Guest user"
+      "invitado": "Guest user",
+      "sin_acceso": "No access"
     },
     "account_types": {
       "human": "Person",
@@ -1979,6 +1982,24 @@
         "confirmarInterno": "Make {{nombre}} internal? It uses one internal seat.",
         "confirmarColaborador": "Make {{nombre}} an external collaborator? They lose every capability except Inspector and, if they saw everything, keep only what is shared with them.",
         "cambiar": "Change block"
+      },
+      "perfil": {
+        "titulo": "Profile",
+        "conAcceso": "Uses Everydat",
+        "conAccesoDesc": "signs in to the panel or the app and takes up a seat",
+        "sinAcceso": "No access",
+        "sinAccesoDesc": "does not use Everydat, like a warehouse worker: the name is enough; cannot sign in, gets no emails and takes up no seat"
+      },
+      "acceso": {
+        "titulo": "Access to Everydat",
+        "sinAccesoTexto": "Does not use Everydat: cannot sign in to the panel or the app, gets no emails and takes up no seat.",
+        "dar": "Give access",
+        "darAyuda": "Becomes an internal user (takes up a seat) or an external collaborator, with their email, and keeps everything of theirs.",
+        "darEmail": "Their email is needed to give them access: it is how they sign in.",
+        "quitar": "Remove access",
+        "quitarAyuda": "Stops signing in to Everydat and frees their seat; their data stays.",
+        "confirmarQuitar": "Remove access for {{nombre}}? They will no longer sign in to the panel or the app, their sessions are closed, they lose their capabilities and their seat is freed. Their data stays.",
+        "emailOpcional": "Optional: without access they get no emails."
       }
     },
     "soporte": {
@@ -2198,6 +2219,12 @@
       "quedan_one": "{{count}} seat left to add or reactivate internal users",
       "quedan_other": "{{count}} seats left to add or reactivate internal users",
       "quedan_zero": "No seats left: no internal user can be added or reactivated"
+    },
+    "sinAcceso": {
+      "etiqueta": "no access",
+      "filtro": "Access",
+      "con": "With access",
+      "sin": "No access"
     }
   },
   "emplazamientos": {

@@ -1647,7 +1647,9 @@
       "nombreCompleto": "Nombre y apellidos",
       "created_at": "Fecha de alta",
       "last_login_at": "Último acceso",
-      "capacidades": "Capacidades"
+      "capacidades": "Capacidades",
+      "dni": "DNI",
+      "puesto": "Puesto"
     },
     "detail": {
       "tabDatos": "Datos del usuario"
@@ -1656,7 +1658,8 @@
       "soporte_cubic": "Soporte Cubic",
       "tenant": "Trabajador interno",
       "colaborador_externo": "Colaborador externo",
-      "invitado": "Usuario invitado"
+      "invitado": "Usuario invitado",
+      "sin_acceso": "Sin acceso"
     },
     "account_types": {
       "human": "Persona",
@@ -1850,6 +1853,24 @@
         "confirmarInterno": "¿Pasar a {{nombre}} a interno? Gasta una plaza de interno.",
         "confirmarColaborador": "¿Pasar a {{nombre}} a colaborador externo? Pierde las capacidades que no sean Revisor y, si veía todo, se queda solo con lo que se le comparta.",
         "cambiar": "Cambiar de bloque"
+      },
+      "perfil": {
+        "titulo": "Perfil",
+        "conAcceso": "Usa Everydat",
+        "conAccesoDesc": "entra en el panel o en la app y gasta una plaza",
+        "sinAcceso": "Sin acceso",
+        "sinAccesoDesc": "no usa Everydat, como un mozo de almacén: basta el nombre; no entra, no recibe correos y no gasta plaza"
+      },
+      "acceso": {
+        "titulo": "Acceso a Everydat",
+        "sinAccesoTexto": "No usa Everydat: no entra ni en el panel ni en la app, no recibe correos y no gasta plaza.",
+        "dar": "Dar acceso",
+        "darAyuda": "Pasa a interno (gasta una plaza) o a colaborador externo, con su correo, y conserva todo lo suyo.",
+        "darEmail": "Para darle acceso hace falta su correo: con él entra.",
+        "quitar": "Quitar acceso",
+        "quitarAyuda": "Deja de entrar en Everydat y libera su plaza; sus datos se quedan.",
+        "confirmarQuitar": "¿Quitar el acceso a {{nombre}}? Deja de entrar en el panel y en la app, se cierran sus sesiones, pierde sus capacidades y libera su plaza. Sus datos se quedan.",
+        "emailOpcional": "Opcional: sin acceso no recibe correos."
       }
     },
     "soporte": {
@@ -2069,6 +2090,12 @@
       "quedan_one": "Queda {{count}} plaza para dar de alta o reactivar internos",
       "quedan_other": "Quedan {{count}} plazas para dar de alta o reactivar internos",
       "quedan_zero": "No queda ninguna plaza: no se puede dar de alta ni reactivar a ningún interno"
+    },
+    "sinAcceso": {
+      "etiqueta": "sin acceso",
+      "filtro": "Acceso",
+      "con": "Con acceso",
+      "sin": "Sin acceso"
     }
   },
   "emplazamientos": {

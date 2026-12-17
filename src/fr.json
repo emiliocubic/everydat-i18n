@@ -1633,7 +1633,9 @@
       "nombreCompleto": "Nom et prénom",
       "created_at": "Date de création",
       "last_login_at": "Dernière connexion",
-      "capacidades": "Capacités"
+      "capacidades": "Capacités",
+      "dni": "N° d'identité",
+      "puesto": "Poste"
     },
     "detail": {
       "tabDatos": "Données de l'utilisateur"
@@ -1642,7 +1644,8 @@
       "soporte_cubic": "Support Cubic",
       "tenant": "Employé interne",
       "colaborador_externo": "Collaborateur externe",
-      "invitado": "Utilisateur invité"
+      "invitado": "Utilisateur invité",
+      "sin_acceso": "Sans accès"
     },
     "account_types": {
       "human": "Personne",
@@ -1835,6 +1838,24 @@
         "confirmarInterno": "Passer {{nombre}} en interne ? Cela utilise une place d’interne.",
         "confirmarColaborador": "Passer {{nombre}} en collaborateur externe ? Il perd toutes les capacités sauf Vérificateur et, s’il voyait tout, ne garde que ce qui lui est partagé.",
         "cambiar": "Changer de bloc"
+      },
+      "perfil": {
+        "titulo": "Profil",
+        "conAcceso": "Utilise Everydat",
+        "conAccesoDesc": "se connecte au panneau ou à l'application et occupe une place",
+        "sinAcceso": "Sans accès",
+        "sinAccesoDesc": "n'utilise pas Everydat, comme un magasinier : le nom suffit ; ne se connecte pas, ne reçoit pas de courriels et n'occupe pas de place"
+      },
+      "acceso": {
+        "titulo": "Accès à Everydat",
+        "sinAccesoTexto": "N'utilise pas Everydat : ne se connecte ni au panneau ni à l'application, ne reçoit pas de courriels et n'occupe pas de place.",
+        "dar": "Donner accès",
+        "darAyuda": "Devient utilisateur interne (occupe une place) ou collaborateur externe, avec son courriel, et garde tout ce qui est à lui.",
+        "darEmail": "Il faut son courriel pour lui donner accès : c'est avec lui qu'il se connecte.",
+        "quitar": "Retirer l'accès",
+        "quitarAyuda": "Ne se connecte plus à Everydat et libère sa place ; ses données restent.",
+        "confirmarQuitar": "Retirer l'accès à {{nombre}} ? Il ne se connectera plus au panneau ni à l'application, ses sessions sont fermées, il perd ses capacités et libère sa place. Ses données restent.",
+        "emailOpcional": "Facultatif : sans accès, il ne reçoit pas de courriels."
       }
     },
     "soporte": {
@@ -2054,6 +2075,12 @@
       "quedan_one": "Il reste {{count}} place pour créer ou réactiver des internes",
       "quedan_other": "Il reste {{count}} places pour créer ou réactiver des internes",
       "quedan_zero": "Plus aucune place : impossible de créer ou de réactiver un interne"
+    },
+    "sinAcceso": {
+      "etiqueta": "sans accès",
+      "filtro": "Accès",
+      "con": "Avec accès",
+      "sin": "Sans accès"
     }
   },
   "emplazamientos": {
