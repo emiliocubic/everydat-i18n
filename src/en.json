@@ -12784,5 +12784,10 @@
       "bajaTitulo": "Deactivate {{nombre}}",
       "bajaBoton": "Deactivate anyway"
     }
+  },
+  "firma": {
+    "aqui": "Sign here with your finger or the mouse",
+    "borrar": "Clear",
+    "recuadro": "Signature box"
   }
 }

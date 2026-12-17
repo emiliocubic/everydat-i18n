@@ -11076,5 +11076,10 @@
       "bajaTitulo": "Désactiver {{nombre}}",
       "bajaBoton": "Désactiver quand même"
     }
+  },
+  "firma": {
+    "aqui": "Signez ici avec le doigt ou la souris",
+    "borrar": "Effacer",
+    "recuadro": "Zone de signature"
   }
 }

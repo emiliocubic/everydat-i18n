@@ -12784,5 +12784,10 @@
       "bajaTitulo": "Dar de baja a {{nombre}}",
       "bajaBoton": "Dar de baja igualmente"
     }
+  },
+  "firma": {
+    "aqui": "Firme aquí con el dedo o con el ratón",
+    "borrar": "Borrar",
+    "recuadro": "Recuadro de firma"
   }
 }
