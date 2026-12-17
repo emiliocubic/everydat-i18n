@@ -5691,7 +5691,9 @@
           "asignar_epis_desde_one": "Assign {{count}} PPE item to person {{persona}}, who has had it since {{fecha}}",
           "asignar_epis_desde_other": "Assign {{count}} PPE items to person {{persona}}, who has had them since {{fecha}}",
           "quitar_epis_one": "Take {{count}} PPE item back from whoever has it, from today: the history is kept",
-          "quitar_epis_other": "Take {{count}} PPE items back from whoever has them, from today: the history is kept"
+          "quitar_epis_other": "Take {{count}} PPE items back from whoever has them, from today: the history is kept",
+          "cambiar_marca_contacto": "Make contact {{contacto}} a contact of client {{cliente}}: they can receive its mailings and alerts again",
+          "cambiar_marca_contacto_quitar": "Keep contact {{contacto}} only as staff of client {{cliente}}: no longer a contact, so they receive none of its mailings or alerts"
         },
         "persona": "This is {{nombre}} ({{email}})",
         "pasaAClientes": "They see no clients today: they will start seeing the ones assigned to them.",
@@ -6627,6 +6629,10 @@
           "nadie_one": "Nobody has it: {{lista}}",
           "nadie_other": "Nobody has them: {{lista}}",
           "no": "{{nombre}} cannot be assigned: {{motivo}}"
+        },
+        "marca": {
+          "noPierde": "They receive nothing from this client: no mailing or alert is lost",
+          "noRecupera": "What they used to receive does not come back: choose it on their record"
         }
       },
       "deleteChat": "Delete conversation",

@@ -5040,7 +5040,9 @@
           "asignar_epis_desde_one": "Attribuer {{count}} EPI à la personne {{persona}}, qui l’a depuis le {{fecha}}",
           "asignar_epis_desde_other": "Attribuer {{count}} EPI à la personne {{persona}}, qui les a depuis le {{fecha}}",
           "quitar_epis_one": "Retirer {{count}} EPI à qui le porte, à partir d’aujourd’hui : l’historique est conservé",
-          "quitar_epis_other": "Retirer {{count}} EPI à qui les porte, à partir d’aujourd’hui : l’historique est conservé"
+          "quitar_epis_other": "Retirer {{count}} EPI à qui les porte, à partir d’aujourd’hui : l’historique est conservé",
+          "cambiar_marca_contacto": "Faire du contact {{contacto}} un contact du client {{cliente}} : il peut de nouveau recevoir ses envois et ses alertes",
+          "cambiar_marca_contacto_quitar": "Garder le contact {{contacto}} uniquement comme personnel du client {{cliente}} : il n’est plus contact et ne reçoit ni ses envois ni ses alertes"
         },
         "persona": "C'est {{nombre}} ({{email}})",
         "pasaAClientes": "Cette personne ne voit aucun client aujourd'hui : elle verra ceux qui lui sont attribués.",
@@ -5763,6 +5765,10 @@
           "nadie_one": "Personne ne l’a : {{lista}}",
           "nadie_other": "Personne ne les a : {{lista}}",
           "no": "{{nombre}} ne peut pas être attribué : {{motivo}}"
+        },
+        "marca": {
+          "noPierde": "Il ne reçoit rien de ce client : aucun envoi ni alerte n’est perdu",
+          "noRecupera": "Ce qu’il recevait avant ne revient pas : cela se choisit sur sa fiche"
         }
       },
       "deleteChat": "Supprimer la conversation",

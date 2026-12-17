@@ -5691,7 +5691,9 @@
           "asignar_epis_desde_one": "Asignar {{count}} EPI a la persona {{persona}}, que lo lleva desde el {{fecha}}",
           "asignar_epis_desde_other": "Asignar {{count}} EPIs a la persona {{persona}}, que los lleva desde el {{fecha}}",
           "quitar_epis_one": "Quitar {{count}} EPI a quien lo lleva, desde hoy: lo que llevó queda en su historial",
-          "quitar_epis_other": "Quitar {{count}} EPIs a quien los lleva, desde hoy: lo que llevaron queda en su historial"
+          "quitar_epis_other": "Quitar {{count}} EPIs a quien los lleva, desde hoy: lo que llevaron queda en su historial",
+          "cambiar_marca_contacto": "Hacer al contacto {{contacto}} contacto del cliente {{cliente}}: puede volver a recibir sus envíos y sus avisos",
+          "cambiar_marca_contacto_quitar": "Dejar al contacto {{contacto}} solo como personal del cliente {{cliente}}: deja de ser contacto suyo y no recibe sus envíos ni sus avisos"
         },
         "persona": "Es {{nombre}} ({{email}})",
         "pasaAClientes": "Hoy no ve ningún cliente: pasará a ver los que se le asignen.",
@@ -6627,6 +6629,10 @@
           "nadie_one": "No lo lleva nadie: {{lista}}",
           "nadie_other": "No los lleva nadie: {{lista}}",
           "no": "No se puede asignar {{nombre}}: {{motivo}}"
+        },
+        "marca": {
+          "noPierde": "No recibe nada de este cliente: no pierde ningún envío ni aviso",
+          "noRecupera": "No recupera lo que recibía antes: lo que reciba se elige en su ficha"
         }
       },
       "deleteChat": "Borrar conversación",
