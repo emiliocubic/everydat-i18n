@@ -1544,7 +1544,8 @@
       "acreditaciones": "Habilitations",
       "plantillas": "Éditeur de modèles de rapport",
       "comercial": "Gestion commerciale (propositions et devis)",
-      "partes": "Bons d'intervention"
+      "partes": "Bons d'intervention",
+      "epis": "Remise des EPI"
     },
     "limite": "Limite d'utilisateurs internes",
     "limiteHint": "Vide = 999, la valeur par défaut : ce n'est pas une vraie limite et l'entreprise ne voit aucun compteur. La baisser n'expulse personne : elle ferme seulement les créations.",
@@ -2079,6 +2080,9 @@
       },
       "audit": {
         "view": "Consulter le journal d’audit"
+      },
+      "epis": {
+        "manage": "Attribuer des EPI aux personnes, les leur retirer et faire leurs fiches de remise"
       }
     },
     "plazas": {
@@ -11003,5 +11007,73 @@
     "vacio": "Aucune notification",
     "vacioHint": "Les alertes internes de l'application arrivent ici : habilitations qui expirent, e-mails non distribués, propositions de Sherpa à accepter…",
     "error": "Impossible de les marquer comme lues"
+  },
+  "epis": {
+    "loLleva": {
+      "columna": "Porté par",
+      "desde": "depuis le {{fecha}}",
+      "noDeberiaUsarlo": "Ne devrait pas l'utiliser",
+      "sinAsignar": "Non attribué"
+    },
+    "asignar": {
+      "accion": "Attribuer à une personne",
+      "titulo": "Attribuer des EPI",
+      "entran_one": "{{count}} EPI sera attribué",
+      "entran_other": "{{count}} EPI seront attribués",
+      "noEntran_one": "{{count}} ne peut pas être attribué",
+      "noEntran_other": "{{count}} ne peuvent pas être attribués",
+      "delKit": "du kit",
+      "seLeQuita": "retiré à {{nombre}}",
+      "persona": "À qui",
+      "buscar": "Rechercher par nom ou entreprise…",
+      "sinPersonal": "Ce site n'a pas de personnel client à qui attribuer.",
+      "nadie": "Personne avec ce nom.",
+      "desde": "Depuis",
+      "confirmar_one": "Attribuer {{count}} EPI",
+      "confirmar_other": "Attribuer {{count}} EPI",
+      "hecho_one": "{{count}} EPI attribué à {{nombre}}",
+      "hecho_other": "{{count}} EPI attribués à {{nombre}}"
+    },
+    "quitar": {
+      "accion": "Retirer à qui le porte",
+      "confirmar": "Les EPI sélectionnés ne seront plus attribués à partir d'aujourd'hui. Ce qui a été porté reste dans l'historique.",
+      "hecho_one": "{{count}} EPI retiré",
+      "hecho_other": "{{count}} EPI retirés",
+      "nadieLoLleva": "Personne ne porte les EPI sélectionnés."
+    },
+    "motivo": {
+      "no_es_epi": "Ce n'est pas un EPI",
+      "retirado": "Il est réformé",
+      "no_apto": "Il n'est pas apte",
+      "fin_vida": "Il a atteint sa fin de vie",
+      "rev_caducada": "Sa vérification est expirée",
+      "kit": "Une autre pièce de son kit ne peut pas être utilisée"
+    },
+    "fin": {
+      "reasignado": "passé à une autre personne",
+      "quitado": "retiré",
+      "retirado": "réformé"
+    },
+    "historial": {
+      "periodo": "du {{desde}} au {{hasta}}"
+    },
+    "persona": {
+      "titulo": "EPI portés",
+      "nada": "Ne porte aucun EPI.",
+      "antes": "A porté avant"
+    },
+    "equipo": {
+      "titulo": "Qui le porte",
+      "nadie": "Personne ne le porte."
+    },
+    "aviso": {
+      "lleva_one": "Porte {{count}} EPI : il reste attribué jusqu'à ce qu'on le lui retire.",
+      "lleva_other": "Porte {{count}} EPI : ils restent attribués jusqu'à ce qu'on les lui retire.",
+      "llevanEpis": "Ces personnes portent des EPI de ce site et les garderont jusqu'à ce qu'on les leur retire : {{nombres}}",
+      "baja_one": "Porte {{count}} EPI. La désactivation ne le retire pas : il reste attribué jusqu'à ce qu'on le lui retire.",
+      "baja_other": "Porte {{count}} EPI. La désactivation ne les retire pas : ils restent attribués jusqu'à ce qu'on les lui retire.",
+      "bajaTitulo": "Désactiver {{nombre}}",
+      "bajaBoton": "Désactiver quand même"
+    }
   }
 }

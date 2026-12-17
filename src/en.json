@@ -1682,7 +1682,8 @@
       "acreditaciones": "Accreditations",
       "plantillas": "Report template designer",
       "comercial": "Sales management (proposals and quotes)",
-      "partes": "Work reports"
+      "partes": "Work reports",
+      "epis": "PPE issuing"
     },
     "limite": "Internal user limit",
     "limiteHint": "Empty = 999, the default: not a real cap, and the company sees no counter. Lowering it expels nobody: it only closes new sign-ups.",
@@ -2223,6 +2224,9 @@
       },
       "audit": {
         "view": "Consult the audit log"
+      },
+      "epis": {
+        "manage": "Assign PPE to people, take it away and make their issue sheets"
       }
     },
     "plazas": {
@@ -12711,5 +12715,73 @@
     "vacio": "No notifications",
     "vacioHint": "Internal alerts from the application arrive here: expiring accreditations, undelivered emails, Sherpa proposals waiting to be accepted…",
     "error": "Could not mark them as read"
+  },
+  "epis": {
+    "loLleva": {
+      "columna": "Worn by",
+      "desde": "since {{fecha}}",
+      "noDeberiaUsarlo": "Should not use it",
+      "sinAsignar": "Unassigned"
+    },
+    "asignar": {
+      "accion": "Assign to a person",
+      "titulo": "Assign PPE",
+      "entran_one": "{{count}} PPE item will be assigned",
+      "entran_other": "{{count}} PPE items will be assigned",
+      "noEntran_one": "{{count}} cannot be assigned",
+      "noEntran_other": "{{count}} cannot be assigned",
+      "delKit": "from the kit",
+      "seLeQuita": "taken from {{nombre}}",
+      "persona": "To whom",
+      "buscar": "Search by name or company…",
+      "sinPersonal": "This site has no client staff to assign to.",
+      "nadie": "Nobody with that name.",
+      "desde": "From",
+      "confirmar_one": "Assign {{count}} PPE item",
+      "confirmar_other": "Assign {{count}} PPE items",
+      "hecho_one": "{{count}} PPE item assigned to {{nombre}}",
+      "hecho_other": "{{count}} PPE items assigned to {{nombre}}"
+    },
+    "quitar": {
+      "accion": "Take from whoever wears it",
+      "confirmar": "The selected PPE will be unassigned from today. What they wore stays in their history.",
+      "hecho_one": "{{count}} PPE item unassigned",
+      "hecho_other": "{{count}} PPE items unassigned",
+      "nadieLoLleva": "Nobody wears any of the selected items."
+    },
+    "motivo": {
+      "no_es_epi": "It is not PPE",
+      "retirado": "It is retired",
+      "no_apto": "It is not fit for use",
+      "fin_vida": "It has reached its end of life",
+      "rev_caducada": "Its inspection has expired",
+      "kit": "Another piece of its kit cannot be used"
+    },
+    "fin": {
+      "reasignado": "passed to someone else",
+      "quitado": "taken away",
+      "retirado": "retired"
+    },
+    "historial": {
+      "periodo": "from {{desde}} to {{hasta}}"
+    },
+    "persona": {
+      "titulo": "PPE worn",
+      "nada": "Wears no PPE.",
+      "antes": "Wore before"
+    },
+    "equipo": {
+      "titulo": "Who wears it",
+      "nadie": "Nobody wears it."
+    },
+    "aviso": {
+      "lleva_one": "Wears {{count}} PPE item: it stays assigned until it is taken away.",
+      "lleva_other": "Wears {{count}} PPE items: they stay assigned until they are taken away.",
+      "llevanEpis": "These people wear PPE from this site and will keep it until it is taken away: {{nombres}}",
+      "baja_one": "Wears {{count}} PPE item. Deactivating does not take it away: it stays assigned until it is taken away.",
+      "baja_other": "Wears {{count}} PPE items. Deactivating does not take them away: they stay assigned until they are taken away.",
+      "bajaTitulo": "Deactivate {{nombre}}",
+      "bajaBoton": "Deactivate anyway"
+    }
   }
 }

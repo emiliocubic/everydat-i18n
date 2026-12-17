@@ -1553,7 +1553,8 @@
       "acreditaciones": "Acreditaciones",
       "plantillas": "Diseñador de plantillas de informe",
       "comercial": "Gestión comercial (propuestas y presupuestos)",
-      "partes": "Partes de trabajo"
+      "partes": "Partes de trabajo",
+      "epis": "Entrega de EPIs"
     },
     "limite": "Límite de usuarios internos",
     "limiteHint": "Vacío = 999, el de serie: no es un tope real y la empresa no ve ningún contador. Bajarlo no expulsa a nadie: solo cierra las altas.",
@@ -2094,6 +2095,9 @@
       },
       "audit": {
         "view": "Consultar el registro de auditoría"
+      },
+      "epis": {
+        "manage": "Asignar EPIs a las personas, quitárselos y hacer sus hojas de entrega"
       }
     },
     "plazas": {
@@ -12711,5 +12715,73 @@
     "vacio": "No hay notificaciones",
     "vacioHint": "Aquí llegan los avisos internos de la aplicación: acreditaciones que caducan, correos que no llegan, propuestas de Sherpa por aceptar…",
     "error": "No se han podido marcar como leídas"
+  },
+  "epis": {
+    "loLleva": {
+      "columna": "Lo lleva",
+      "desde": "desde el {{fecha}}",
+      "noDeberiaUsarlo": "No debería usarlo",
+      "sinAsignar": "Sin asignar"
+    },
+    "asignar": {
+      "accion": "Asignar a una persona",
+      "titulo": "Asignar EPIs",
+      "entran_one": "Se asigna {{count}} EPI",
+      "entran_other": "Se asignan {{count}} EPIs",
+      "noEntran_one": "{{count}} no se puede asignar",
+      "noEntran_other": "{{count}} no se pueden asignar",
+      "delKit": "del kit",
+      "seLeQuita": "se le quita a {{nombre}}",
+      "persona": "A quién",
+      "buscar": "Buscar por nombre o empresa…",
+      "sinPersonal": "Esta instalación no tiene personal de sus clientes a quien asignar.",
+      "nadie": "No hay nadie con ese nombre.",
+      "desde": "Desde",
+      "confirmar_one": "Asignar {{count}} EPI",
+      "confirmar_other": "Asignar {{count}} EPIs",
+      "hecho_one": "{{count}} EPI asignado a {{nombre}}",
+      "hecho_other": "{{count}} EPIs asignados a {{nombre}}"
+    },
+    "quitar": {
+      "accion": "Quitar a quien lo lleva",
+      "confirmar": "Los EPIs marcados dejarán de estar asignados desde hoy. Lo que llevaron queda en su historial.",
+      "hecho_one": "{{count}} EPI quitado",
+      "hecho_other": "{{count}} EPIs quitados",
+      "nadieLoLleva": "Ninguno de los marcados lo lleva nadie."
+    },
+    "motivo": {
+      "no_es_epi": "No es un EPI",
+      "retirado": "Está retirado",
+      "no_apto": "No es apto",
+      "fin_vida": "Ha llegado a su fin de vida",
+      "rev_caducada": "Tiene la revisión caducada",
+      "kit": "Otra pieza de su kit no se puede usar"
+    },
+    "fin": {
+      "reasignado": "pasó a otra persona",
+      "quitado": "se le quitó",
+      "retirado": "se retiró"
+    },
+    "historial": {
+      "periodo": "del {{desde}} al {{hasta}}"
+    },
+    "persona": {
+      "titulo": "EPIs que lleva",
+      "nada": "No lleva ningún EPI.",
+      "antes": "Llevó antes"
+    },
+    "equipo": {
+      "titulo": "Quién lo lleva",
+      "nadie": "No lo lleva nadie."
+    },
+    "aviso": {
+      "lleva_one": "Lleva {{count}} EPI: lo seguirá llevando hasta que se le quite.",
+      "lleva_other": "Lleva {{count}} EPIs: los seguirá llevando hasta que se le quiten.",
+      "llevanEpis": "Llevan EPIs de esta instalación, y los seguirán llevando hasta que se les quiten: {{nombres}}",
+      "baja_one": "Lleva {{count}} EPI. La baja no se lo quita: lo seguirá teniendo asignado hasta que se le quite.",
+      "baja_other": "Lleva {{count}} EPIs. La baja no se los quita: los seguirá teniendo asignados hasta que se le quiten.",
+      "bajaTitulo": "Dar de baja a {{nombre}}",
+      "bajaBoton": "Dar de baja igualmente"
+    }
   }
 }
