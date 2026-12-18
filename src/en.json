@@ -13007,8 +13007,7 @@
       "incidencias": "Incidents",
       "proxima": "Next inspection",
       "notas": "Notes",
-      "sinNotas": "No notes.",
-      "enSubcarpetas": "The equipment in {{nombre}} is in its subfolders: choose one."
+      "sinNotas": "No notes."
     },
     "equipos": {
       "col": {

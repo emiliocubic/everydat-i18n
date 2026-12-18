@@ -13007,8 +13007,7 @@
       "incidencias": "Incidencias",
       "proxima": "Próxima revisión",
       "notas": "Notas",
-      "sinNotas": "Sin notas.",
-      "enSubcarpetas": "Los equipos de {{nombre}} están en sus subcarpetas: elige una."
+      "sinNotas": "Sin notas."
     },
     "equipos": {
       "col": {
