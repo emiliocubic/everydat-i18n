@@ -12853,5 +12853,235 @@
     "aqui": "Firme aquí con el dedo o con el ratón",
     "borrar": "Borrar",
     "recuadro": "Recuadro de firma"
+  },
+  "portal": {
+    "shell": {
+      "raiz": "Portal cliente",
+      "pie": "Portal cliente",
+      "menu": "Abrir o cerrar el menú",
+      "cerrarMenu": "Cerrar el menú",
+      "navegacion": "Navegación principal",
+      "ruta": "Dónde estás",
+      "empresa": "Empresa",
+      "tuCuenta": "Mi cuenta: {{nombre}}"
+    },
+    "menu": {
+      "inicio": "INICIO",
+      "emplazamientos": "EMPLAZAMIENTOS",
+      "informes": "INFORMES",
+      "cuenta": "MI CUENTA"
+    },
+    "comun": {
+      "cargando": "Cargando…",
+      "error": "No se ha podido cargar. Vuelve a intentarlo dentro de un momento.",
+      "sinPermiso": "No tienes acceso a esta información.",
+      "cerrar": "Cerrar",
+      "aDemanda": "A DEMANDA",
+      "vencida": "La fecha ya ha pasado",
+      "mostrando": "Mostrando {{desde}}–{{hasta}} de {{total}}",
+      "filas": "Filas",
+      "filasPorPagina": "Filas por página",
+      "anterior": "Página anterior",
+      "siguiente": "Página siguiente",
+      "pagina": "{{n}} / {{de}}"
+    },
+    "situacion": {
+      "apto": "Apto",
+      "sin_revisar": "Sin revisar",
+      "rev_caducada": "Revisión caducada",
+      "fin_vida": "Fin de vida útil",
+      "no_apto": "No apto"
+    },
+    "banda": {
+      "aria": "Estado de los equipos",
+      "apto": "Aptos",
+      "sin_revisar": "Sin revisar",
+      "rev_caducada": "Revisión caducada",
+      "fin_vida": "Fin de vida útil",
+      "no_apto": "No aptos",
+      "equipos_one": "equipo",
+      "equipos_other": "equipos",
+      "alDia": "al día",
+      "pct": "{{pct}} %",
+      "menosDeUno": "menos del 1 %",
+      "tramo": "{{etiqueta}}: {{n}} ({{pct}})",
+      "deLos": "{{pct}} de los equipos"
+    },
+    "entrar": {
+      "titulo": "Entra en tu portal",
+      "sub": "Consulta tus equipos, su estado y tus informes.",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "boton": "Entrar",
+      "entrando": "Entrando…",
+      "olvido": "He olvidado mi contraseña",
+      "incorrectas": "El correo o la contraseña no son correctos.",
+      "demasiados": "Demasiados intentos. Espera un minuto y vuelve a probar.",
+      "emailFalta": "Escribe tu correo.",
+      "emailMal": "Ese correo no parece válido.",
+      "passwordFalta": "Escribe tu contraseña.",
+      "mostrar": "Mostrar la contraseña",
+      "ocultar": "Ocultar la contraseña"
+    },
+    "olvido": {
+      "titulo": "¿Has olvidado tu contraseña?",
+      "sub": "Escribe tu correo y te mandaremos un enlace para poner una nueva.",
+      "boton": "Enviar el enlace",
+      "enviando": "Enviando…",
+      "enviado": "Si el correo tiene cuenta, te llegará un enlace para poner la contraseña. Míralo también en el correo no deseado.",
+      "volver": "Volver a entrar"
+    },
+    "reset": {
+      "titulo": "Pon tu contraseña nueva",
+      "sub": "Para la cuenta {{email}}.",
+      "boton": "Guardar la contraseña",
+      "hecho": "Ya tienes la contraseña nueva. Entra con ella.",
+      "enlaceMal": "El enlace no está completo. Pide otro desde «He olvidado mi contraseña»."
+    },
+    "clave": {
+      "nueva": "Contraseña nueva",
+      "repetir": "Repite la contraseña",
+      "reglas": "Al menos 12 caracteres. Al cambiarla se cierran tus sesiones en otros dispositivos.",
+      "corta": "Tiene que tener al menos 12 caracteres.",
+      "noCoincide": "Las dos contraseñas no coinciden.",
+      "guardando": "Guardando…"
+    },
+    "noInvitado": {
+      "titulo": "El portal es para los clientes",
+      "cuerpo": "Has entrado con una cuenta de la empresa, no de cliente. Para trabajar, usa el panel de administración.",
+      "salir": "Salir"
+    },
+    "sinEmpresas": {
+      "titulo": "Todavía no tienes acceso a ninguna instalación",
+      "cuerpo": "Pídeselo a {{empresa}}.",
+      "cuerpoSinNombre": "Pídeselo a la empresa que te ha dado la cuenta."
+    },
+    "inicio": {
+      "vacio": "Todavía no hay equipos en tus instalaciones."
+    },
+    "emplazamientos": {
+      "listado": "Listado de emplazamientos",
+      "buscar": "Buscar emplazamiento…",
+      "vacio": "Todavía no hay emplazamientos.",
+      "sinResultados": "Ningún emplazamiento coincide con la búsqueda.",
+      "col": {
+        "nombre": "Emplazamiento",
+        "poblacion": "Población",
+        "equipos": "Equipos",
+        "incidencias": "Incidencias",
+        "proxima": "Próx. revisión"
+      }
+    },
+    "ficha": {
+      "titulo": "Emplazamiento",
+      "tabs": "Secciones del emplazamiento",
+      "tabArbol": "Árbol estructural",
+      "tabDatos": "Datos",
+      "arbolAria": "Árbol estructural del emplazamiento",
+      "estructura": "Estructura",
+      "plegarDesplegar": "Plegar y desplegar",
+      "desplegar": "Desplegar todo",
+      "plegar": "Plegar todo",
+      "desplegarUna": "Desplegar {{nombre}}",
+      "plegarUna": "Plegar {{nombre}}",
+      "colEquipos": "Equipos",
+      "colNoAptos": "No aptos",
+      "nEquipos_one": "{{count}} equipo",
+      "nEquipos_other": "{{count}} equipos",
+      "nNoAptos_one": "{{count}} no apto",
+      "nNoAptos_other": "{{count}} no aptos",
+      "fueraAlcance": "Fuera de tu acceso: solo para situarte",
+      "equiposDe": "Equipos de {{nombre}}",
+      "sinCarpeta": "Equipos sin carpeta",
+      "buscarEquipo": "Buscar equipo…",
+      "vacioCarpeta": "No hay equipos en esta carpeta.",
+      "sinResultados": "Ningún equipo coincide con la búsqueda.",
+      "ubicacion": "Ubicación",
+      "direccion": "Dirección",
+      "cp": "Código postal",
+      "poblacion": "Población",
+      "provincia": "Provincia",
+      "pais": "País",
+      "cifras": "Equipos",
+      "equipos": "Equipos",
+      "incidencias": "Incidencias",
+      "proxima": "Próxima revisión",
+      "notas": "Notas",
+      "sinNotas": "Sin notas.",
+      "enSubcarpetas": "Los equipos de {{nombre}} están en sus subcarpetas: elige una."
+    },
+    "equipos": {
+      "col": {
+        "situacion": "Situación",
+        "equipo": "Equipo",
+        "serie": "N.º de serie",
+        "carpeta": "Carpeta",
+        "validoHasta": "Válido hasta"
+      }
+    },
+    "equipo": {
+      "titulo": "Equipo",
+      "elemento": "Equipo",
+      "familia": "Familia",
+      "tipo": "Tipo",
+      "fabricante": "Fabricante",
+      "modelo": "Modelo",
+      "referencia": "Referencia",
+      "serie": "N.º de serie",
+      "situacionActual": "Situación actual",
+      "situacion": "Situación",
+      "validoHasta": "Válido hasta",
+      "finVida": "Fin de vida útil",
+      "ubicacion": "Dónde está",
+      "emplazamiento": "Emplazamiento",
+      "carpeta": "Carpeta",
+      "sinCarpeta": "Sin carpeta"
+    },
+    "informes": {
+      "listado": "Listado de informes",
+      "buscar": "Buscar código o título…",
+      "filtro": "Filtrar por emplazamiento",
+      "todos": "Emplazamiento: todos",
+      "vacio": "Todavía no hay informes.",
+      "sinResultados": "Ningún informe coincide con el filtro.",
+      "version": "versión {{n}}",
+      "col": {
+        "titulo": "Informe",
+        "tipo": "Tipo",
+        "emplazamiento": "Emplazamiento",
+        "emision": "Fecha de emisión"
+      },
+      "tipos": {
+        "revision_estandar": "Revisión",
+        "revision_individual": "Revisión por fichas",
+        "elementos_estandar": "Elementos",
+        "instalacion": "Instalación",
+        "reparacion": "Reparación",
+        "historial": "Historial"
+      },
+      "pdf": "PDF",
+      "zip": "ZIP",
+      "descargar": "Descargar el PDF",
+      "descargarZip": "Descargar el ZIP con todos sus PDF",
+      "descargando": "Bajando…",
+      "errorDescarga": "No se ha podido descargar el informe."
+    },
+    "cuenta": {
+      "datos": "Tus datos",
+      "nombre": "Nombre",
+      "email": "Correo",
+      "idioma": "Idioma",
+      "idiomas": {
+        "es": "Español",
+        "en": "English"
+      },
+      "idiomaNoGuardado": "El idioma ha cambiado en este navegador, pero no se ha podido guardar en tu cuenta.",
+      "clave": "Contraseña",
+      "cambiarClave": "Cambiar la contraseña",
+      "claveCambiada": "Contraseña cambiada. Tus sesiones en otros dispositivos se han cerrado.",
+      "sesion": "Sesión",
+      "salirTexto": "Cierra la sesión en este navegador.",
+      "salir": "Salir"
+    }
   }
 }

@@ -12853,5 +12853,235 @@
     "aqui": "Sign here with your finger or the mouse",
     "borrar": "Clear",
     "recuadro": "Signature box"
+  },
+  "portal": {
+    "shell": {
+      "raiz": "Customer portal",
+      "pie": "Customer portal",
+      "menu": "Open or close the menu",
+      "cerrarMenu": "Close the menu",
+      "navegacion": "Main navigation",
+      "ruta": "Where you are",
+      "empresa": "Company",
+      "tuCuenta": "My account: {{nombre}}"
+    },
+    "menu": {
+      "inicio": "HOME",
+      "emplazamientos": "SITES",
+      "informes": "REPORTS",
+      "cuenta": "MY ACCOUNT"
+    },
+    "comun": {
+      "cargando": "Loading…",
+      "error": "It could not be loaded. Please try again in a moment.",
+      "sinPermiso": "You do not have access to this information.",
+      "cerrar": "Close",
+      "aDemanda": "ON DEMAND",
+      "vencida": "The date has passed",
+      "mostrando": "Showing {{desde}}–{{hasta}} of {{total}}",
+      "filas": "Rows",
+      "filasPorPagina": "Rows per page",
+      "anterior": "Previous page",
+      "siguiente": "Next page",
+      "pagina": "{{n}} / {{de}}"
+    },
+    "situacion": {
+      "apto": "Fit",
+      "sin_revisar": "Not inspected",
+      "rev_caducada": "Inspection expired",
+      "fin_vida": "End of service life",
+      "no_apto": "Unfit"
+    },
+    "banda": {
+      "aria": "Status of the equipment",
+      "apto": "Fit",
+      "sin_revisar": "Not inspected",
+      "rev_caducada": "Inspection expired",
+      "fin_vida": "End of service life",
+      "no_apto": "Unfit",
+      "equipos_one": "item",
+      "equipos_other": "items",
+      "alDia": "up to date",
+      "pct": "{{pct}} %",
+      "menosDeUno": "less than 1 %",
+      "tramo": "{{etiqueta}}: {{n}} ({{pct}})",
+      "deLos": "{{pct}} of the equipment"
+    },
+    "entrar": {
+      "titulo": "Sign in to your portal",
+      "sub": "Check your equipment, its status and your reports.",
+      "email": "Email",
+      "password": "Password",
+      "boton": "Sign in",
+      "entrando": "Signing in…",
+      "olvido": "I have forgotten my password",
+      "incorrectas": "The email or the password is not correct.",
+      "demasiados": "Too many attempts. Wait a minute and try again.",
+      "emailFalta": "Enter your email.",
+      "emailMal": "That email does not look valid.",
+      "passwordFalta": "Enter your password.",
+      "mostrar": "Show the password",
+      "ocultar": "Hide the password"
+    },
+    "olvido": {
+      "titulo": "Forgotten your password?",
+      "sub": "Enter your email and we will send you a link to set a new one.",
+      "boton": "Send the link",
+      "enviando": "Sending…",
+      "enviado": "If the email has an account, you will receive a link to set the password. Check your spam folder too.",
+      "volver": "Back to sign in"
+    },
+    "reset": {
+      "titulo": "Set your new password",
+      "sub": "For the account {{email}}.",
+      "boton": "Save the password",
+      "hecho": "Your new password is set. Sign in with it.",
+      "enlaceMal": "The link is incomplete. Request another one from “I have forgotten my password”."
+    },
+    "clave": {
+      "nueva": "New password",
+      "repetir": "Repeat the password",
+      "reglas": "At least 12 characters. Changing it signs you out on your other devices.",
+      "corta": "It must have at least 12 characters.",
+      "noCoincide": "The two passwords do not match.",
+      "guardando": "Saving…"
+    },
+    "noInvitado": {
+      "titulo": "The portal is for customers",
+      "cuerpo": "You have signed in with a company account, not a customer one. To work, use the administration panel.",
+      "salir": "Sign out"
+    },
+    "sinEmpresas": {
+      "titulo": "You do not have access to any installation yet",
+      "cuerpo": "Ask {{empresa}} for it.",
+      "cuerpoSinNombre": "Ask the company that gave you the account for it."
+    },
+    "inicio": {
+      "vacio": "There is no equipment in your installations yet."
+    },
+    "emplazamientos": {
+      "listado": "List of sites",
+      "buscar": "Search site…",
+      "vacio": "There are no sites yet.",
+      "sinResultados": "No site matches the search.",
+      "col": {
+        "nombre": "Site",
+        "poblacion": "Town",
+        "equipos": "Equipment",
+        "incidencias": "Incidents",
+        "proxima": "Next inspection"
+      }
+    },
+    "ficha": {
+      "titulo": "Site",
+      "tabs": "Sections of the site",
+      "tabArbol": "Structure tree",
+      "tabDatos": "Details",
+      "arbolAria": "Structure tree of the site",
+      "estructura": "Structure",
+      "plegarDesplegar": "Collapse and expand",
+      "desplegar": "Expand all",
+      "plegar": "Collapse all",
+      "desplegarUna": "Expand {{nombre}}",
+      "plegarUna": "Collapse {{nombre}}",
+      "colEquipos": "Equipment",
+      "colNoAptos": "Unfit",
+      "nEquipos_one": "{{count}} item",
+      "nEquipos_other": "{{count}} items",
+      "nNoAptos_one": "{{count}} unfit",
+      "nNoAptos_other": "{{count}} unfit",
+      "fueraAlcance": "Outside your access: only to help you find your way",
+      "equiposDe": "Equipment in {{nombre}}",
+      "sinCarpeta": "Equipment without a folder",
+      "buscarEquipo": "Search equipment…",
+      "vacioCarpeta": "There is no equipment in this folder.",
+      "sinResultados": "No equipment matches the search.",
+      "ubicacion": "Location",
+      "direccion": "Address",
+      "cp": "Postcode",
+      "poblacion": "Town",
+      "provincia": "Province",
+      "pais": "Country",
+      "cifras": "Equipment",
+      "equipos": "Equipment",
+      "incidencias": "Incidents",
+      "proxima": "Next inspection",
+      "notas": "Notes",
+      "sinNotas": "No notes.",
+      "enSubcarpetas": "The equipment in {{nombre}} is in its subfolders: choose one."
+    },
+    "equipos": {
+      "col": {
+        "situacion": "Status",
+        "equipo": "Equipment",
+        "serie": "Serial no.",
+        "carpeta": "Folder",
+        "validoHasta": "Valid until"
+      }
+    },
+    "equipo": {
+      "titulo": "Equipment",
+      "elemento": "Equipment",
+      "familia": "Family",
+      "tipo": "Type",
+      "fabricante": "Manufacturer",
+      "modelo": "Model",
+      "referencia": "Reference",
+      "serie": "Serial no.",
+      "situacionActual": "Current status",
+      "situacion": "Status",
+      "validoHasta": "Valid until",
+      "finVida": "End of service life",
+      "ubicacion": "Where it is",
+      "emplazamiento": "Site",
+      "carpeta": "Folder",
+      "sinCarpeta": "No folder"
+    },
+    "informes": {
+      "listado": "List of reports",
+      "buscar": "Search code or title…",
+      "filtro": "Filter by site",
+      "todos": "Site: all",
+      "vacio": "There are no reports yet.",
+      "sinResultados": "No report matches the filter.",
+      "version": "version {{n}}",
+      "col": {
+        "titulo": "Report",
+        "tipo": "Type",
+        "emplazamiento": "Site",
+        "emision": "Issue date"
+      },
+      "tipos": {
+        "revision_estandar": "Inspection",
+        "revision_individual": "Inspection sheets",
+        "elementos_estandar": "Items",
+        "instalacion": "Installation",
+        "reparacion": "Repair",
+        "historial": "History"
+      },
+      "pdf": "PDF",
+      "zip": "ZIP",
+      "descargar": "Download the PDF",
+      "descargarZip": "Download the ZIP with all its PDFs",
+      "descargando": "Downloading…",
+      "errorDescarga": "The report could not be downloaded."
+    },
+    "cuenta": {
+      "datos": "Your details",
+      "nombre": "Name",
+      "email": "Email",
+      "idioma": "Language",
+      "idiomas": {
+        "es": "Español",
+        "en": "English"
+      },
+      "idiomaNoGuardado": "The language has changed in this browser, but it could not be saved to your account.",
+      "clave": "Password",
+      "cambiarClave": "Change the password",
+      "claveCambiada": "Password changed. Your sessions on other devices have been closed.",
+      "sesion": "Session",
+      "salirTexto": "Sign out of this browser.",
+      "salir": "Sign out"
+    }
   }
 }
