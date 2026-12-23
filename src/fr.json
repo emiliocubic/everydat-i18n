@@ -101,10 +101,8 @@
     "pendientesCatalogo_one": "{{count}} entrée du catalogue en attente de validation",
     "pendientesCatalogo_other": "{{count}} entrées du catalogue en attente de validation",
     "pendientesCatalogoIr": "Ouvrir la corbeille",
-    "soporteSubtitle": "Support Cubic",
     "invitadoTitulo": "Portail client",
     "invitadoTexto": "Le portail n'est pas encore disponible. Lorsqu'il le sera, vous verrez ici ce qui a été partagé avec cet invité.",
-    "soporteAccesos": "Accès du support",
     "saludo": {
       "manana": "Bonjour, {{nombre}}",
       "tarde": "Bon après-midi, {{nombre}}",
@@ -232,7 +230,38 @@
       "verMenos": "Voir moins",
       "vacioPendientes": "Rien en attente ces {{rango}} derniers jours."
     },
-    "accesos": "Vos raccourcis"
+    "accesos": "Vos raccourcis",
+    "soporte": {
+      "usoTitulo": "Contrat et utilisation",
+      "problemasTitulo": "Points à surveiller",
+      "sinLimite": "{{usados}} · sans limite",
+      "deLimite": "{{usados}} sur {{limite}}",
+      "sinLicencia": "Sans licence signée par la centrale",
+      "invitadosPorCliente": "Invités du client qui en a le plus",
+      "ia": "IA ce mois-ci",
+      "iaDeTope": "{{gasto}} € sur {{tope}} € ({{porcentaje}} %)",
+      "modulosTodos": "Tous souscrits",
+      "modulosApagados": "Non souscrits : {{lista}}",
+      "todoBien": "Tout est en ordre : ni l'instance ni le serveur ne signalent rien.",
+      "comprobando": "Vérification du serveur…",
+      "servidorSinComprobar": "Le serveur n'a pas pu être vérifié : voir Technologies.",
+      "problemaServidor": "{{grupo}} · {{nombre}} : a {{tiene}}, requiert {{necesita}}",
+      "problema": {
+        "licenciaDegradada": "L'instance a déjà reçu une licence signée, mais aucune n'est valide maintenant",
+        "licenciaSoloLectura": "La licence a expiré et l'instance est en lecture seule",
+        "licenciaEnGracia": "La licence a expiré : l'instance est dans ses jours de grâce",
+        "licenciaPorVencer_one": "La licence expire dans moins de {{count}} jour et la centrale ne l'a pas renouvelée",
+        "licenciaPorVencer_other": "La licence expire dans moins de {{count}} jours et la centrale ne l'a pas renouvelée",
+        "limitePasado": {
+          "internos": "Il y a {{usados}} utilisateurs internes actifs et la limite est {{limite}}",
+          "colaboradores": "Il y a {{usados}} collaborateurs externes et la limite est {{limite}}",
+          "invitados": "Il y a {{usados}} invités avec accès au portail et la limite est {{limite}}",
+          "invitadosPorCliente": "Un client a {{usados}} invités avec accès et la limite par client est {{limite}}"
+        },
+        "iaEnPausa": "L'IA est en pause : elle a atteint son plafond du mois",
+        "iaCerca": "L'IA a dépensé {{porcentaje}} % de son plafond du mois"
+      }
+    }
   },
   "agent": {
     "title": "Assistant IA",
@@ -1534,7 +1563,6 @@
     "title": "Instance",
     "subtitle": "Ce que ce tenant a contracté. Support uniquement.",
     "modulos": "Modules contractés",
-    "modulosHint": "Désactiver un module le retire du menu et des routes, pas seulement de la permission.",
     "modulo": {
       "planificador": "Planificateur",
       "ia": "Assistant et IA",
@@ -1547,35 +1575,21 @@
       "partes": "Bons d'intervention",
       "epis": "Remise des EPI"
     },
-    "limite": "Limite d'utilisateurs internes",
-    "limiteHint": "Vide = 999, la valeur par défaut : ce n'est pas une vraie limite et l'entreprise ne voit aucun compteur. La baisser n'expulse personne : elle ferme seulement les créations.",
-    "usuariosInternos": "{{count}} internes actifs actuellement",
     "guardar": "Enregistrer",
     "guardado": "Instance enregistrée",
     "errorCarga": "Impossible de charger l'instance.",
     "soloSoporte": "Cet écran est réservé au support.",
     "qrdat": "Centrale des étiquettes qrdat",
     "qrdatHint": "Où prévenir quand une étiquette est associée à un équipement ou libérée. Vide = personne n’est prévenu.",
-    "qrdatUrlHint": "URL de la centrale Cubic.",
     "qrdatSinToken": "Sans jeton",
     "qrdatQuitarToken": "Retirer le jeton",
     "papelera": "Durée de conservation de la corbeille",
     "papeleraHint": "Jours pendant lesquels les éléments supprimés sont conservés avant d’être supprimés définitivement, fichiers compris ; le journal d’audit garde la trace de leur existence. Vide = 365, la valeur par défaut. La réduire supprime dès la nuit même ce qui a déjà expiré.",
-    "papeleraDias": "jours",
-    "limitesPersonas": "Limites de collaborateurs externes et d'invités",
-    "limitesPersonasHint": "Vide = sans limite. Une fois une limite atteinte, on ne peut plus créer ni restaurer personne de cette catégorie, ni donner accès à un autre invité (au total, ou pour ce client). La baisser n'exclut personne. Un invité contact de deux clients compte pour chacun.",
     "limiteColaboradores": "Collaborateurs externes",
     "limiteInvitados": "Invités avec accès au portail, au total",
     "limiteInvitadosPorCliente": "Invités avec accès au portail, par client",
     "sinLimite": "Sans limite",
-    "colaboradoresHoy_one": "{{count}} collaborateur externe actuellement",
-    "colaboradoresHoy_other": "{{count}} collaborateurs externes actuellement",
-    "invitadosHoy_one": "{{count}} invité avec accès actuellement",
-    "invitadosHoy_other": "{{count}} invités avec accès actuellement",
-    "invitadosPorClienteHoy_one": "Le client qui en a le plus : {{count}} invité",
-    "invitadosPorClienteHoy_other": "Le client qui en a le plus : {{count}} invités",
     "licencia": "Licence",
-    "licenciaHint": "Signée par la centrale de Cubic et renouvelée chaque jour. Avec elle, ce qui est contracté (modules, limites de personnes et plafond de l'IA) se modifie dans la centrale et n'est qu'affiché ici ; la durée de la corbeille et la centrale des étiquettes restent ici.",
     "licenciaEmitida": "Émise le {{fecha}}",
     "licenciaVence": "Valable jusqu'au {{fecha}}",
     "sinLicencia": "Aucune licence signée n'est encore arrivée de la centrale : ce qui est enregistré sur cet écran s'applique.",
@@ -1588,7 +1602,15 @@
     "licenciaEnGracia": "La licence a expiré : le superadmin voit déjà l'avis",
     "licenciaEnGraciaHint": "Tout continue de fonctionner jusqu'au {{fecha}} ; ensuite, l'instance passera en lecture seule. Une nouvelle licence de la centrale la remet comme avant.",
     "licenciaSoloLectura": "La licence a expiré et l'instance est en lecture seule",
-    "licenciaSoloLecturaHint": "Depuis le {{fecha}}, on peut consulter, télécharger et exporter, mais pas créer ni modifier quoi que ce soit. Rien n'a été supprimé. Une nouvelle licence de la centrale la remet comme avant."
+    "licenciaSoloLecturaHint": "Depuis le {{fecha}}, on peut consulter, télécharger et exporter, mais pas créer ni modifier quoi que ce soit. Rien n'a été supprimé. Une nouvelle licence de la centrale la remet comme avant.",
+    "loFijaLaCentral": "Fixé par la centrale",
+    "limitesTitulo": "Limites de personnes",
+    "limiteInternos": "Utilisateurs internes",
+    "iaTopeCampo": "Euros par mois",
+    "sinTope": "Sans plafond",
+    "papeleraDiasCampo": "Jours de conservation",
+    "qrdatUrl": "URL de la centrale",
+    "qrdatToken": "Jeton"
   },
   "admins": {
     "title": "Utilisateurs",
@@ -1878,7 +1900,6 @@
         "conPersonal": "A Personnel : voit le groupe Mon entreprise.",
         "sinPersonal": "Sans Personnel : ne voit pas le groupe Mon entreprise."
       },
-      "tabsAria": "Type d'utilisateur",
       "internos": {
         "titulo": "Internes",
         "nota": "Les personnes de l'entreprise. Le support crée et gère uniquement les superadmins ; le superadmin gère tous les autres. Vous pouvez vous connecter à la place de n'importe lequel d'entre eux.",
@@ -4422,45 +4443,7 @@
         "placeholder": "Par exemple : ici, nous appelons « centres » les sites ; les toitures sont inspectées tous les six mois.",
         "ayuda": "Il reste {{n}} caractères."
       },
-      "tab": {
-        "valoraciones": "Évaluations"
-      },
-      "valoraciones": {
-        "intro": "Les réponses de Sherpa évaluées par quelqu'un et ce que Sherpa a noté ne pas savoir faire, sur les 90 derniers jours. L'auteur de la question n'est pas enregistré : seulement ses capacités.",
-        "vacio": "Aucune évaluation ne correspond à ces filtres.",
-        "errorCarga": "Les évaluations n'ont pas pu être chargées.",
-        "error": "L'opération n'a pas pu aboutir. Réessayez.",
-        "filtros": "Filtres des évaluations",
-        "todas": "Toutes",
-        "estrellas": "Étoiles",
-        "area": "Domaine",
-        "clasificacion": "Classement",
-        "sinArea": "Sans domaine",
-        "origen": {
-          "persona": "Évaluée par l'auteur de la question",
-          "sherpa": "Notée par Sherpa : il ne savait pas le faire"
-        },
-        "estado": {
-          "pendiente": "En attente",
-          "obligatoria": "Indispensable",
-          "opcional": "Facultative"
-        },
-        "pregunta": "Question",
-        "respuesta": "Réponse de Sherpa",
-        "sinRespuesta": "(pas de réponse)",
-        "acciones": "Actions tentées",
-        "sinAcciones": "Aucune",
-        "accionFallo": "échec",
-        "capacidades": "Capacités de l'auteur de la question",
-        "comentario": "Commentaire",
-        "pantalla": "Écran",
-        "borrar": "Supprimer",
-        "borrarConfirmar": "Supprimer cette évaluation ?",
-        "borrada": "Évaluation supprimée.",
-        "anteriores": "Plus récentes",
-        "siguientes": "Plus anciennes",
-        "pagina": "Page {{page}} sur {{total}}"
-      }
+      "tab": {}
     },
     "tarifas": {
       "title": "Tarifs",
@@ -4694,10 +4677,10 @@
       "configEmpresa": "Entreprise et marque",
       "configTarifas": "Tarifs",
       "configIaConectores": "IA et connecteurs",
-      "preguntasIa": "Questions à Sherpa",
-      "contador": "Compteur",
+      "contador": "Volume d'utilisation",
       "papelera": "Corbeille",
-      "vencimientos": "Échéances"
+      "vencimientos": "Échéances",
+      "varios": "Divers"
     },
     "prefs": {
       "themeLight": "Thème clair",
@@ -10206,79 +10189,6 @@
       "puesto": "Cadenas activé : seules les personnes ayant Bureau le voient",
       "quitado": "Cadenas retiré : tout le personnel interne le voit"
     }
-  },
-  "preguntasIa": {
-    "intro": "Ce qu'un utilisateur demanderait à Sherpa dans chaque domaine, s'il sait y répondre aujourd'hui et ce qui manque au serveur pour y répondre. Les principales sont les suggestions que Sherpa propose à l'ouverture sur les écrans de leur domaine ; dans un domaine sans questions principales, il propose les habituelles.",
-    "soloSoporte": "Seul le support voit la batterie de questions.",
-    "errorCarga": "Impossible de charger la batterie de questions.",
-    "error": "Impossible d'enregistrer la question.",
-    "vacio": "Ce domaine n'a encore aucune question.",
-    "areas": "Domaines",
-    "area": {
-      "parametros": "Paramètres",
-      "usuarios": "Utilisateurs",
-      "catalogo": "Catalogue",
-      "clientes": "Customers",
-      "emplazamientos": "Sites",
-      "proyectos": "Projets",
-      "revisiones": "Vérifications",
-      "informes": "Rapports",
-      "avisos": "Avis",
-      "documentos": "Documents",
-      "explotacion": "Exploitation des données",
-      "acreditaciones": "Accréditations"
-    },
-    "col": {
-      "pregunta": "Question",
-      "tipo": "Type",
-      "hoy": "Aujourd'hui ?",
-      "falta": "Ce qui lui manque",
-      "principal": "Principale"
-    },
-    "tipo": {
-      "consultar": "Consulter",
-      "ejecutar": "Exécuter",
-      "proponer": "Proposer"
-    },
-    "responde": {
-      "si": "Oui",
-      "a_medias": "En partie",
-      "no": "Non"
-    },
-    "principales_one": "{{count}} principale",
-    "principales_other": "{{count}} principales",
-    "marcarPrincipal": "Marquer comme principale",
-    "quitarPrincipal": "Retirer des principales",
-    "anadir": "Ajouter une question",
-    "nueva": "Nouvelle question",
-    "editando": "Modification de la question {{num}}",
-    "editar": "Modifier",
-    "borrar": "Retirer",
-    "borrarConfirmar": "Retirer la question « {{texto}} » ?",
-    "campo": {
-      "area": "Domaine",
-      "texto": "Question",
-      "textoAyuda": "Comme l'écrirait un utilisateur : si elle est principale, c'est ce qui est envoyé à Sherpa au clic.",
-      "tipo": "Type",
-      "responde": "Y répond-il aujourd'hui ?",
-      "nota": "Pourquoi",
-      "notaAyuda": "Ce qu'il sait ou ne sait pas faire aujourd'hui, si cela mérite d'être précisé.",
-      "falta": "Ce qui lui manque",
-      "textoEn": "En anglais",
-      "textoEnAyuda": "Ce qui s'affiche avec l'interface en anglais ; sinon, le texte espagnol s'affiche. Claude la propose et vous la corrigez.",
-      "permisos": "Permissions requises",
-      "permisosAyuda": "Qui ne les a pas toutes ne verra pas cette question parmi les suggestions. Sans aucune, tout le monde la voit."
-    },
-    "guardar": "Enregistrer",
-    "guardando": "Enregistrement…",
-    "guardado": "Question enregistrée.",
-    "descartar": "Abandonner",
-    "pide": "Nécessite : {{permisos}}",
-    "proponer": "Proposer une traduction",
-    "proponiendo": "Traduction…",
-    "errorTraduccion": "La traduction n'a pas pu être proposée.",
-    "anadirPermiso": "Ajouter une permission…",
-    "quitarPermiso": "Retirer la permission {{permiso}}"
   },
   "ordenVida": {
     "que": {

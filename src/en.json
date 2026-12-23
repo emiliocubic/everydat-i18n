@@ -113,10 +113,8 @@
     "pendientesCatalogo_one": "{{count}} catalogue entry pending validation",
     "pendientesCatalogo_other": "{{count}} catalogue entries pending validation",
     "pendientesCatalogoIr": "Open the tray",
-    "soporteSubtitle": "Cubic support",
     "invitadoTitulo": "Client portal",
     "invitadoTexto": "The portal is not available yet. When it is, this is where you will see what has been shared with this guest.",
-    "soporteAccesos": "Support shortcuts",
     "saludo": {
       "manana": "Good morning, {{nombre}}",
       "tarde": "Good afternoon, {{nombre}}",
@@ -244,7 +242,38 @@
       "verMenos": "Show less",
       "vacioPendientes": "Nothing pending in the last {{rango}} days."
     },
-    "accesos": "Your shortcuts"
+    "accesos": "Your shortcuts",
+    "soporte": {
+      "usoTitulo": "Contracted and used",
+      "problemasTitulo": "What needs attention",
+      "sinLimite": "{{usados}} · no limit",
+      "deLimite": "{{usados}} of {{limite}}",
+      "sinLicencia": "No signed licence from the central",
+      "invitadosPorCliente": "Guests of the client with the most",
+      "ia": "AI this month",
+      "iaDeTope": "{{gasto}} € of {{tope}} € ({{porcentaje}} %)",
+      "modulosTodos": "All contracted",
+      "modulosApagados": "Not contracted: {{lista}}",
+      "todoBien": "All in order: neither the instance nor the server reports anything.",
+      "comprobando": "Checking the server…",
+      "servidorSinComprobar": "The server could not be checked: see Technologies.",
+      "problemaServidor": "{{grupo}} · {{nombre}}: has {{tiene}}, needs {{necesita}}",
+      "problema": {
+        "licenciaDegradada": "The instance already received a signed licence, but none of them is valid now",
+        "licenciaSoloLectura": "The licence has expired and the instance is read-only",
+        "licenciaEnGracia": "The licence has expired: the instance is in its grace days",
+        "licenciaPorVencer_one": "The licence expires in less than {{count}} day and the central has not renewed it",
+        "licenciaPorVencer_other": "The licence expires in less than {{count}} days and the central has not renewed it",
+        "limitePasado": {
+          "internos": "There are {{usados}} active internal users and the limit is {{limite}}",
+          "colaboradores": "There are {{usados}} external collaborators and the limit is {{limite}}",
+          "invitados": "There are {{usados}} guests with portal access and the limit is {{limite}}",
+          "invitadosPorCliente": "A client has {{usados}} guests with access and the per-client limit is {{limite}}"
+        },
+        "iaEnPausa": "AI is paused: it has reached its monthly cap",
+        "iaCerca": "AI has spent {{porcentaje}} % of its monthly cap"
+      }
+    }
   },
   "agent": {
     "title": "AI Assistant",
@@ -1672,7 +1701,6 @@
     "title": "Instance",
     "subtitle": "What this tenant has contracted. Support only.",
     "modulos": "Contracted modules",
-    "modulosHint": "Switching a module off removes it from the menu and the routes, not just the permission.",
     "modulo": {
       "planificador": "Planner",
       "ia": "Assistant and AI",
@@ -1685,16 +1713,12 @@
       "partes": "Work reports",
       "epis": "PPE issuing"
     },
-    "limite": "Internal user limit",
-    "limiteHint": "Empty = 999, the default: not a real cap, and the company sees no counter. Lowering it expels nobody: it only closes new sign-ups.",
-    "usuariosInternos": "{{count}} internal users active now",
     "guardar": "Save",
     "guardado": "Instance saved",
     "errorCarga": "The instance could not be loaded.",
     "soloSoporte": "This screen is for support.",
     "qrdat": "qrdat sticker hub",
     "qrdatHint": "Where to notify when a sticker is attached to an item or released. Empty = nobody is notified.",
-    "qrdatUrlHint": "URL of the Cubic hub.",
     "qrdatSinToken": "No token",
     "qrdatQuitarToken": "Remove token",
     "iaTope": "Monthly AI cap",
@@ -1704,21 +1728,11 @@
     "iaEnPausa": "Paused",
     "papelera": "Recycle bin retention",
     "papeleraHint": "Days deleted items are kept before being permanently deleted, files included; the audit log keeps a record that they existed. Empty = 365, the default. Lowering it deletes whatever is already past due that same night.",
-    "papeleraDias": "days",
-    "limitesPersonas": "External collaborator and guest limits",
-    "limitesPersonasHint": "Empty = no limit. Once a limit is reached, nobody of that kind can be added or restored, and no further guest can be given access (in total, or for that customer). Lowering it removes nobody. A guest who is a contact of two customers counts for each.",
     "limiteColaboradores": "External collaborators",
     "limiteInvitados": "Guests with portal access, in total",
     "limiteInvitadosPorCliente": "Guests with portal access, per customer",
     "sinLimite": "No limit",
-    "colaboradoresHoy_one": "{{count}} external collaborator now",
-    "colaboradoresHoy_other": "{{count}} external collaborators now",
-    "invitadosHoy_one": "{{count}} guest with access now",
-    "invitadosHoy_other": "{{count}} guests with access now",
-    "invitadosPorClienteHoy_one": "The customer with the most: {{count}} guest",
-    "invitadosPorClienteHoy_other": "The customer with the most: {{count}} guests",
     "licencia": "Licence",
-    "licenciaHint": "Signed by the Cubic hub and renewed every day. With it, what is contracted (modules, people limits and AI cap) is changed in the hub and only shown here; the recycle bin retention and the sticker hub stay here.",
     "licenciaEmitida": "Issued on {{fecha}}",
     "licenciaVence": "Valid until {{fecha}}",
     "sinLicencia": "No signed licence has arrived from the hub yet: what is saved on this screen applies.",
@@ -1731,7 +1745,15 @@
     "licenciaEnGracia": "The licence has expired: the superadmin already sees the notice",
     "licenciaEnGraciaHint": "Everything keeps working until {{fecha}}; after that, the instance will become read-only. A new licence from the hub puts it back as it was.",
     "licenciaSoloLectura": "The licence has expired and the instance is read-only",
-    "licenciaSoloLecturaHint": "Since {{fecha}} you can view, download and export, but not add or change anything. Nothing has been deleted. A new licence from the hub puts it back as it was."
+    "licenciaSoloLecturaHint": "Since {{fecha}} you can view, download and export, but not add or change anything. Nothing has been deleted. A new licence from the hub puts it back as it was.",
+    "loFijaLaCentral": "Set by the central",
+    "limitesTitulo": "People limits",
+    "limiteInternos": "Internal users",
+    "iaTopeCampo": "Euros per month",
+    "sinTope": "No cap",
+    "papeleraDiasCampo": "Days kept",
+    "qrdatUrl": "Central URL",
+    "qrdatToken": "Token"
   },
   "admins": {
     "title": "Users",
@@ -2022,7 +2044,6 @@
         "conPersonal": "Has Staff: sees the My company group.",
         "sinPersonal": "Lacks Staff: does not see the My company group."
       },
-      "tabsAria": "User type",
       "internos": {
         "titulo": "Internal",
         "nota": "The company's people. Support only creates and manages superadmins; the superadmin manages everyone else. You can log in as any of them.",
@@ -4652,8 +4673,7 @@
       "tabsAria": "AI and connector sections",
       "tab": {
         "ia": "Artificial intelligence",
-        "conectores": "Connectors",
-        "valoraciones": "Ratings"
+        "conectores": "Connectors"
       },
       "conectoresVacia": "Connections with other systems (ERP, email, storage…) will go here. None are available yet.",
       "ranurasCol": {
@@ -4681,42 +4701,6 @@
         "borrarEnUso_one": "The {{ranuras}} slot uses it: once deleted, that slot goes back to the server’s provider ({{modelo}}).",
         "borrarEnUso_other": "The {{ranuras}} slots use it: once deleted, they go back to the server’s provider ({{modelo}}).",
         "elegirModelo": "Choose a model"
-      },
-      "valoraciones": {
-        "intro": "Sherpa answers that someone has rated, and what Sherpa noted it could not do, from the last 90 days. Who asked is not stored: only their capabilities.",
-        "vacio": "No ratings match these filters.",
-        "errorCarga": "The ratings could not be loaded.",
-        "error": "This could not be completed. Please try again.",
-        "filtros": "Rating filters",
-        "todas": "All",
-        "estrellas": "Stars",
-        "area": "Area",
-        "clasificacion": "Classification",
-        "sinArea": "No area",
-        "origen": {
-          "persona": "Rated by the person who asked",
-          "sherpa": "Noted by Sherpa: it could not do it"
-        },
-        "estado": {
-          "pendiente": "Pending",
-          "obligatoria": "Must have",
-          "opcional": "Nice to have"
-        },
-        "pregunta": "Question",
-        "respuesta": "What Sherpa answered",
-        "sinRespuesta": "(no answer)",
-        "acciones": "Actions it tried",
-        "sinAcciones": "None",
-        "accionFallo": "failed",
-        "capacidades": "Capabilities of the person who asked",
-        "comentario": "Comment",
-        "pantalla": "Screen",
-        "borrar": "Delete",
-        "borrarConfirmar": "Delete this rating?",
-        "borrada": "Rating deleted.",
-        "anteriores": "Newer",
-        "siguientes": "Older",
-        "pagina": "Page {{page}} of {{total}}"
       },
       "consumo": {
         "titulo": "AI usage this month",
@@ -5224,10 +5208,10 @@
       "configEmpresa": "Company and brand",
       "configTarifas": "Rates",
       "configIaConectores": "AI and connectors",
-      "preguntasIa": "Sherpa questions",
-      "contador": "Usage meter",
+      "contador": "Usage volume",
       "papelera": "Recycle bin",
-      "vencimientos": "Due dates"
+      "vencimientos": "Due dates",
+      "varios": "Other"
     },
     "prefs": {
       "themeLight": "Light theme",
@@ -11481,79 +11465,6 @@
       "php_consola": "The plain php command is version {{version}}, which Everydat cannot run on. In the crontab and when running artisan always use the full path of PHP 8.4 or later ({{binario}}), or ask the hosting to change it for the account.",
       "php_consola_desconocido": "Could not tell which version the plain php command is. In the crontab and when running artisan use the full path of PHP 8.4 or later ({{binario}})."
     }
-  },
-  "preguntasIa": {
-    "intro": "What a user would ask Sherpa in each area, whether it can answer today and what the server still lacks to answer it. The main ones are the suggestions Sherpa offers when opened on the screens of their area; in an area with no main questions, it offers the usual ones.",
-    "soloSoporte": "Only support can see the question set.",
-    "errorCarga": "The question set could not be loaded.",
-    "error": "The question could not be saved.",
-    "vacio": "This area has no questions yet.",
-    "areas": "Areas",
-    "area": {
-      "parametros": "Settings",
-      "usuarios": "Users",
-      "catalogo": "Catalogue",
-      "clientes": "Customers",
-      "emplazamientos": "Locations",
-      "proyectos": "Projects",
-      "revisiones": "Inspections",
-      "informes": "Reports",
-      "avisos": "Notices",
-      "documentos": "Documents",
-      "explotacion": "Data queries",
-      "acreditaciones": "Accreditations"
-    },
-    "col": {
-      "pregunta": "Question",
-      "tipo": "Type",
-      "hoy": "Today?",
-      "falta": "What it lacks",
-      "principal": "Main"
-    },
-    "tipo": {
-      "consultar": "Query",
-      "ejecutar": "Execute",
-      "proponer": "Propose"
-    },
-    "responde": {
-      "si": "Yes",
-      "a_medias": "Partly",
-      "no": "No"
-    },
-    "principales_one": "{{count}} main",
-    "principales_other": "{{count}} main",
-    "marcarPrincipal": "Mark as main",
-    "quitarPrincipal": "Remove from main",
-    "anadir": "Add question",
-    "nueva": "New question",
-    "editando": "Editing question {{num}}",
-    "editar": "Edit",
-    "borrar": "Remove",
-    "borrarConfirmar": "Remove the question “{{texto}}”?",
-    "campo": {
-      "area": "Area",
-      "texto": "Question",
-      "textoAyuda": "As a user would write it: if it is a main one, this is what is sent to Sherpa when clicked.",
-      "tipo": "Type",
-      "responde": "Does it answer today?",
-      "nota": "Why",
-      "notaAyuda": "What it can or cannot do today, if it needs explaining.",
-      "falta": "What it lacks",
-      "textoEn": "In English",
-      "textoEnAyuda": "What shows with the interface in English; without it, the Spanish text shows. Claude suggests it and you correct it.",
-      "permisos": "Permissions it requires",
-      "permisosAyuda": "Anyone without all of them won't see this question among the suggestions. With none, everyone sees it."
-    },
-    "guardar": "Save",
-    "guardando": "Saving…",
-    "guardado": "Question saved.",
-    "descartar": "Discard",
-    "pide": "Requires: {{permisos}}",
-    "proponer": "Suggest translation",
-    "proponiendo": "Translating…",
-    "errorTraduccion": "The translation could not be suggested.",
-    "anadirPermiso": "Add a permission…",
-    "quitarPermiso": "Remove the permission {{permiso}}"
   },
   "ordenVida": {
     "que": {

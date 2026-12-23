@@ -113,10 +113,8 @@
     "pendientesCatalogo_one": "{{count}} alta del catálogo pendiente de validar",
     "pendientesCatalogo_other": "{{count}} altas del catálogo pendientes de validar",
     "pendientesCatalogoIr": "Ir a la bandeja",
-    "soporteSubtitle": "Soporte de Cubic",
     "invitadoTitulo": "Portal del cliente",
     "invitadoTexto": "El portal todavía no está disponible. Cuando lo esté, aquí se verá lo que este invitado tiene compartido.",
-    "soporteAccesos": "Accesos de soporte",
     "saludo": {
       "manana": "Buenos días, {{nombre}}",
       "tarde": "Buenas tardes, {{nombre}}",
@@ -244,7 +242,38 @@
       "verMenos": "Ver menos",
       "vacioPendientes": "Nada pendiente en los últimos {{rango}} días."
     },
-    "accesos": "Tus accesos"
+    "accesos": "Tus accesos",
+    "soporte": {
+      "usoTitulo": "Lo contratado y lo usado",
+      "problemasTitulo": "Lo que no está bien",
+      "sinLimite": "{{usados}} · sin límite",
+      "deLimite": "{{usados}} de {{limite}}",
+      "sinLicencia": "Sin licencia firmada de la central",
+      "invitadosPorCliente": "Invitados del cliente que más tiene",
+      "ia": "IA este mes",
+      "iaDeTope": "{{gasto}} € de {{tope}} € ({{porcentaje}} %)",
+      "modulosTodos": "Todos contratados",
+      "modulosApagados": "Sin contratar: {{lista}}",
+      "todoBien": "Todo en orden: ni la instancia ni el servidor avisan de nada.",
+      "comprobando": "Comprobando el servidor…",
+      "servidorSinComprobar": "No se ha podido comprobar el servidor: míralo en Tecnologías.",
+      "problemaServidor": "{{grupo}} · {{nombre}}: tiene {{tiene}}, necesita {{necesita}}",
+      "problema": {
+        "licenciaDegradada": "La instancia ya recibió una licencia firmada, pero ahora no le queda ninguna válida",
+        "licenciaSoloLectura": "La licencia ha vencido y la instancia está en solo lectura",
+        "licenciaEnGracia": "La licencia ha vencido: la instancia está en los días de gracia",
+        "licenciaPorVencer_one": "La licencia vence en menos de {{count}} día y la central no la ha renovado",
+        "licenciaPorVencer_other": "La licencia vence en menos de {{count}} días y la central no la ha renovado",
+        "limitePasado": {
+          "internos": "Hay {{usados}} usuarios internos activos y el límite es {{limite}}",
+          "colaboradores": "Hay {{usados}} colaboradores externos y el límite es {{limite}}",
+          "invitados": "Hay {{usados}} invitados con acceso al portal y el límite es {{limite}}",
+          "invitadosPorCliente": "Un cliente tiene {{usados}} invitados con acceso y el límite por cliente es {{limite}}"
+        },
+        "iaEnPausa": "La IA está en pausa: ha llegado a su tope del mes",
+        "iaCerca": "La IA lleva gastado el {{porcentaje}} % de su tope del mes"
+      }
+    }
   },
   "agent": {
     "title": "Asistente IA",
@@ -1543,7 +1572,6 @@
     "title": "Instancia",
     "subtitle": "Lo contratado por este tenant. Solo soporte.",
     "modulos": "Módulos contratados",
-    "modulosHint": "Apagar un módulo lo quita del menú y de las rutas, no solo del permiso.",
     "modulo": {
       "planificador": "Planificador",
       "ia": "Asistente e IA",
@@ -1556,16 +1584,12 @@
       "partes": "Partes de trabajo",
       "epis": "Entrega de EPIs"
     },
-    "limite": "Límite de usuarios internos",
-    "limiteHint": "Vacío = 999, el de serie: no es un tope real y la empresa no ve ningún contador. Bajarlo no expulsa a nadie: solo cierra las altas.",
-    "usuariosInternos": "{{count}} internos activos ahora",
     "guardar": "Guardar",
     "guardado": "Instancia guardada",
     "errorCarga": "No se ha podido cargar la instancia.",
     "soloSoporte": "Esta pantalla es de soporte.",
     "qrdat": "Central de pegatinas qrdat",
     "qrdatHint": "A dónde se avisa cuando una pegatina se asocia a un equipo o se suelta. Vacío = no se avisa a nadie.",
-    "qrdatUrlHint": "URL de la central de Cubic.",
     "qrdatSinToken": "Sin token",
     "qrdatQuitarToken": "Quitar token",
     "iaTope": "Tope mensual de la IA",
@@ -1575,21 +1599,11 @@
     "iaEnPausa": "En pausa",
     "papelera": "Plazo de la papelera",
     "papeleraHint": "Días que se guarda lo eliminado antes de borrarlo de verdad, con sus archivos; la auditoría conserva que existió. Vacío = 365, el de serie. Bajarlo borra lo ya vencido esa misma noche.",
-    "papeleraDias": "días",
-    "limitesPersonas": "Límites de colaboradores e invitados",
-    "limitesPersonasHint": "Vacíos = sin límite. Al llegar a uno no se puede dar de alta ni recuperar a nadie de esa clase, ni dar acceso a otro invitado (en total, o a otro de ese cliente). Bajarlo no echa a nadie. Un invitado que es contacto de dos clientes cuenta en cada uno.",
     "limiteColaboradores": "Colaboradores externos",
     "limiteInvitados": "Invitados con acceso al portal, en total",
     "limiteInvitadosPorCliente": "Invitados con acceso al portal, por cliente",
     "sinLimite": "Sin límite",
-    "colaboradoresHoy_one": "{{count}} colaborador externo ahora",
-    "colaboradoresHoy_other": "{{count}} colaboradores externos ahora",
-    "invitadosHoy_one": "{{count}} invitado con acceso ahora",
-    "invitadosHoy_other": "{{count}} invitados con acceso ahora",
-    "invitadosPorClienteHoy_one": "El cliente que más tiene: {{count}} invitado",
-    "invitadosPorClienteHoy_other": "El cliente que más tiene: {{count}} invitados",
     "licencia": "Licencia",
-    "licenciaHint": "La firma la central de Cubic y la renueva cada día. Con ella, lo contratado (módulos, límites de personas y tope de la IA) se cambia en la central y aquí solo se ve; el plazo de la papelera y la central de pegatinas siguen aquí.",
     "licenciaEmitida": "Emitida el {{fecha}}",
     "licenciaVence": "Vale hasta el {{fecha}}",
     "sinLicencia": "Todavía no ha llegado ninguna licencia firmada de la central: vale lo que se guarda en esta pantalla.",
@@ -1602,7 +1616,15 @@
     "licenciaEnGracia": "La licencia ha vencido: el superadmin ya ve el aviso",
     "licenciaEnGraciaHint": "Todo sigue funcionando hasta el {{fecha}}; después, la instancia quedará en solo lectura. Una licencia nueva de la central la deja como estaba.",
     "licenciaSoloLectura": "La licencia ha vencido y la instancia está en solo lectura",
-    "licenciaSoloLecturaHint": "Desde el {{fecha}} se puede consultar, descargar y exportar, pero no dar de alta ni cambiar nada. No se ha borrado nada. Una licencia nueva de la central la deja como estaba."
+    "licenciaSoloLecturaHint": "Desde el {{fecha}} se puede consultar, descargar y exportar, pero no dar de alta ni cambiar nada. No se ha borrado nada. Una licencia nueva de la central la deja como estaba.",
+    "loFijaLaCentral": "Lo fija la central",
+    "limitesTitulo": "Límites de personas",
+    "limiteInternos": "Usuarios internos",
+    "iaTopeCampo": "Euros al mes",
+    "sinTope": "Sin tope",
+    "papeleraDiasCampo": "Días que se guarda",
+    "qrdatUrl": "URL de la central",
+    "qrdatToken": "Token"
   },
   "admins": {
     "title": "Usuarios",
@@ -1893,7 +1915,6 @@
         "conPersonal": "Lleva Personal: ve el grupo Mi empresa.",
         "sinPersonal": "No lleva Personal: no ve el grupo Mi empresa."
       },
-      "tabsAria": "Tipo de usuario",
       "internos": {
         "titulo": "Internos",
         "nota": "Las personas de la empresa. Soporte solo crea y gestiona superadmins; al resto los gestiona el superadmin. Puedes entrar como cualquiera de ellos.",
@@ -4652,8 +4673,7 @@
       "tabsAria": "Secciones de IA y conectores",
       "tab": {
         "ia": "Inteligencia artificial",
-        "conectores": "Conectores",
-        "valoraciones": "Valoraciones"
+        "conectores": "Conectores"
       },
       "conectoresVacia": "Aquí irán las conexiones con otros sistemas (ERP, correo, almacenamiento…). Todavía no hay ninguna disponible.",
       "ranurasCol": {
@@ -4681,42 +4701,6 @@
         "borrarEnUso_one": "Lo usa la ranura de {{ranuras}}: al borrarlo, volverá al proveedor del servidor ({{modelo}}).",
         "borrarEnUso_other": "Lo usan las ranuras de {{ranuras}}: al borrarlo, volverán al proveedor del servidor ({{modelo}}).",
         "elegirModelo": "Elige un modelo"
-      },
-      "valoraciones": {
-        "intro": "Las respuestas de Sherpa que alguien ha valorado y lo que Sherpa apuntó que no sabía hacer, de los últimos 90 días. No se guarda quién preguntó: solo sus capacidades.",
-        "vacio": "No hay valoraciones con estos filtros.",
-        "errorCarga": "No se han podido cargar las valoraciones.",
-        "error": "No se ha podido completar. Inténtalo de nuevo.",
-        "filtros": "Filtros de las valoraciones",
-        "todas": "Todas",
-        "estrellas": "Estrellas",
-        "area": "Área",
-        "clasificacion": "Clasificación",
-        "sinArea": "Sin área",
-        "origen": {
-          "persona": "Valorada por quien preguntó",
-          "sherpa": "Apuntada por Sherpa: no sabía hacerlo"
-        },
-        "estado": {
-          "pendiente": "Pendiente",
-          "obligatoria": "Obligatoria",
-          "opcional": "Opcional"
-        },
-        "pregunta": "Pregunta",
-        "respuesta": "Lo que contestó Sherpa",
-        "sinRespuesta": "(sin respuesta)",
-        "acciones": "Acciones que intentó",
-        "sinAcciones": "Ninguna",
-        "accionFallo": "falló",
-        "capacidades": "Capacidades de quien preguntó",
-        "comentario": "Comentario",
-        "pantalla": "Pantalla",
-        "borrar": "Borrar",
-        "borrarConfirmar": "¿Borrar esta valoración?",
-        "borrada": "Valoración borrada.",
-        "anteriores": "Más recientes",
-        "siguientes": "Más antiguas",
-        "pagina": "Página {{page}} de {{total}}"
       },
       "consumo": {
         "titulo": "Consumo de la IA este mes",
@@ -5224,10 +5208,10 @@
       "configEmpresa": "Empresa y marca",
       "configTarifas": "Tarifas",
       "configIaConectores": "IA y conectores",
-      "preguntasIa": "Preguntas a Sherpa",
-      "contador": "Contador",
+      "contador": "Volumen de uso",
       "papelera": "Papelera",
-      "vencimientos": "Vencimientos"
+      "vencimientos": "Vencimientos",
+      "varios": "Varios"
     },
     "prefs": {
       "themeLight": "Tema claro",
@@ -11481,79 +11465,6 @@
       "php_consola": "El comando php a secas es la versión {{version}}, con la que Everydat no arranca. En el crontab y al lanzar artisan usa siempre la ruta completa del PHP 8.4 o superior ({{binario}}), o pide al hosting que lo cambie para la cuenta.",
       "php_consola_desconocido": "No se ha podido saber qué versión es el comando php a secas. En el crontab y al lanzar artisan usa la ruta completa del PHP 8.4 o superior ({{binario}})."
     }
-  },
-  "preguntasIa": {
-    "intro": "Lo que un usuario le preguntaría a Sherpa en cada área, si hoy lo responde y qué le falta al servidor para responderlo. Las principales son las sugerencias que ofrece Sherpa al abrirse en las pantallas de su área; en un área sin principales, ofrece las de siempre.",
-    "soloSoporte": "Solo soporte ve la batería de preguntas.",
-    "errorCarga": "No se ha podido cargar la batería de preguntas.",
-    "error": "No se ha podido guardar la pregunta.",
-    "vacio": "Esta área aún no tiene preguntas.",
-    "areas": "Áreas",
-    "area": {
-      "parametros": "Parámetros",
-      "usuarios": "Usuarios",
-      "catalogo": "Catálogo",
-      "clientes": "Clientes",
-      "emplazamientos": "Emplazamientos",
-      "proyectos": "Proyectos",
-      "revisiones": "Revisiones",
-      "informes": "Informes",
-      "avisos": "Avisos",
-      "documentos": "Documentos",
-      "explotacion": "Explotación",
-      "acreditaciones": "Acreditaciones"
-    },
-    "col": {
-      "pregunta": "Pregunta",
-      "tipo": "Tipo",
-      "hoy": "¿Hoy?",
-      "falta": "Qué le falta",
-      "principal": "Principal"
-    },
-    "tipo": {
-      "consultar": "Consultar",
-      "ejecutar": "Ejecutar",
-      "proponer": "Proponer"
-    },
-    "responde": {
-      "si": "Sí",
-      "a_medias": "A medias",
-      "no": "No"
-    },
-    "principales_one": "{{count}} principal",
-    "principales_other": "{{count}} principales",
-    "marcarPrincipal": "Marcar como principal",
-    "quitarPrincipal": "Quitar de las principales",
-    "anadir": "Añadir pregunta",
-    "nueva": "Nueva pregunta",
-    "editando": "Editando la pregunta {{num}}",
-    "editar": "Editar",
-    "borrar": "Quitar",
-    "borrarConfirmar": "¿Quitar la pregunta «{{texto}}»?",
-    "campo": {
-      "area": "Área",
-      "texto": "Pregunta",
-      "textoAyuda": "Como la escribiría un usuario: si es principal, es lo que se le manda a Sherpa al pulsarla.",
-      "tipo": "Tipo",
-      "responde": "¿La responde hoy?",
-      "nota": "Por qué",
-      "notaAyuda": "Lo que sabe o no sabe hacer hoy, si hace falta aclararlo.",
-      "falta": "Qué le falta",
-      "textoEn": "En inglés",
-      "textoEnAyuda": "Lo que sale con la interfaz en inglés; sin él, sale en castellano. Claude lo propone y tú lo corriges.",
-      "permisos": "Permisos que pide",
-      "permisosAyuda": "Quien no los tenga todos no verá esta pregunta entre las sugerencias. Sin ninguno, la ven todos."
-    },
-    "guardar": "Guardar",
-    "guardando": "Guardando…",
-    "guardado": "Pregunta guardada.",
-    "descartar": "Descartar",
-    "pide": "Pide: {{permisos}}",
-    "proponer": "Proponer traducción",
-    "proponiendo": "Traduciendo…",
-    "errorTraduccion": "No se ha podido proponer la traducción.",
-    "anadirPermiso": "Añadir un permiso…",
-    "quitarPermiso": "Quitar el permiso {{permiso}}"
   },
   "ordenVida": {
     "que": {
