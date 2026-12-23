@@ -1597,8 +1597,6 @@
     "iaGasto": "Este mes: {{gasto}} € ({{porcentaje}} %)",
     "iaGastoSinTope": "Este mes: {{gasto}} €, sin tope",
     "iaEnPausa": "En pausa",
-    "papelera": "Plazo de la papelera",
-    "papeleraHint": "Días que se guarda lo eliminado antes de borrarlo de verdad, con sus archivos; la auditoría conserva que existió. Vacío = 365, el de serie. Bajarlo borra lo ya vencido esa misma noche.",
     "limiteColaboradores": "Colaboradores externos",
     "limiteInvitados": "Invitados con acceso al portal, en total",
     "limiteInvitadosPorCliente": "Invitados con acceso al portal, por cliente",
@@ -1622,7 +1620,6 @@
     "limiteInternos": "Usuarios internos",
     "iaTopeCampo": "Euros al mes",
     "sinTope": "Sin tope",
-    "papeleraDiasCampo": "Días que se guarda",
     "qrdatUrl": "URL de la central",
     "qrdatToken": "Token"
   },
@@ -12291,6 +12288,23 @@
       "contacto": "(contacto eliminado)",
       "emplazamiento": "(emplazamiento eliminado)",
       "equipo": "(equipo eliminado)"
+    },
+    "plazo": {
+      "etiqueta": "Se guarda",
+      "dias": "días",
+      "aria": "Días que guarda la papelera lo eliminado",
+      "hint": "Lo eliminado se guarda estos días y luego se borra de verdad, con sus archivos; la auditoría conserva que existió. Vacío = 365, el de serie.",
+      "lectura_one": "Se guarda {{count}} día",
+      "lectura_other": "Se guarda {{count}} días",
+      "rango": "El plazo va de {{min}} a {{max}} días",
+      "guardado_one": "La papelera guardará lo eliminado {{count}} día",
+      "guardado_other": "La papelera guardará lo eliminado {{count}} días",
+      "bajar": {
+        "titulo": "Bajar el plazo",
+        "texto_one": "Lo que lleve en la papelera más de {{count}} día se borrará de verdad esta noche, con sus archivos, y ya no se podrá recuperar.",
+        "texto_other": "Lo que lleve en la papelera más de {{count}} días se borrará de verdad esta noche, con sus archivos, y ya no se podrá recuperar.",
+        "boton": "Bajar el plazo"
+      }
     }
   },
   "licencia": {

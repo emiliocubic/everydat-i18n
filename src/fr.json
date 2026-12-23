@@ -1583,8 +1583,6 @@
     "qrdatHint": "La centrale de Cubic : par ici, elle est prévenue des autocollants QRDat associés à un équipement ou détachés, et reçoit les erreurs et les signaux de l’instance. Vide = elle n’est prévenue de rien.",
     "qrdatSinToken": "Sans jeton",
     "qrdatQuitarToken": "Retirer le jeton",
-    "papelera": "Durée de conservation de la corbeille",
-    "papeleraHint": "Jours pendant lesquels les éléments supprimés sont conservés avant d’être supprimés définitivement, fichiers compris ; le journal d’audit garde la trace de leur existence. Vide = 365, la valeur par défaut. La réduire supprime dès la nuit même ce qui a déjà expiré.",
     "limiteColaboradores": "Collaborateurs externes",
     "limiteInvitados": "Invités avec accès au portail, au total",
     "limiteInvitadosPorCliente": "Invités avec accès au portail, par client",
@@ -1608,7 +1606,6 @@
     "limiteInternos": "Utilisateurs internes",
     "iaTopeCampo": "Euros par mois",
     "sinTope": "Sans plafond",
-    "papeleraDiasCampo": "Jours de conservation",
     "qrdatUrl": "URL de la centrale",
     "qrdatToken": "Jeton"
   },
@@ -10582,6 +10579,23 @@
       "contacto": "(contact supprimé)",
       "emplazamiento": "(site supprimé)",
       "equipo": "(équipement supprimé)"
+    },
+    "plazo": {
+      "etiqueta": "Conservé",
+      "dias": "jours",
+      "aria": "Jours de conservation dans la corbeille",
+      "hint": "Les éléments supprimés sont conservés pendant ces jours, puis effacés définitivement avec leurs fichiers ; l'audit garde la trace de leur existence. Vide = 365, la valeur par défaut.",
+      "lectura_one": "Conservé {{count}} jour",
+      "lectura_other": "Conservé {{count}} jours",
+      "rango": "La durée doit être comprise entre {{min}} et {{max}} jours",
+      "guardado_one": "La corbeille conservera les éléments supprimés {{count}} jour",
+      "guardado_other": "La corbeille conservera les éléments supprimés {{count}} jours",
+      "bajar": {
+        "titulo": "Réduire la durée",
+        "texto_one": "Ce qui est dans la corbeille depuis plus de {{count}} jour sera effacé définitivement cette nuit, avec ses fichiers, et ne pourra plus être récupéré.",
+        "texto_other": "Ce qui est dans la corbeille depuis plus de {{count}} jours sera effacé définitivement cette nuit, avec ses fichiers, et ne pourra plus être récupéré.",
+        "boton": "Réduire la durée"
+      }
     }
   },
   "licencia": {

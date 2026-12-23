@@ -1726,8 +1726,6 @@
     "iaGasto": "This month: {{gasto}} € ({{porcentaje}} %)",
     "iaGastoSinTope": "This month: {{gasto}} €, no cap",
     "iaEnPausa": "Paused",
-    "papelera": "Recycle bin retention",
-    "papeleraHint": "Days deleted items are kept before being permanently deleted, files included; the audit log keeps a record that they existed. Empty = 365, the default. Lowering it deletes whatever is already past due that same night.",
     "limiteColaboradores": "External collaborators",
     "limiteInvitados": "Guests with portal access, in total",
     "limiteInvitadosPorCliente": "Guests with portal access, per customer",
@@ -1751,7 +1749,6 @@
     "limiteInternos": "Internal users",
     "iaTopeCampo": "Euros per month",
     "sinTope": "No cap",
-    "papeleraDiasCampo": "Days kept",
     "qrdatUrl": "Central URL",
     "qrdatToken": "Token"
   },
@@ -12291,6 +12288,23 @@
       "contacto": "(contact deleted)",
       "emplazamiento": "(site deleted)",
       "equipo": "(equipment deleted)"
+    },
+    "plazo": {
+      "etiqueta": "Kept for",
+      "dias": "days",
+      "aria": "Days the bin keeps deleted items",
+      "hint": "Deleted items are kept for these days and then permanently removed, with their files; the audit log keeps a record that they existed. Empty = 365, the default.",
+      "lectura_one": "Kept for {{count}} day",
+      "lectura_other": "Kept for {{count}} days",
+      "rango": "The period must be between {{min}} and {{max}} days",
+      "guardado_one": "The bin will keep deleted items for {{count}} day",
+      "guardado_other": "The bin will keep deleted items for {{count}} days",
+      "bajar": {
+        "titulo": "Shorten the period",
+        "texto_one": "Anything in the bin for more than {{count}} day will be permanently removed tonight, with its files, and can no longer be recovered.",
+        "texto_other": "Anything in the bin for more than {{count}} days will be permanently removed tonight, with its files, and can no longer be recovered.",
+        "boton": "Shorten the period"
+      }
     }
   },
   "licencia": {
