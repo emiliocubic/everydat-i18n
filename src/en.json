@@ -12951,6 +12951,10 @@
       "cuerpo": "You have signed in with a company account, not a customer one. To work, use the administration panel.",
       "salir": "Sign out"
     },
+    "suplantando": {
+      "texto": "You are viewing the portal as {{nombre}}",
+      "volver": "Back to the admin panel"
+    },
     "sinEmpresas": {
       "titulo": "You do not have access to any installation yet",
       "cuerpo": "Ask {{empresa}} for it.",

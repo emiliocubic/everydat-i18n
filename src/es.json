@@ -12951,6 +12951,10 @@
       "cuerpo": "Has entrado con una cuenta de la empresa, no de cliente. Para trabajar, usa el panel de administración.",
       "salir": "Salir"
     },
+    "suplantando": {
+      "texto": "Estás viendo el portal como {{nombre}}",
+      "volver": "Volver al panel"
+    },
     "sinEmpresas": {
       "titulo": "Todavía no tienes acceso a ninguna instalación",
       "cuerpo": "Pídeselo a {{empresa}}.",
