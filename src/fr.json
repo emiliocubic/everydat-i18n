@@ -9469,7 +9469,9 @@
       "certificacion": "Certification",
       "certificacionDesc": "Un texte au pied de chaque fiche, avec les données de l'élément, et le cachet de votre entreprise.",
       "anexos": "Documents et images",
-      "anexosDesc": "Ceux de la fiche de l'élément, pas ceux de ses vérifications. Les images vont sur la page suivante."
+      "anexosDesc": "Ceux de la fiche de l'élément, pas ceux de ses vérifications. Les images vont sur la page suivante.",
+      "checklist": "Checklist d'installation",
+      "checklistDesc": "Celle de l'acte d'installation de chaque équipement, entre ses données et la certification. Un équipement sans acte d'installation apparaît sans elle."
     },
     "imagenPlantilla": {
       "logo": "Logo du modèle",

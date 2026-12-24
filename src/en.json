@@ -10821,7 +10821,9 @@
       "certificacion": "Certification",
       "certificacionDesc": "A text at the foot of each sheet, with the item's data, and your company stamp.",
       "anexos": "Documents and images",
-      "anexosDesc": "Those of the item's record, not those of its inspections. The images go on the next page."
+      "anexosDesc": "Those of the item's record, not those of its inspections. The images go on the next page.",
+      "checklist": "Installation checklist",
+      "checklistDesc": "The one from each item's installation act, between its data and the certification. An item without an installation act appears without it."
     },
     "imagenPlantilla": {
       "logo": "Template logo",
