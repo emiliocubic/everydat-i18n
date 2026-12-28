@@ -8257,7 +8257,15 @@
       "campo": "Dirección de la instancia",
       "conectar": "Conectar",
       "noResponde": "No responde nadie en {{url}}. Comprueba la dirección y la conexión.",
-      "ayuda": "Se comprueba una vez y se recuerda. Puedes cambiarla saliendo de la sesión."
+      "ayuda": "Se comprueba una vez y se recuerda. Puedes cambiarla saliendo de la sesión.",
+      "codigoTitulo": "¿De qué empresa eres?",
+      "codigoSub": "Escribe el código de tu empresa, el que te ha dado tu administrador.",
+      "codigoCampo": "Código de la empresa",
+      "codigoNoExiste": "No hay ninguna empresa con ese código.",
+      "codigoDemasiados": "Demasiados intentos. Espera un minuto y vuelve a probar.",
+      "codigoSinCentral": "No se ha podido comprobar el código. Vuelve a probar o escribe la dirección de tu empresa.",
+      "usarDireccion": "Escribir la dirección",
+      "usarCodigo": "Tengo un código de empresa"
     },
     "login": {
       "sub": "App de campo",

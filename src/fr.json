@@ -7289,7 +7289,15 @@
       "campo": "Adresse de l'instance",
       "conectar": "Se connecter",
       "noResponde": "Rien ne répond à {{url}}. Vérifiez l'adresse et la connexion.",
-      "ayuda": "Vérifiée une fois et mémorisée. Vous pouvez la changer en vous déconnectant."
+      "ayuda": "Vérifiée une fois et mémorisée. Vous pouvez la changer en vous déconnectant.",
+      "codigoTitulo": "De quelle entreprise faites-vous partie ?",
+      "codigoSub": "Saisissez le code de votre entreprise, celui fourni par votre administrateur.",
+      "codigoCampo": "Code de l'entreprise",
+      "codigoNoExiste": "Aucune entreprise ne correspond à ce code.",
+      "codigoDemasiados": "Trop de tentatives. Attendez une minute et réessayez.",
+      "codigoSinCentral": "Le code n'a pas pu être vérifié. Réessayez ou saisissez l'adresse de votre entreprise.",
+      "usarDireccion": "Saisir l'adresse",
+      "usarCodigo": "J'ai un code d'entreprise"
     },
     "login": {
       "sub": "Application de terrain",

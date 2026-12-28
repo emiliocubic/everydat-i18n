@@ -8257,7 +8257,15 @@
       "campo": "Instance address",
       "conectar": "Connect",
       "noResponde": "Nothing answers at {{url}}. Check the address and the connection.",
-      "ayuda": "Checked once and remembered. You can change it by signing out."
+      "ayuda": "Checked once and remembered. You can change it by signing out.",
+      "codigoTitulo": "Which company are you with?",
+      "codigoSub": "Type your company code, the one your administrator gave you.",
+      "codigoCampo": "Company code",
+      "codigoNoExiste": "There is no company with that code.",
+      "codigoDemasiados": "Too many attempts. Wait a minute and try again.",
+      "codigoSinCentral": "The code could not be checked. Try again or type your company's address.",
+      "usarDireccion": "Type the address",
+      "usarCodigo": "I have a company code"
     },
     "login": {
       "sub": "Field app",
