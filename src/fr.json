@@ -8329,7 +8329,10 @@
       "despues": "Après",
       "sinValores": "Aucune valeur",
       "navegador": "Navigateur",
-      "sinEntidad": "Sans entité"
+      "sinEntidad": "Sans entité",
+      "registro": "Enregistrement",
+      "campo": "Champ",
+      "valor": "Valeur"
     },
     "eventos": {
       "created": "Création",
@@ -8971,7 +8974,7 @@
       "vacio": "Aucun élément ne remplit tous les critères",
       "sec": {
         "loc": "Client et site",
-        "ficha": "Fiche de l’élément",
+        "ficha": "Caractéristiques de l'équipement",
         "estado": "État et vérifications",
         "act": "Interventions prévues",
         "fechas": "Dates significatives"
@@ -10252,7 +10255,7 @@
         "fichero": "Nom du fichier",
         "eliminado": "Supprimé",
         "tamano": "Taille",
-        "ubicacion": "Emplacement"
+        "ubicacion": "Était dans"
       },
       "eliminar": "Supprimer définitivement",
       "eliminarTitulo": "Supprimer « {{nombre}} » définitivement ?",
@@ -10269,10 +10272,16 @@
       "sinDestino": "Choisissez un dossier.",
       "mover": "Déplacer",
       "movido": "Déplacé vers « {{nombre}} ».",
-      "arrastrar": "Faites-le glisser sur un dossier de cette liste pour le déplacer."
+      "arrastrar": "Faites-le glisser sur un dossier de cette liste pour le déplacer.",
+      "tituloVarios_one": "Déplacer {{count}} élément",
+      "tituloVarios_other": "Déplacer {{count}} éléments",
+      "movidos_one": "{{count}} déplacé vers « {{nombre}} ».",
+      "movidos_other": "{{count}} déplacés vers « {{nombre}} »."
     },
     "repositorio": {
-      "entidadTitulo": "Rechercher des documents par fiche"
+      "entidadTitulo": "Rechercher des documents par fiche",
+      "deUn": "D'un",
+      "escribeYElige": "Tapez au moins deux lettres. En choisir un ouvre sa fiche, avec ses documents."
     },
     "elegir": {
       "anadir": "Ajouter",
@@ -10300,6 +10309,35 @@
       "sinCandado": "Sans cadenas",
       "puesto": "Cadenas activé : seules les personnes ayant Bureau le voient",
       "quitado": "Cadenas retiré : tout le personnel interne le voit"
+    },
+    "tabla": {
+      "nombre": "Nom",
+      "tamano": "Taille",
+      "modificado": "Modifié",
+      "subidoPor": "Déposé par",
+      "marcar": "Sélectionner « {{nombre}} »",
+      "archivos_one": "{{count}} fichier",
+      "archivos_other": "{{count}} fichiers"
+    },
+    "marcados": {
+      "grupo": "Outils de la sélection",
+      "editar": "Modifier",
+      "editarNada": "Sélectionnez-en un pour le modifier",
+      "editarUno": "Sélectionnez-en un seul pour le modifier",
+      "editarNo": "Vous ne pouvez pas modifier la sélection",
+      "candado": "Cadenas",
+      "candadoNada": "Sélectionnez un dossier pour voir son cadenas",
+      "candadoNo": "Vous ne pouvez pas changer le cadenas de ce dossier",
+      "trasladar": "Déplacer",
+      "trasladarNada": "Sélectionnez ce que vous voulez déplacer",
+      "trasladarNo": "Une partie de la sélection ne peut pas être déplacée",
+      "eliminar": "Supprimer",
+      "eliminarNada": "Sélectionnez ce que vous voulez supprimer",
+      "eliminarNo": "Une partie de la sélection ne peut pas être supprimée",
+      "eliminarVarios_one": "La sélection sera supprimée. Les fichiers se récupèrent depuis la corbeille ; un dossier ne se supprime que s'il est vide.",
+      "eliminarVarios_other": "Les {{count}} éléments sélectionnés seront supprimés. Les fichiers se récupèrent depuis la corbeille ; un dossier ne se supprime que s'il est vide.",
+      "eliminados_one": "{{count}} supprimé",
+      "eliminados_other": "{{count}} supprimés"
     }
   },
   "ordenVida": {
