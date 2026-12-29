@@ -1095,7 +1095,9 @@
         "referencia_baja": "Reference permanently withdrawn: it should not remain in use"
       },
       "refBaja": "Ref. withdrawn",
-      "unSoloConjunto": "To add items to a set, tick only one set"
+      "unSoloConjunto": "To add items to a set, tick only one set",
+      "colSerie": "Serial no.",
+      "mismaCarpeta": "Only items in the same folder can be grouped"
     },
     "orden": {
       "menu": "Sort by",
@@ -1153,7 +1155,39 @@
       "nuncaRevisados": "Never inspected",
       "deEllosActivos": "{{count}} in service",
       "deEllosDescatalogados": "{{count}} retired",
-      "deEllosDescatalogados_other": "{{count}} retired"
+      "deEllosDescatalogados_other": "{{count}} retired",
+      "resumenIncidencias": "Summary and issues",
+      "totalEquipos_one": "{{count}} item",
+      "totalEquipos_other": "{{count}} items",
+      "sinIncidencias": "No issues: all equipment is valid and covered until its next inspection.",
+      "leyenda": {
+        "apto_one": "{{count}} fit",
+        "apto_other": "{{count}} fit",
+        "sin_revisar_one": "{{count}} not inspected",
+        "sin_revisar_other": "{{count}} not inspected",
+        "no_apto_one": "{{count}} unfit",
+        "no_apto_other": "{{count}} unfit",
+        "rev_caducada_one": "{{count}} expired",
+        "rev_caducada_other": "{{count}} expired",
+        "fin_vida_one": "{{count}} at end of service life",
+        "fin_vida_other": "{{count}} at end of service life"
+      },
+      "linea": {
+        "no_apto_one": "unfit",
+        "no_apto_other": "unfit",
+        "rev_caducada_one": "with an expired inspection",
+        "rev_caducada_other": "with an expired inspection",
+        "fin_vida_one": "at end of service life",
+        "fin_vida_other": "at end of service life",
+        "revision_one": "expires before its next inspection",
+        "revision_other": "expire before their next inspection",
+        "vida_one": "reaches end of service life before its next inspection",
+        "vida_other": "reach end of service life before their next inspection",
+        "sin_cobertura_one": "with no next inspection date covering it",
+        "sin_cobertura_other": "with no next inspection date covering them",
+        "referencia_baja_one": "with a permanently withdrawn reference: it should not stay in use",
+        "referencia_baja_other": "with a permanently withdrawn reference: they should not stay in use"
+      }
     },
     "lote": {
       "motivo": "Reason",
@@ -1571,7 +1605,8 @@
         "cobertura": "Planned visit",
         "familia": "Family",
         "gps": "GPS coordinates",
-        "nivel": "Location level {{n}}"
+        "nivel": "Location level {{n}}",
+        "alta": "Active or retired"
       },
       "grupos": {
         "familia": "Family",
@@ -2853,6 +2888,23 @@
       "hecha": "Folder cloned · {{nombre}}",
       "hechas": "{{count}} copies of {{nombre}} created",
       "revisarMarcados": "Some items need fixing: they are marked in red."
+    },
+    "cuando": {
+      "titulo": "When it is inspected",
+      "editar": "Change when {{nombre}} is inspected",
+      "demanda": "On demand",
+      "fechas": "Planned date",
+      "sinFecha": "No date",
+      "zona": "Zone {{nombre}}",
+      "comoQuienLaContiene": "No date of its own: it gets the one of what contains it",
+      "emplazamientoSinZonas": "Site, except its zones",
+      "emplazamiento": "Site",
+      "modo": "Inspection mode:",
+      "tambienZonas_one": "Also apply to the zone that is now separate",
+      "tambienZonas_other": "Also apply to the {{count}} zones that are now separate",
+      "igualQueZona": "Same as zone {{nombre}}",
+      "igualQueEmplazamiento": "Same as the site",
+      "guardado": "Inspection of zone {{nombre}} updated"
     }
   },
   "gruposClientes": {
@@ -12768,7 +12820,7 @@
   },
   "epis": {
     "loLleva": {
-      "columna": "Worn by",
+      "columna": "Assignment",
       "desde": "since {{fecha}}",
       "noDeberiaUsarlo": "Should not use it",
       "sinAsignar": "Unassigned"
@@ -12791,7 +12843,11 @@
       "confirmar_other": "Assign {{count}} PPE items",
       "hecho_one": "{{count}} PPE item assigned to {{nombre}}",
       "hecho_other": "{{count}} PPE items assigned to {{nombre}}",
-      "externo": "external collaborator"
+      "externo": "external collaborator",
+      "cambiarOQuitar": "Assign, change or remove the assignment",
+      "llevaAhora": "Currently worn by",
+      "variasPersonas": "Several people ({{count}})",
+      "quitar": "Remove the assignment"
     },
     "quitar": {
       "accion": "Take from whoever wears it",

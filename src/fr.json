@@ -1023,7 +1023,9 @@
         "referencia_baja": "Référence en retrait définitif : ne devrait plus être utilisée"
       },
       "refBaja": "Réf. retirée",
-      "unSoloConjunto": "Pour ajouter des équipements à un ensemble, n'en cochez qu'un"
+      "unSoloConjunto": "Pour ajouter des équipements à un ensemble, n'en cochez qu'un",
+      "colSerie": "N° de série",
+      "mismaCarpeta": "Seuls les équipements d'un même dossier peuvent être regroupés"
     },
     "orden": {
       "menu": "Trier par",
@@ -1081,7 +1083,39 @@
       "nuncaRevisados": "Jamais inspectés",
       "deEllosActivos": "{{count}} en service",
       "deEllosDescatalogados": "{{count}} réformé",
-      "deEllosDescatalogados_other": "{{count}} réformés"
+      "deEllosDescatalogados_other": "{{count}} réformés",
+      "resumenIncidencias": "Résumé et incidents",
+      "totalEquipos_one": "{{count}} équipement",
+      "totalEquipos_other": "{{count}} équipements",
+      "sinIncidencias": "Aucun incident : tout le matériel est valide et couvert jusqu'à son prochain contrôle.",
+      "leyenda": {
+        "apto_one": "{{count}} apte",
+        "apto_other": "{{count}} aptes",
+        "sin_revisar_one": "{{count}} non contrôlé",
+        "sin_revisar_other": "{{count}} non contrôlés",
+        "no_apto_one": "{{count}} inapte",
+        "no_apto_other": "{{count}} inaptes",
+        "rev_caducada_one": "{{count}} expiré",
+        "rev_caducada_other": "{{count}} expirés",
+        "fin_vida_one": "{{count}} en fin de vie",
+        "fin_vida_other": "{{count}} en fin de vie"
+      },
+      "linea": {
+        "no_apto_one": "inapte",
+        "no_apto_other": "inaptes",
+        "rev_caducada_one": "avec le contrôle expiré",
+        "rev_caducada_other": "avec le contrôle expiré",
+        "fin_vida_one": "en fin de vie",
+        "fin_vida_other": "en fin de vie",
+        "revision_one": "expire avant son prochain contrôle",
+        "revision_other": "expirent avant leur prochain contrôle",
+        "vida_one": "arrive en fin de vie avant son prochain contrôle",
+        "vida_other": "arrivent en fin de vie avant leur prochain contrôle",
+        "sin_cobertura_one": "sans date de prochain contrôle qui le couvre",
+        "sin_cobertura_other": "sans date de prochain contrôle qui les couvre",
+        "referencia_baja_one": "avec la référence retirée définitivement : il ne devrait plus être utilisé",
+        "referencia_baja_other": "avec la référence retirée définitivement : ils ne devraient plus être utilisés"
+      }
     },
     "lote": {
       "motivo": "Motif",
@@ -1476,7 +1510,8 @@
         "cobertura": "Visite planifiée",
         "familia": "Famille",
         "gps": "Coordonnées GPS",
-        "nivel": "Localisation niveau {{n}}"
+        "nivel": "Localisation niveau {{n}}",
+        "alta": "Actif ou retiré"
       },
       "grupos": {
         "familia": "Famille",
@@ -2696,6 +2731,23 @@
       "hecha": "Dossier cloné · {{nombre}}",
       "hechas": "{{count}} copies de {{nombre}} créées",
       "revisarMarcados": "Des éléments sont à corriger : ils sont marqués en rouge."
+    },
+    "cuando": {
+      "titulo": "Quand est-il contrôlé",
+      "editar": "Modifier quand {{nombre}} est contrôlé",
+      "demanda": "À la demande",
+      "fechas": "Date prévue",
+      "sinFecha": "Sans date",
+      "zona": "Zone {{nombre}}",
+      "comoQuienLaContiene": "Sans date propre : elle reçoit celle de ce qui la contient",
+      "emplazamientoSinZonas": "Site, sauf ses zones",
+      "emplazamiento": "Site",
+      "modo": "Mode de contrôle :",
+      "tambienZonas_one": "Appliquer aussi à la zone qui va maintenant à part",
+      "tambienZonas_other": "Appliquer aussi aux {{count}} zones qui vont maintenant à part",
+      "igualQueZona": "Comme la zone {{nombre}}",
+      "igualQueEmplazamiento": "Comme le site",
+      "guardado": "Contrôle de la zone {{nombre}} à jour"
     }
   },
   "gruposClientes": {
@@ -11007,7 +11059,7 @@
   },
   "epis": {
     "loLleva": {
-      "columna": "Porté par",
+      "columna": "Attribution",
       "desde": "depuis le {{fecha}}",
       "noDeberiaUsarlo": "Ne devrait pas l'utiliser",
       "sinAsignar": "Non attribué"
@@ -11030,7 +11082,11 @@
       "confirmar_other": "Attribuer {{count}} EPI",
       "hecho_one": "{{count}} EPI attribué à {{nombre}}",
       "hecho_other": "{{count}} EPI attribués à {{nombre}}",
-      "externo": "collaborateur externe"
+      "externo": "collaborateur externe",
+      "cambiarOQuitar": "Attribuer, changer ou retirer l'attribution",
+      "llevaAhora": "Porté actuellement par",
+      "variasPersonas": "Plusieurs personnes ({{count}})",
+      "quitar": "Retirer l'attribution"
     },
     "quitar": {
       "accion": "Retirer à qui le porte",

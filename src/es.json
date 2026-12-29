@@ -965,7 +965,9 @@
         "referencia_baja": "Referencia dada de baja definitiva: no debería seguir en uso"
       },
       "refBaja": "Ref. en baja",
-      "unSoloConjunto": "Para añadir equipos a un conjunto, marca solo uno"
+      "unSoloConjunto": "Para añadir equipos a un conjunto, marca solo uno",
+      "colSerie": "N.º de serie",
+      "mismaCarpeta": "Solo se agrupan equipos de una misma carpeta"
     },
     "orden": {
       "menu": "Ordenar por",
@@ -1023,7 +1025,39 @@
       "nuncaRevisados": "Nunca revisados",
       "deEllosActivos": "{{count}} en servicio",
       "deEllosDescatalogados": "{{count}} retirado",
-      "deEllosDescatalogados_other": "{{count}} retirados"
+      "deEllosDescatalogados_other": "{{count}} retirados",
+      "resumenIncidencias": "Resumen e incidencias",
+      "totalEquipos_one": "{{count}} equipo",
+      "totalEquipos_other": "{{count}} equipos",
+      "sinIncidencias": "Sin incidencias: todo el material vale y llega cubierto a su próxima revisión.",
+      "leyenda": {
+        "apto_one": "{{count}} apto",
+        "apto_other": "{{count}} aptos",
+        "sin_revisar_one": "{{count}} sin revisar",
+        "sin_revisar_other": "{{count}} sin revisar",
+        "no_apto_one": "{{count}} no apto",
+        "no_apto_other": "{{count}} no aptos",
+        "rev_caducada_one": "{{count}} caducado",
+        "rev_caducada_other": "{{count}} caducados",
+        "fin_vida_one": "{{count}} en fin de vida útil",
+        "fin_vida_other": "{{count}} en fin de vida útil"
+      },
+      "linea": {
+        "no_apto_one": "no apto",
+        "no_apto_other": "no aptos",
+        "rev_caducada_one": "con la revisión caducada",
+        "rev_caducada_other": "con la revisión caducada",
+        "fin_vida_one": "en fin de vida útil",
+        "fin_vida_other": "en fin de vida útil",
+        "revision_one": "caduca antes de su próxima revisión",
+        "revision_other": "caducan antes de su próxima revisión",
+        "vida_one": "llega a fin de vida útil antes de su próxima revisión",
+        "vida_other": "llegan a fin de vida útil antes de su próxima revisión",
+        "sin_cobertura_one": "sin fecha de próxima revisión que lo cubra",
+        "sin_cobertura_other": "sin fecha de próxima revisión que los cubra",
+        "referencia_baja_one": "con la referencia dada de baja definitiva: no debería seguir en uso",
+        "referencia_baja_other": "con la referencia dada de baja definitiva: no deberían seguir en uso"
+      }
     },
     "lote": {
       "motivo": "Motivo",
@@ -1441,7 +1475,8 @@
         "cobertura": "Visita planificada",
         "familia": "Familia",
         "gps": "Coordenadas GPS",
-        "nivel": "Localización nivel {{n}}"
+        "nivel": "Localización nivel {{n}}",
+        "alta": "Activo o retirado"
       },
       "grupos": {
         "familia": "Familia",
@@ -2723,6 +2758,23 @@
       "hecha": "Carpeta clonada · {{nombre}}",
       "hechas": "{{count}} copias creadas de {{nombre}}",
       "revisarMarcados": "Hay equipos que corregir: están marcados en rojo."
+    },
+    "cuando": {
+      "titulo": "Cuándo se revisa",
+      "editar": "Cambiar cuándo se revisa {{nombre}}",
+      "demanda": "A demanda",
+      "fechas": "Fecha prevista",
+      "sinFecha": "Sin fecha",
+      "zona": "Zona {{nombre}}",
+      "comoQuienLaContiene": "Sin fecha propia: le llega la de quien la contiene",
+      "emplazamientoSinZonas": "Emplazamiento, excepto sus zonas",
+      "emplazamiento": "Emplazamiento",
+      "modo": "Modo de revisión:",
+      "tambienZonas_one": "Aplicar también a la zona que ahora va aparte",
+      "tambienZonas_other": "Aplicar también a las {{count}} zonas que ahora van aparte",
+      "igualQueZona": "Igual que la zona {{nombre}}",
+      "igualQueEmplazamiento": "Igual que el emplazamiento",
+      "guardado": "Revisión de la zona {{nombre}} al día"
     }
   },
   "modelPicker": {
@@ -12768,7 +12820,7 @@
   },
   "epis": {
     "loLleva": {
-      "columna": "Lo lleva",
+      "columna": "Asignación",
       "desde": "desde el {{fecha}}",
       "noDeberiaUsarlo": "No debería usarlo",
       "sinAsignar": "Sin asignar"
@@ -12791,7 +12843,11 @@
       "confirmar_other": "Asignar {{count}} EPIs",
       "hecho_one": "{{count}} EPI asignado a {{nombre}}",
       "hecho_other": "{{count}} EPIs asignados a {{nombre}}",
-      "externo": "colaborador externo"
+      "externo": "colaborador externo",
+      "cambiarOQuitar": "Asignar, cambiar o quitar la asignación",
+      "llevaAhora": "Lo lleva ahora",
+      "variasPersonas": "Varias personas ({{count}})",
+      "quitar": "Quitar la asignación"
     },
     "quitar": {
       "accion": "Quitar a quien lo lleva",
