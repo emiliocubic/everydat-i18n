@@ -2473,6 +2473,9 @@
         "nodoAyuda": "Only the files in this folder",
         "rama": "Whole branch",
         "ramaAyuda": "Also those in the folders below",
+        "nodoN": "Node ({{count}})",
+        "ramaN": "Whole branch ({{count}})",
+        "ver": "View",
         "vistaAria": "View mode",
         "vista": {
           "list": "List",
@@ -2586,8 +2589,8 @@
       "abrir": "Open in maps"
     },
     "cesta": {
-      "titulo": "Equipment drop-off",
-      "sub": "Equipment the customer hands in at the office · {{nombre}}",
+      "titulo": "Receive equipment",
+      "sub": "What customers bring to the office",
       "nEnCesta_one": "{{count}} in the basket",
       "nEnCesta_other": "{{count}} in the basket",
       "placeholder": "Scan or type the equipment code…",
@@ -2624,24 +2627,24 @@
       "vacia": "Scan or type the code of each item the customer hands in.",
       "cols": {
         "estado": "Status",
-        "elemento": "Item",
+        "elemento": "Equipment",
         "codigo": "Code",
-        "localizacion": "Location",
-        "proxRevision": "Next inspection",
-        "revision": "Inspection",
+        "localizacion": "Folder",
+        "proxRevision": "Next insp.",
+        "revision": "Inspect",
         "reparacion": "Repair",
         "tipRevision": "To be inspected",
         "tipReparacion": "To be repaired",
         "marcarTodos": "Check or uncheck all",
-        "instalacion": "Installation",
+        "instalacion": "Install",
         "tipInstalacion": "To be installed"
       },
       "quitar": "Remove from the basket",
       "quitarEquipo": "Remove {{equipo}}",
       "sinMarca": "Tick inspection, repair or installation for every item.",
-      "pie": "A project is created in progress, with no proposal or quote.",
+      "pie": "One project in progress, with no proposal or quote",
       "vaciar": "Empty basket",
-      "crear": "Create project with this scope",
+      "crear": "Create project",
       "creado_one": "Project created in progress · {{count}} item received at the office",
       "creado_other": "Project created in progress · {{count}} items received at the office",
       "recibirSeleccion": "Receive in the basket",
@@ -2650,7 +2653,19 @@
       "omitidos_one": "{{count}} skipped (retired or already in a project in progress)",
       "omitidos_other": "{{count}} skipped (retired or already in a project in progress)",
       "abrir": "Open the basket",
-      "epiNoSeInstala": "PPE is not installed"
+      "epiNoSeInstala": "PPE is not installed",
+      "anadir": "Add",
+      "nEquipos_one": "{{count}} item in the basket",
+      "nEquipos_other": "{{count}} items in the basket",
+      "tipoProyecto": {
+        "rev": "Inspection project",
+        "rep": "Repair project",
+        "ins": "Installation project",
+        "rev_rep": "Inspection and repair project",
+        "rev_ins": "Inspection and installation project",
+        "rep_ins": "Repair and installation project",
+        "rev_rep_ins": "Inspection, repair and installation project"
+      }
     },
     "modoRevision": {
       "titulo": "Inspection mode",
