@@ -3169,6 +3169,7 @@
       "fabricante": "Manufacturer",
       "empty": "Search for a model or filter by manufacturer.",
       "emptyHint": "Type part of a name or code (model or reference), or add the manufacturer filter.",
+      "unFabricante": "The sector repository searches one manufacturer at a time: leave just one ticked in the filter.",
       "loadError": "Could not load the models from the repository.",
       "upstreamError": "The sector repository is not responding right now. Try again later; if it keeps happening, let Cubic know.",
       "imported": "Model imported into the catalogue with {{n}} reference(s).",

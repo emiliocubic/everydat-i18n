@@ -3169,6 +3169,7 @@
       "fabricante": "Fabricante",
       "empty": "Busca un modelo o filtra por fabricante.",
       "emptyHint": "Escribe parte de un nombre o código (de modelo o referencia), o añade el filtro de fabricante.",
+      "unFabricante": "El repositorio sectorial busca de un fabricante en uno: deja marcado solo uno en el filtro.",
       "loadError": "No se pudieron cargar los modelos del repositorio.",
       "upstreamError": "El repositorio sectorial no responde ahora. Prueba más tarde; si sigue así, avisa a Cubic.",
       "imported": "Modelo importado al catálogo con {{n}} referencia(s).",
