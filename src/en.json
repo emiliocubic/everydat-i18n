@@ -3104,6 +3104,10 @@
       "origenFiltro": {
         "sectorial": "From the repository",
         "local": "Own"
+      },
+      "origenModelo": {
+        "sectorial": "Imported",
+        "local": "Manual entry"
       }
     },
     "modelos": {
@@ -3154,7 +3158,8 @@
           "docs": "Documentation",
           "selector": "Section",
           "checklist": "Checklist",
-          "datosComponentes": "Data and components"
+          "datosComponentes": "Data and components",
+          "checklistDocs": "Checklist and documentation"
         },
         "imagen": {
           "hint": "Model image",
@@ -3966,12 +3971,15 @@
         "modelos": "No. of models",
         "elementos": "No. of elements",
         "origen": "Source",
-        "valores": "Custom field values"
+        "valores": "Custom field values",
+        "catalogo": "Catalogue"
       },
       "field": {
         "nombre": "Name",
         "repositorio": "Industry repository",
-        "elementos": "No. of elements"
+        "elementos": "No. of elements",
+        "catalogo": "Catalogue",
+        "modelos": "No. of models"
       },
       "origen": {
         "local": "MANUAL ENTRY",
@@ -4016,7 +4024,20 @@
         "ninguno": "No custom field allows values per brand.",
         "predeterminados": "Type defaults"
       },
-      "detail": "Details"
+      "detail": "Details",
+      "catalogo": {
+        "catalogo": "Available",
+        "ia": "AI assisted",
+        "manual": "Manual entry only",
+        "repo": "Not checked"
+      },
+      "ficha": {
+        "sub": "Manufacturer",
+        "nModelos_one": "{{count}} model",
+        "nModelos_other": "{{count}} models",
+        "noEncontrado": "This manufacturer no longer exists.",
+        "noSectorial": "It comes from the industry repository: its name is maintained there."
+      }
     },
     "tipos": {
       "created": "Type created",
@@ -4113,7 +4134,27 @@
         "confirmDelete": "Delete family “{{nombre}}”?",
         "cantDelete": "Cannot delete: has types",
         "epi": "All its types are PPE",
-        "epiAlgunos": "Only some of its types are PPE: ticking it makes all of them PPE"
+        "epiAlgunos": "Only some of its types are PPE: ticking it makes all of them PPE",
+        "create": "New family",
+        "nombre": "Name",
+        "susTipos": "Its types",
+        "fichaSub": "Family",
+        "sinTipos": "This family has no types yet.",
+        "hintTab": "Families are the first classification layer: they help segment the information. You are completely free to name them and to order them by dragging the row by its dots.",
+        "cols": {
+          "nombre": "Family",
+          "epi": "All its types are PPE",
+          "orden": "Order",
+          "tipos": "No. of types",
+          "elementos": "No. of elements"
+        },
+        "epiValor": {
+          "todos": "Yes",
+          "algunos": "Some",
+          "ninguno": "No"
+        },
+        "saved": "Family saved",
+        "emptyHint": "Create the first one with “New family”."
       },
       "merge": {
         "handle": "Drag onto another type to merge them",
@@ -4145,7 +4186,17 @@
       "revisionesNota": "For information. The different inspections and their intervals are managed in Settings › <0>Technical parameters › Inspections</0>.",
       "fechasNota": "For information. These reference date settings are edited in Settings › <0>Technical parameters › Equipment and systems</0>.",
       "epiAviso": "PPE is not installed: saving will remove the installation date from this type. Equipment that already has one keeps it, but it is no longer shown or used.",
-      "soloGestionCatalogo": "(only users with catalogue management permissions)"
+      "soloGestionCatalogo": "(only users with catalogue management permissions)",
+      "pestanas": {
+        "aria": "Families and types",
+        "tipos": "Element types",
+        "familias": "Families"
+      },
+      "ficha": {
+        "nModelos_one": "{{count}} model",
+        "nModelos_other": "{{count}} models",
+        "noEncontrado": "This element type no longer exists."
+      }
     },
     "parametros": {
       "grupoMarca": "Brand and language",

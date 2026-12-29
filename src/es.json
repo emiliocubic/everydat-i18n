@@ -3104,6 +3104,10 @@
       "origenFiltro": {
         "sectorial": "Del repositorio",
         "local": "Propios"
+      },
+      "origenModelo": {
+        "sectorial": "Importado",
+        "local": "Alta manual"
       }
     },
     "modelos": {
@@ -3154,7 +3158,8 @@
           "docs": "Documentación",
           "selector": "Sección",
           "checklist": "Checklist",
-          "datosComponentes": "Datos y componentes"
+          "datosComponentes": "Datos y componentes",
+          "checklistDocs": "Checklist y documentación"
         },
         "imagen": {
           "hint": "Imagen del modelo",
@@ -3966,12 +3971,15 @@
         "modelos": "Nº de modelos",
         "elementos": "Nº de elementos",
         "origen": "Procedencia",
-        "valores": "Valores de campos personalizados"
+        "valores": "Valores de campos personalizados",
+        "catalogo": "Catálogo"
       },
       "field": {
         "nombre": "Nombre",
         "repositorio": "Repositorio sectorial",
-        "elementos": "Nº de elementos"
+        "elementos": "Nº de elementos",
+        "catalogo": "Catálogo",
+        "modelos": "Nº de modelos"
       },
       "origen": {
         "local": "ALTA MANUAL",
@@ -4016,7 +4024,20 @@
         "ninguno": "Ningún campo personalizado admite valores por marca.",
         "predeterminados": "Predeterminados del tipo"
       },
-      "detail": "Detalle"
+      "detail": "Detalle",
+      "catalogo": {
+        "catalogo": "Disponible",
+        "ia": "Asistido por IA",
+        "manual": "Solo alta manual",
+        "repo": "Sin comprobar"
+      },
+      "ficha": {
+        "sub": "Fabricante",
+        "nModelos_one": "{{count}} modelo",
+        "nModelos_other": "{{count}} modelos",
+        "noEncontrado": "Este fabricante ya no existe.",
+        "noSectorial": "Viene del repositorio sectorial: su nombre se mantiene desde allí."
+      }
     },
     "tipos": {
       "created": "Tipo creado",
@@ -4113,7 +4134,27 @@
         "confirmDelete": "¿Eliminar la familia «{{nombre}}»?",
         "cantDelete": "No se puede borrar: tiene tipos",
         "epi": "Todos sus tipos son EPI",
-        "epiAlgunos": "Solo algunos de sus tipos son EPI: al marcarla pasan a serlo todos"
+        "epiAlgunos": "Solo algunos de sus tipos son EPI: al marcarla pasan a serlo todos",
+        "create": "Nueva familia",
+        "nombre": "Nombre",
+        "susTipos": "Sus tipos",
+        "fichaSub": "Familia",
+        "sinTipos": "Esta familia aún no tiene tipos.",
+        "hintTab": "Las familias son la primera capa de clasificación: sirven para segmentar la información. Hay libertad completa para nombrarlas y ordenarlas, arrastrando la fila por los puntos.",
+        "cols": {
+          "nombre": "Familia",
+          "epi": "Todos sus tipos son EPI",
+          "orden": "Orden",
+          "tipos": "Nº de tipos",
+          "elementos": "Nº de elementos"
+        },
+        "epiValor": {
+          "todos": "Sí",
+          "algunos": "Algunos",
+          "ninguno": "No"
+        },
+        "saved": "Familia guardada",
+        "emptyHint": "Crea la primera con «Nueva familia»."
       },
       "merge": {
         "handle": "Arrastrar sobre otro tipo para unificarlos",
@@ -4145,7 +4186,17 @@
       "revisionesNota": "Informativo. Las diferentes revisiones y su periodicidad se gestionan en Configuración › <0>Parámetros técnicos › Revisiones</0>.",
       "fechasNota": "Dato informativo. Estos parámetros de fechas de referencia se editan en Configuración › <0>Parámetros técnicos › Equipos y sistemas</0>.",
       "epiAviso": "Los EPI no se instalan: al guardarlo se le quitará la fecha de instalación. Los equipos que ya la tengan la conservan, pero deja de mostrarse y de usarse.",
-      "soloGestionCatalogo": "(solo usuarios con permisos de gestión de catálogo)"
+      "soloGestionCatalogo": "(solo usuarios con permisos de gestión de catálogo)",
+      "pestanas": {
+        "aria": "Familias y tipos",
+        "tipos": "Tipos de elemento",
+        "familias": "Familias"
+      },
+      "ficha": {
+        "nModelos_one": "{{count}} modelo",
+        "nModelos_other": "{{count}} modelos",
+        "noEncontrado": "Este tipo de elemento ya no existe."
+      }
     },
     "parametros": {
       "grupoMarca": "Marca e idioma",
