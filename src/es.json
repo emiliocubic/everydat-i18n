@@ -22,7 +22,7 @@
     "call": "Llamar",
     "saving": "Guardando…",
     "dontShowAgain": "No volver a mostrar",
-    "contador": "({{filtered}} de {{total}})",
+    "contador": "{{filtered}} de {{total}}",
     "pagination": {
       "showing": "Mostrando {{from}}–{{to}} de {{total}}",
       "prev": "Anterior",
@@ -5018,13 +5018,14 @@
       },
       "colores": {
         "titulo": "Colores",
-        "desc": "Los colores de tu imagen de marca. Para que todo se lea bien, la aplicación escoge sola el color de los textos e iconos que van sobre ellos. El tema oscuro usa el mismo color primario.",
+        "desc": "Los colores de tu imagen de marca. Para que todo se lea bien, la aplicación escoge sola el color de los textos e iconos que van sobre el primario. El tema oscuro usa el mismo color primario.",
         "primario": "Color primario",
-        "acento": "Color de acento",
         "botonPrimario": "Botón primario",
         "muestra": "Muestra",
         "hexInvalido": "Escribe los colores como #rrggbb.",
-        "acentoHint": "El color de acento se guarda, pero el panel aún no tiene dónde aplicarlo."
+        "letra": "Color de la empresa para texto",
+        "letraHint": "El de los textos en el color de la empresa sobre fondo blanco: la opción activa del menú, los titulares de los bloques y los enlaces. Vacío, se usa el primario. En el tema oscuro va siempre el primario.",
+        "muestraTexto": "Texto en el color de la empresa"
       },
       "logos": {
         "titulo": "Logotipos",
@@ -11243,7 +11244,7 @@
       "noRenuevaMarcado": "Marcado como «no se renueva»: deja de avisar."
     },
     "matriz": {
-      "contador": "({{personas}} personas · {{tipos}} tipos)",
+      "contador": "{{personas}} personas · {{tipos}} tipos",
       "buscarPersona": "Buscar persona",
       "celda": "Situación de la persona en el tipo",
       "documentosQueCubren": "Documentos que la cubren",

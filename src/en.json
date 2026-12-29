@@ -22,7 +22,7 @@
     "call": "Call",
     "saving": "Saving…",
     "dontShowAgain": "Don't show again",
-    "contador": "({{filtered}} of {{total}})",
+    "contador": "{{filtered}} of {{total}}",
     "pagination": {
       "showing": "Showing {{from}}–{{to}} of {{total}}",
       "prev": "Previous",
@@ -5018,13 +5018,14 @@
       },
       "colores": {
         "titulo": "Colours",
-        "desc": "Your brand colours. To keep everything readable, the application picks the colour of text and icons placed on them. The dark theme uses the same primary colour.",
+        "desc": "Your brand colours. To keep everything readable, the application picks the colour of text and icons placed on the primary colour. The dark theme uses the same primary colour.",
         "primario": "Primary colour",
-        "acento": "Accent colour",
         "botonPrimario": "Primary button",
         "muestra": "Sample",
         "hexInvalido": "Write colours as #rrggbb.",
-        "acentoHint": "The accent colour is saved, but the panel has nowhere to apply it yet."
+        "letra": "Brand colour for text",
+        "letraHint": "Used for text in the brand colour on a white background: the active menu option, block headings and links. Empty, the primary colour is used. The dark theme always uses the primary colour.",
+        "muestraTexto": "Text in the brand colour"
       },
       "logos": {
         "titulo": "Logos",
@@ -11243,7 +11244,7 @@
       "noRenuevaMarcado": "Marked as «not renewed»: it stops warning."
     },
     "matriz": {
-      "contador": "({{personas}} people · {{tipos}} types)",
+      "contador": "{{personas}} people · {{tipos}} types",
       "buscarPersona": "Search person",
       "celda": "Person's situation in the type",
       "documentosQueCubren": "Documents that cover it",

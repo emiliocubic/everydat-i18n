@@ -22,7 +22,7 @@
     "call": "Appeler",
     "saving": "Enregistrement…",
     "dontShowAgain": "Ne plus afficher",
-    "contador": "({{filtered}} sur {{total}})",
+    "contador": "{{filtered}} sur {{total}}",
     "pagination": {
       "showing": "Affichage {{from}}–{{to}} sur {{total}}",
       "prev": "Précédent",
@@ -9891,7 +9891,7 @@
       "noRenuevaMarcado": "Marqué « non renouvelé » : il n'alerte plus."
     },
     "matriz": {
-      "contador": "({{personas}} personnes · {{tipos}} types)",
+      "contador": "{{personas}} personnes · {{tipos}} types",
       "buscarPersona": "Rechercher une personne",
       "celda": "Situation de la personne pour ce type",
       "documentosQueCubren": "Documents qui la couvrent",
