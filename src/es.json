@@ -10082,8 +10082,13 @@
         "datos": "Datos y emisión",
         "vista": "Vista previa y diseño",
         "versiones": "Versiones",
-        "ajustes": "Cambios puntuales"
+        "ajustes": "Cambios puntuales",
+        "revisiones": "Revisiones",
+        "elementos": "Elementos",
+        "reparaciones": "Reparaciones"
       },
+      "apartados": "Apartados",
+      "apartadosN": "{{n}} de {{total}}",
       "borradorAviso": "En borrador: todavía no está emitido. Cuando esté listo, emítelo desde Datos y emisión.",
       "camposEspecificos": "Campos específicos de este tipo de informe",
       "sinCamposEspecificos": "Este tipo de informe no incluye campos específicos.",
@@ -10114,6 +10119,9 @@
       "nEquipos_one": "{{count}} equipo",
       "nEquipos_other": "{{count}} equipos",
       "anadir": "Añadir",
+      "anadirRevisiones": "Añadir revisiones",
+      "anadirEquipos": "Añadir elementos",
+      "anadirReparaciones": "Añadir reparaciones",
       "quitar_one": "Quitar {{count}}",
       "quitar_other": "Quitar {{count}}",
       "quitarConfirmar_one": "¿Quitar {{count}} fila del informe?",
@@ -10121,7 +10129,7 @@
       "anadidos_one": "{{count}} añadida al informe",
       "anadidos_other": "{{count}} añadidas al informe",
       "vacio": "El informe no lleva nada todavía",
-      "vacioHint": "Pulsa «Añadir» para elegir las revisiones con los filtros.",
+      "vacioHint": "Pulsa «Añadir revisiones» para elegirlas con los filtros.",
       "fecha": "Fecha",
       "resultado": "Resultado",
       "equipo": "Equipo",
@@ -10149,11 +10157,11 @@
       "ordenarPor": "Ordenar por {{columna}}",
       "seleccionarTodo": "Seleccionar todo",
       "seleccionarCarpeta": "Seleccionar lo de {{carpeta}}",
-      "vacioHintEquipos": "Pulsa «Añadir» para elegir los equipos con los filtros.",
+      "vacioHintEquipos": "Pulsa «Añadir elementos» para elegirlos con los filtros.",
       "nSerie": "Nº serie",
       "nReparaciones_one": "{{count}} reparación",
       "nReparaciones_other": "{{count}} reparaciones",
-      "vacioHintReparaciones": "Pulsa «Añadir» para elegir las reparaciones con los filtros.",
+      "vacioHintReparaciones": "Pulsa «Añadir reparaciones» para elegirlas con los filtros.",
       "realizadaPor": "Realizada por",
       "verFotos": "Fotos de esta fila",
       "fotosTocadas": "Fotos de esta fila (hay alguna quitada)",
@@ -10198,7 +10206,16 @@
         "no_apto": "No aptos",
         "sin_veredicto": "No revisados"
       },
-      "reparados": "Reparadas entre"
+      "reparados": "Reparadas entre",
+      "ninguna": "Ninguna",
+      "ninguno": "Ninguno",
+      "nDeM": "{{n}} de {{total}}",
+      "cualquierFecha": "Cualquier fecha",
+      "desdeF": "Desde {{desde}}",
+      "hastaF": "Hasta {{hasta}}",
+      "entreF": "{{desde}} – {{hasta}}",
+      "revisadosCorto": "Revisados",
+      "reparadosCorto": "Reparadas"
     },
     "vista": {
       "titulo": "Vista previa del informe",
@@ -10215,10 +10232,12 @@
       "cambiosPlantilla": "Hay cambios recientes en la plantilla",
       "actualizar": "Actualizar informe",
       "actualizarConfirmar": "Se trae a este informe la plantilla tal como está publicada hoy. Las notas, las fotos y los documentos de los anexos se conservan.",
-      "actualizarPierde_one": "Se trae a este informe la plantilla tal como está publicada hoy y se pierde su cambio puntual (lo ves en Cambios puntuales). Las notas, las fotos y los documentos de los anexos se conservan.",
-      "actualizarPierde_other": "Se trae a este informe la plantilla tal como está publicada hoy y se pierden sus {{count}} cambios puntuales (los ves en Cambios puntuales). Las notas, las fotos y los documentos de los anexos se conservan.",
+      "actualizarPierde_one": "Se trae a este informe la plantilla tal como está publicada hoy y se pierde su cambio puntual (lo ves en Apartados). Las notas, las fotos y los documentos de los anexos se conservan.",
+      "actualizarPierde_other": "Se trae a este informe la plantilla tal como está publicada hoy y se pierden sus {{count}} cambios puntuales (los ves en Apartados). Las notas, las fotos y los documentos de los anexos se conservan.",
       "actualizarSinPermiso": "Este informe tiene cambios puntuales que se perderían: solo quien edita plantillas puede actualizarlo.",
-      "actualizado": "Informe actualizado con la plantilla publicada"
+      "actualizado": "Informe actualizado con la plantilla publicada",
+      "sinSitio": "A este ancho el papel no cabe en la ficha.",
+      "abrirVentana": "Abrir el papel en ventana nueva"
     },
     "versiones": {
       "estados": {
@@ -10352,7 +10371,7 @@
       "recomendadoTitulo": "Recomendado: confirmar vista previa antes de emitir",
       "recomendadoTexto": "Confirmar la visualización en la ventana de vista previa y diseño, ya que ha habido cambios en la plantilla desde la última previsualización, que afectarán a la generación de este informe.",
       "plantillaTitulo": "La plantilla tiene cambios que este informe no lleva",
-      "plantillaTexto": "Si lo emites así, sale con la plantilla tal como estaba al crearlo. Para traer los cambios, pulsa «Actualizar informe» en Vista previa y diseño."
+      "plantillaTexto": "Si lo emites así, sale con la plantilla tal como estaba al crearlo. Para traer los cambios, pulsa «Actualizar informe» encima del papel."
     },
     "envio": {
       "titulo": "Enviar el informe",

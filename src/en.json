@@ -10082,8 +10082,13 @@
         "datos": "Data and issuing",
         "vista": "Preview and design",
         "versiones": "Versions",
-        "ajustes": "Adjustments"
+        "ajustes": "Adjustments",
+        "revisiones": "Inspections",
+        "elementos": "Items",
+        "reparaciones": "Repairs"
       },
+      "apartados": "Sections",
+      "apartadosN": "{{n}} of {{total}}",
       "borradorAviso": "Draft: not issued yet. When it is ready, issue it from Data and issuing.",
       "camposEspecificos": "Fields specific to this type of report",
       "sinCamposEspecificos": "This type of report has no specific fields.",
@@ -10114,6 +10119,9 @@
       "nEquipos_one": "{{count}} item",
       "nEquipos_other": "{{count}} items",
       "anadir": "Add",
+      "anadirRevisiones": "Add inspections",
+      "anadirEquipos": "Add items",
+      "anadirReparaciones": "Add repairs",
       "quitar_one": "Remove {{count}}",
       "quitar_other": "Remove {{count}}",
       "quitarConfirmar_one": "Remove {{count}} row from the report?",
@@ -10121,7 +10129,7 @@
       "anadidos_one": "{{count}} added to the report",
       "anadidos_other": "{{count}} added to the report",
       "vacio": "The report has nothing yet",
-      "vacioHint": "Click “Add” to choose the inspections with the filters.",
+      "vacioHint": "Click “Add inspections” to choose them with the filters.",
       "fecha": "Date",
       "resultado": "Result",
       "equipo": "Equipment",
@@ -10149,11 +10157,11 @@
       "ordenarPor": "Sort by {{columna}}",
       "seleccionarTodo": "Select all",
       "seleccionarCarpeta": "Select everything in {{carpeta}}",
-      "vacioHintEquipos": "Click “Add” to choose the equipment with the filters.",
+      "vacioHintEquipos": "Click “Add items” to choose them with the filters.",
       "nSerie": "Serial no.",
       "nReparaciones_one": "{{count}} repair",
       "nReparaciones_other": "{{count}} repairs",
-      "vacioHintReparaciones": "Click \"Add\" to choose the repairs with the filters.",
+      "vacioHintReparaciones": "Click “Add repairs” to choose them with the filters.",
       "realizadaPor": "Done by",
       "verFotos": "Photos of this row",
       "fotosTocadas": "Photos of this row (some removed)",
@@ -10198,7 +10206,16 @@
         "no_apto": "Fail",
         "sin_veredicto": "Not inspected"
       },
-      "reparados": "Repaired between"
+      "reparados": "Repaired between",
+      "ninguna": "None",
+      "ninguno": "None",
+      "nDeM": "{{n}} of {{total}}",
+      "cualquierFecha": "Any date",
+      "desdeF": "From {{desde}}",
+      "hastaF": "Until {{hasta}}",
+      "entreF": "{{desde}} – {{hasta}}",
+      "revisadosCorto": "Inspected",
+      "reparadosCorto": "Repaired"
     },
     "vista": {
       "titulo": "Report preview",
@@ -10215,10 +10232,12 @@
       "cambiosPlantilla": "The template has recent changes",
       "actualizar": "Update report",
       "actualizarConfirmar": "The template as published today is brought into this report. Notes, photos and appendix documents are kept.",
-      "actualizarPierde_one": "The template as published today is brought into this report and its one specific change is lost (see Adjustments). Notes, photos and appendix documents are kept.",
-      "actualizarPierde_other": "The template as published today is brought into this report and its {{count}} specific changes are lost (see Adjustments). Notes, photos and appendix documents are kept.",
+      "actualizarPierde_one": "The template as published today is brought into this report and its one specific change is lost (see Sections). Notes, photos and appendix documents are kept.",
+      "actualizarPierde_other": "The template as published today is brought into this report and its {{count}} specific changes are lost (see Sections). Notes, photos and appendix documents are kept.",
       "actualizarSinPermiso": "This report has specific changes that would be lost: only people who edit templates can update it.",
-      "actualizado": "Report updated with the published template"
+      "actualizado": "Report updated with the published template",
+      "sinSitio": "At this width the paper does not fit in the record.",
+      "abrirVentana": "Open the paper in a new window"
     },
     "versiones": {
       "estados": {
@@ -10352,7 +10371,7 @@
       "recomendadoTitulo": "Recommended: check the preview before issuing",
       "recomendadoTexto": "Check the result in the preview and design window: the template has changed since the last preview, and those changes will affect how this report is generated.",
       "plantillaTitulo": "The template has changes this report does not have",
-      "plantillaTexto": "If you issue it now, it comes out with the template as it was when the report was created. To bring the changes in, click «Update report» in Preview and design."
+      "plantillaTexto": "If you issue it now, it comes out with the template as it was when the report was created. To bring the changes in, click «Update report» above the paper."
     },
     "envio": {
       "titulo": "Send the report",
