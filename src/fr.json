@@ -1207,7 +1207,9 @@
       "periodicidadSinPlazo": "Sans périodicité : la validité est fixée par le vérificateur",
       "checklists": "Checklists",
       "checklistsDeSerie": "par défaut",
-      "checklistsNinguno": "Aucune : vérifié sans checklist"
+      "checklistsNinguno": "Aucune : vérifié sans checklist",
+      "serie": "N° de série {{serie}}",
+      "acciones": "Actions de l'équipement"
     },
     "fecha": {
       "fabricacion": "Fabrication",
@@ -1410,6 +1412,20 @@
         "tag": "Audit",
         "tagHint": "Note d'audit : visible uniquement ici, elle ne figure pas dans le rapport d'historique",
         "sinResultado": "sans résultat"
+      },
+      "abrir": "Ouvrir",
+      "ampliarFoto": "Agrandir la photo",
+      "hasta": "Jusqu'au {{fecha}}",
+      "masFotos_one": "Voir {{count}} photo de plus",
+      "masFotos_other": "Voir {{count}} photos de plus",
+      "sinVisibles": "Aucun événement des types choisis.",
+      "filtro": {
+        "rotulo": "Événements",
+        "todos": "Tous",
+        "ninguno": "Aucun",
+        "varios_one": "{{count}} type",
+        "varios_other": "{{count}} types",
+        "correccion": "Correction de contrôle"
       }
     },
     "traslado": {
@@ -1473,7 +1489,9 @@
       "anadidos_one": "{{count}} équipement ajouté à l'ensemble.",
       "anadidos_other": "{{count}} équipements ajoutés à l'ensemble.",
       "anadirSeleccionConfirm": "Les équipements individuels seront ajoutés à l'ensemble inclus dans la sélection. Voulez-vous continuer ?",
-      "formaParte": "Fait partie de l'ensemble"
+      "formaParte": "Fait partie de l'ensemble",
+      "deN_one": "Ensemble de {{count}} équipement",
+      "deN_other": "Ensemble de {{count}} équipements"
     },
     "tabla": {
       "buscar": "Rechercher par type, marque, modèle, n° de série ou localisation…",
@@ -7336,7 +7354,8 @@
       "resultadoConjuntoHint": "Le résultat de l'ensemble est le pire de ses équipements : il s'applique à tous et se modifie équipement par équipement ci-dessous.",
       "validaHastaAptos": "Les aptes sont valides jusqu'au",
       "miembrosSeccion": "Équipements de l'ensemble",
-      "miembro": "Équipement"
+      "miembro": "Équipement",
+      "marcarTodo": "Tout marquer"
     },
     "medida": {
       "senaliza": "Signalé comme non utilisable",
@@ -8416,7 +8435,7 @@
       "incidencia": "Ce qui est arrivé à l'équipement entre deux vérifications."
     },
     "borrar": "Supprimer l'intervention",
-    "borrarConfirma": "Elle est envoyée dans la corbeille de l'historique et l'équipement cesse d'en tenir compte. Elle peut être restaurée depuis la corbeille.{{docs}} Continuer ?",
+    "borrarConfirma": "Elle est envoyée dans la Corbeille et l'équipement cesse d'en tenir compte. Elle peut être restaurée depuis la Corbeille.{{docs}} Continuer ?",
     "guardar": "Enregistrer l'intervention",
     "crear": "Enregistrer l'intervention",
     "tipo": {

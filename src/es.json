@@ -1168,7 +1168,9 @@
       "periodicidadSinPlazo": "Sin plazo: la validez la pone quien revisa",
       "checklists": "Checklists",
       "checklistsDeSerie": "de serie",
-      "checklistsNinguno": "Ninguno: se revisa sin checklist"
+      "checklistsNinguno": "Ninguno: se revisa sin checklist",
+      "serie": "N.º de serie {{serie}}",
+      "acciones": "Acciones del elemento"
     },
     "fecha": {
       "fabricacion": "Fabricación",
@@ -1375,6 +1377,20 @@
         "tag": "Auditoría",
         "tagHint": "Nota de auditoría: solo se ve aquí, no sale en el informe de historial",
         "sinResultado": "sin resultado"
+      },
+      "abrir": "Abrir",
+      "ampliarFoto": "Ampliar la foto",
+      "hasta": "Hasta el {{fecha}}",
+      "masFotos_one": "Ver {{count}} foto más",
+      "masFotos_other": "Ver {{count}} fotos más",
+      "sinVisibles": "Ningún evento de los tipos elegidos.",
+      "filtro": {
+        "rotulo": "Eventos",
+        "todos": "Todos",
+        "ninguno": "Ninguno",
+        "varios_one": "{{count}} tipo",
+        "varios_other": "{{count}} tipos",
+        "correccion": "Corrección de revisión"
       }
     },
     "traslado": {
@@ -1438,7 +1454,9 @@
       "anadidos_one": "{{count}} equipo añadido al conjunto.",
       "anadidos_other": "{{count}} equipos añadidos al conjunto.",
       "anadirSeleccionConfirm": "Se añadirán los equipos individuales al conjunto incluido en la selección. ¿Desea continuar?",
-      "formaParte": "Forma parte del conjunto"
+      "formaParte": "Forma parte del conjunto",
+      "deN_one": "Conjunto de {{count}} equipo",
+      "deN_other": "Conjunto de {{count}} equipos"
     },
     "tabla": {
       "buscar": "Buscar por tipo, marca, modelo, n.º de serie o localización…",
@@ -8357,7 +8375,8 @@
       "resultadoConjuntoHint": "El del conjunto es el peor de sus equipos: se pone a todos y se cambia equipo a equipo abajo.",
       "validaHastaAptos": "Los aptos valen hasta",
       "miembrosSeccion": "Equipos del conjunto",
-      "miembro": "Equipo"
+      "miembro": "Equipo",
+      "marcarTodo": "Marcar todo"
     },
     "medida": {
       "senaliza": "Se señaliza como no utilizable",
@@ -9437,7 +9456,7 @@
       "incidencia": "Qué le ha pasado al equipo entre revisiones."
     },
     "borrar": "Eliminar actuación",
-    "borrarConfirma": "Se manda a la papelera del historial y el equipo deja de contar con ella. Desde la papelera se puede recuperar.{{docs}} ¿Continuar?",
+    "borrarConfirma": "Se manda a la Papelera y el equipo deja de contar con ella. Desde la Papelera se puede recuperar.{{docs}} ¿Continuar?",
     "guardar": "Guardar actuación",
     "crear": "Registrar actuación",
     "tipo": {
