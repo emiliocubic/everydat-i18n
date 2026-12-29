@@ -6136,7 +6136,17 @@
       "colorPlan": "Couleur du projet dans le planificateur",
       "sinJornadasPlan": "sans journées dans le plan",
       "quitarSinJornadas": "Retirer",
-      "quitarSinJornadasTitulo": "N'a aucune journée dans le plan pour ce projet : peut être retiré"
+      "quitarSinJornadasTitulo": "N'a aucune journée dans le plan pour ce projet : peut être retiré",
+      "pestana": {
+        "personas": "Personnes",
+        "equipos": "Équipes"
+      },
+      "buscarPersona": "Rechercher une personne…",
+      "nadieCoincide": "Personne ne correspond à la recherche.",
+      "equiposHint": "Celles d'Everydat › Équipes de travail. Cocher une équipe ajoute toutes ses personnes comme techniciens de terrain.",
+      "equiposError": "Les équipes de travail n'ont pas pu être chargées.",
+      "sinEquipos": "Aucune équipe de travail.",
+      "equipoSinPersonas": "Personne à affecter"
     },
     "ejecucion": {
       "kpiRevisiones": "Contrôles",
@@ -6595,7 +6605,14 @@
     "ventana": {
       "label": "Fenêtre",
       "meses": "{{count}} mois",
-      "meses_other": "{{count}} mois"
+      "meses_other": "{{count}} mois",
+      "atras": "En arrière : déjà échu",
+      "adelante": "En avant : à échoir",
+      "hoy": "Aujourd'hui",
+      "todo": "Tout",
+      "todoLargo": "tout",
+      "tipAtras": "Échu inclus : {{valor}}",
+      "tipAdelante": "À échoir inclus : {{valor}}"
     },
     "buscarDescartados": "Rechercher par code, client, site ou motif",
     "abrirCliente": "Ouvrir la fiche du client",
@@ -6704,7 +6721,8 @@
       },
       "hint": {
         "fechas": "Dates de vérification prévues dans les {{ventana}} à venir, ou échues depuis moins de {{gracia}}, qu'aucune proposition ni aucun projet ne couvre. Vous pouvez en cocher plusieurs du même client pour les regrouper dans une seule proposition.",
-        "propuestas": "Propositions ouvertes actuellement, avec ou sans offre chiffrée : le dossier commercial avec ses notes, sa probabilité et, éventuellement, le devis."
+        "propuestas": "Propositions ouvertes actuellement, avec ou sans offre chiffrée : le dossier commercial avec ses notes, sa probabilité et, éventuellement, le devis.",
+        "fechasDial": "Vérifications prévues, ou déjà échues, qui n'ont encore ni proposition ni projet. Cochez-en plusieurs du même client pour les regrouper dans une seule proposition."
       },
       "rango": {
         "sinEstimar": "Non estimée",
@@ -6749,8 +6767,8 @@
         "guardada": "Note enregistrée.",
         "quitada": "Note supprimée."
       },
-      "masPropuesta": "+ PROPOSITION",
-      "masProyecto": "+ PROJET",
+      "masPropuesta": "+ Proposition",
+      "masProyecto": "+ Projet",
       "descartarTitle": "Écarter ce travail : il ne se fera pas",
       "descartarPregunta": "Ce travail est écarté. Pourquoi ? Le motif se lit ensuite dans Perdus.",
       "descartado": "Travail écarté : il passe dans Perdus.",
@@ -6772,7 +6790,8 @@
       "confirmar": {
         "pasar_certificacion": "Le travail sur le terrain est considéré comme terminé et le projet passe en certification, même s’il reste des équipements non vérifiés.",
         "cerrar": "Le projet va être clôturé. S’il s’agit d’un projet de vérification, ce qui a été vérifié reçoit sa prochaine date de vérification dans l’arborescence.",
-        "devolver": "Le projet revient à la planification avec démarrage manuel : il ne passera en exécution que lorsque quelqu'un le démarrera."
+        "devolver": "Le projet revient à la planification avec démarrage manuel : il ne passera en exécution que lorsque quelqu'un le démarrera.",
+        "arrancar": "Le projet passe « En cours » à la date d'aujourd'hui."
       },
       "hecho": {
         "arrancar": "Le projet démarre aujourd’hui : il passe « En exécution ».",
@@ -6855,7 +6874,8 @@
       "reactivarTitle": "Le client a changé d'avis : elle redevient ouverte, telle qu'elle était",
       "reactivarConfirm": "La proposition redevient ouverte telle qu'elle était (versions, validité et probabilité) et réapparaît dans À venir › Propositions. Le motif de l'abandon reste dans le suivi. La réactiver ?",
       "reactivarCaducada": "Attention : sa validité est déjà dépassée, elle reviendra donc expirée tant que vous ne lui en donnerez pas une autre.",
-      "reactivada": "Proposition réactivée : elle est de nouveau dans À venir."
+      "reactivada": "Proposition réactivée : elle est de nouveau dans À venir.",
+      "presupuestoAyuda": "Il se définit dans son bloc dédié et se copie ici automatiquement."
     },
     "cierre": {
       "inicio": "Date de début",
@@ -7066,7 +7086,8 @@
       "crear": "Créer le projet à venir",
       "creados": "{{count}} projet à venir créé.",
       "creados_other": "{{count}} projets à venir créés.",
-      "sub": "Travail qui se fera, sans proposition préalable"
+      "sub": "Travail qui se fera, sans proposition préalable",
+      "hintDial": "Vérifications prévues, ou déjà échues, qui n'ont encore aucun projet, et les projets à lancer. Cliquez sur une date pour en faire un projet."
     }
   },
   "avisoDiagnostico": {

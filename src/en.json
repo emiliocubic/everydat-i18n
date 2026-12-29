@@ -7093,7 +7093,17 @@
       "colorPlan": "Project colour in the planner",
       "sinJornadasPlan": "no workdays in the plan",
       "quitarSinJornadas": "Remove",
-      "quitarSinJornadasTitulo": "Has no workdays in the plan for this project: can be removed"
+      "quitarSinJornadasTitulo": "Has no workdays in the plan for this project: can be removed",
+      "pestana": {
+        "personas": "People",
+        "equipos": "Teams"
+      },
+      "buscarPersona": "Search for a person…",
+      "nadieCoincide": "Nobody matches the search.",
+      "equiposHint": "From Everydat › Work teams. Ticking a team adds all its people as field technicians.",
+      "equiposError": "The work teams could not be loaded.",
+      "sinEquipos": "There are no work teams.",
+      "equipoSinPersonas": "No people to assign"
     },
     "ejecucion": {
       "kpiRevisiones": "Inspections",
@@ -7567,7 +7577,14 @@
     "ventana": {
       "label": "Window",
       "meses": "{{count}} month",
-      "meses_other": "{{count}} months"
+      "meses_other": "{{count}} months",
+      "atras": "Backwards: already overdue",
+      "adelante": "Forwards: coming due",
+      "hoy": "Today",
+      "todo": "All",
+      "todoLargo": "all",
+      "tipAtras": "Overdue items included: {{valor}}",
+      "tipAdelante": "Upcoming items included: {{valor}}"
     },
     "buscarDescartados": "Search by code, client, site or reason",
     "abrirCliente": "Open the client record",
@@ -7676,7 +7693,8 @@
       },
       "hint": {
         "fechas": "Inspection dates due in the next {{ventana}}, or overdue for less than {{gracia}}, not covered by any proposal or project. You can select several from the same client to group them in a single proposal.",
-        "propuestas": "Currently open proposals, with or without a quote: the sales folder with its notes, its probability and, optionally, the quote."
+        "propuestas": "Currently open proposals, with or without a quote: the sales folder with its notes, its probability and, optionally, the quote.",
+        "fechasDial": "Planned or overdue inspections that have no proposal or project yet. Select several from the same client to group them in a single proposal."
       },
       "rango": {
         "sinEstimar": "Not estimated",
@@ -7721,8 +7739,8 @@
         "guardada": "Note saved.",
         "quitada": "Note removed."
       },
-      "masPropuesta": "+ PROPOSAL",
-      "masProyecto": "+ PROJECT",
+      "masPropuesta": "+ Proposal",
+      "masProyecto": "+ Project",
       "descartarTitle": "Discard this work: it will not be done",
       "descartarPregunta": "This work is discarded. Why? The reason is shown later in Lost.",
       "descartado": "Work discarded: it moves to Lost.",
@@ -7744,7 +7762,8 @@
       "confirmar": {
         "pasar_certificacion": "Field work is considered finished and the project moves to certification, even if some equipment has not been inspected.",
         "cerrar": "The project will be closed. If it is an inspection project, what was inspected gets its next inspection date in the tree.",
-        "devolver": "The project goes back to planning with manual start: it will not go into progress until someone starts it."
+        "devolver": "The project goes back to planning with manual start: it will not go into progress until someone starts it.",
+        "arrancar": "The project goes into progress with today's date."
       },
       "hecho": {
         "arrancar": "The project starts today: it moves to “In progress”.",
@@ -7827,7 +7846,8 @@
       "reactivarTitle": "The client has changed their mind: it goes back to open, as it was",
       "reactivarConfirm": "The proposal goes back to open as it was (versions, validity and probability) and shows again in Upcoming › Proposals. The reason it was discarded stays in the follow-up. Reactivate it?",
       "reactivarCaducada": "Note: its validity has already passed, so it will come back expired until you give it a new one.",
-      "reactivada": "Proposal reactivated: it is back in Upcoming."
+      "reactivada": "Proposal reactivated: it is back in Upcoming.",
+      "presupuestoAyuda": "It is set in its own block and copied here automatically."
     },
     "cierre": {
       "inicio": "Start date",
@@ -8038,7 +8058,8 @@
       "crear": "Create upcoming project",
       "creados": "{{count}} upcoming project created.",
       "creados_other": "{{count}} upcoming projects created.",
-      "sub": "Work that will be done, with no proposal first"
+      "sub": "Work that will be done, with no proposal first",
+      "hintDial": "Planned or overdue inspections that have no project yet, and the projects not yet started. Click a date to turn it into a project."
     }
   },
   "avisoDiagnostico": {

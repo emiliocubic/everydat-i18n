@@ -7093,7 +7093,17 @@
       "colorPlan": "Color del proyecto en el planificador",
       "sinJornadasPlan": "sin jornadas en el plan",
       "quitarSinJornadas": "Quitar",
-      "quitarSinJornadasTitulo": "No tiene ninguna jornada en el plan para este proyecto: se puede quitar"
+      "quitarSinJornadasTitulo": "No tiene ninguna jornada en el plan para este proyecto: se puede quitar",
+      "pestana": {
+        "personas": "Personas",
+        "equipos": "Equipos"
+      },
+      "buscarPersona": "Buscar persona…",
+      "nadieCoincide": "Nadie coincide con la búsqueda.",
+      "equiposHint": "Los de Everydat › Equipos de trabajo. Marcar un equipo añade a todas sus personas como técnicos de campo.",
+      "equiposError": "No se han podido cargar los equipos de trabajo.",
+      "sinEquipos": "No hay equipos de trabajo.",
+      "equipoSinPersonas": "Sin personas que asignar"
     },
     "ejecucion": {
       "kpiRevisiones": "Revisiones",
@@ -7567,7 +7577,14 @@
     "ventana": {
       "label": "Ventana",
       "meses": "{{count}} mes",
-      "meses_other": "{{count}} meses"
+      "meses_other": "{{count}} meses",
+      "atras": "Hacia atrás: lo ya vencido",
+      "adelante": "Hacia delante: lo que vencerá",
+      "hoy": "Hoy",
+      "todo": "Todo",
+      "todoLargo": "todo",
+      "tipAtras": "Lo vencido que entra: {{valor}}",
+      "tipAdelante": "Lo que vencerá que entra: {{valor}}"
     },
     "buscarDescartados": "Buscar por código, cliente, emplazamiento o motivo",
     "abrirCliente": "Abrir la ficha del cliente",
@@ -7676,7 +7693,8 @@
       },
       "hint": {
         "fechas": "Fechas de revisión previstas para los próximos {{ventana}}, o que vencieron hace menos de {{gracia}}, sin propuesta ni proyecto que las cubra. Puedes marcar varias del mismo cliente para juntarlas en una sola propuesta.",
-        "propuestas": "Propuestas abiertas actualmente, con oferta presupuestaria o sin ella: la carpeta comercial con sus notas, su probabilidad y opcionalmente el presupuesto."
+        "propuestas": "Propuestas abiertas actualmente, con oferta presupuestaria o sin ella: la carpeta comercial con sus notas, su probabilidad y opcionalmente el presupuesto.",
+        "fechasDial": "Revisiones previstas, o ya vencidas, que aún no tienen propuesta ni proyecto. Marca varias del mismo cliente para juntarlas en una sola propuesta."
       },
       "rango": {
         "sinEstimar": "Sin estimar",
@@ -7721,8 +7739,8 @@
         "guardada": "Nota guardada.",
         "quitada": "Nota quitada."
       },
-      "masPropuesta": "+ PROPUESTA",
-      "masProyecto": "+ PROYECTO",
+      "masPropuesta": "+ Propuesta",
+      "masProyecto": "+ Proyecto",
       "descartarTitle": "Descartar este trabajo: no se hará",
       "descartarPregunta": "Se descarta este trabajo. ¿Por qué? El motivo se lee luego en Perdidos.",
       "descartado": "Trabajo descartado: pasa a Perdidos.",
@@ -7744,7 +7762,8 @@
       "confirmar": {
         "pasar_certificacion": "Se da por terminado el trabajo de campo y el proyecto pasa a certificación, aunque queden equipos sin revisar.",
         "cerrar": "Se cierra el proyecto. Si es de revisión, lo revisado recibe su próxima fecha de revisión en el árbol.",
-        "devolver": "El proyecto vuelve a planificación con el arranque manual: no pasará a ejecución hasta que alguien lo arranque."
+        "devolver": "El proyecto vuelve a planificación con el arranque manual: no pasará a ejecución hasta que alguien lo arranque.",
+        "arrancar": "El proyecto pasa a «En ejecución» con fecha de hoy."
       },
       "hecho": {
         "arrancar": "El proyecto arranca hoy: pasa a «En ejecución».",
@@ -7827,7 +7846,8 @@
       "reactivarTitle": "El cliente ha cambiado de opinión: vuelve a abierta, tal como estaba",
       "reactivarConfirm": "La propuesta vuelve a abierta tal como estaba (versiones, validez y probabilidad) y sale otra vez en Futuros › Propuestas. El motivo del descarte queda en el seguimiento. ¿Reactivarla?",
       "reactivarCaducada": "Ojo: su validez ya pasó, así que volverá caducada hasta que le pongas otra.",
-      "reactivada": "Propuesta reactivada: vuelve a estar en Futuros."
+      "reactivada": "Propuesta reactivada: vuelve a estar en Futuros.",
+      "presupuestoAyuda": "Se establece en su bloque específico y se copia automáticamente aquí."
     },
     "cierre": {
       "inicio": "Fecha de inicio",
@@ -8038,7 +8058,8 @@
       "crear": "Crear proyecto futuro",
       "creados": "Se ha creado {{count}} proyecto futuro.",
       "creados_other": "Se han creado {{count}} proyectos futuros.",
-      "sub": "Trabajo que se hará, sin propuesta previa"
+      "sub": "Trabajo que se hará, sin propuesta previa",
+      "hintDial": "Revisiones previstas, o ya vencidas, que aún no tienen proyecto, y los proyectos por arrancar. Pulsa una fecha para convertirla en proyecto."
     }
   },
   "avisoDiagnostico": {
