@@ -148,7 +148,8 @@
         "importe": "Importe",
         "apunte": "Último apunte",
         "proxima": "Próxima",
-        "probabilidad": "Probabilidad"
+        "probabilidad": "Probabilidad",
+        "emplazamientoCliente": "Emplazamiento y cliente"
       },
       "proxima": "Próximo contacto el {{fecha}}",
       "vacio": "Nada vence en los próximos {{rango}} días."
@@ -161,7 +162,8 @@
         "inicio": "Inicio",
         "fin": "Fin",
         "estado": "Estado",
-        "actuaciones": "Actuaciones"
+        "actuaciones": "Actuaciones",
+        "emplazamientoCliente": "Emplazamiento y cliente"
       },
       "fase": {
         "ejecutado": "Ejecutado",
@@ -2850,7 +2852,8 @@
     "exportTodas": "Todas",
     "exportFormato": "Formato",
     "exportPdf": "PDF (desde imprimir)",
-    "exportSeleccionadas": "Las seleccionadas"
+    "exportSeleccionadas": "Las seleccionadas",
+    "filtroVarios": "{{lista}} y {{n}} más"
   },
   "gruposClientes": {
     "title": "Grupos de clientes",
@@ -4646,7 +4649,11 @@
       "importadoPor": "Lo importó {{quien}} el {{fecha}}",
       "compruebaTipo": "Los datos son del fabricante; lo que eligió quien lo importó es el tipo:",
       "cambiarYValidar": "Cambiar el tipo y validar",
-      "tipoCambiado": "Tipo cambiado y validado"
+      "tipoCambiado": "Tipo cambiado y validado",
+      "cuenta_one": "{{count}} pendiente",
+      "cuenta_other": "{{count}} pendientes",
+      "parecidos": "Parecidos que ya existen",
+      "borrarNo": "No se puede borrar: ya cuelgan elementos de él"
     },
     "ia": {
       "banda": "Inteligencia artificial",
@@ -6844,6 +6851,12 @@
     "sinModulo": {
       "titulo": "Módulo no contratado",
       "texto": "Esta parte de la aplicación no está contratada en esta instalación. Si la necesitas, habla con quien lleva la cuenta de tu empresa."
+    },
+    "lector": {
+      "elige": "Elige cuál quieres abrir.",
+      "sinGuardarTitulo": "Cambios sin guardar",
+      "sinGuardar": "Hay cambios sin guardar en esta pantalla. Si sales ahora, se pierden.",
+      "salir": "Salir sin guardar"
     }
   },
   "proyectos": {
@@ -12646,7 +12659,10 @@
       "marca": "Marca",
       "modelo": "Modelo",
       "code": "Identificador",
-      "aviso": "Aviso"
+      "aviso": "Aviso",
+      "vencimiento": "Vencimiento",
+      "elemento": "Elemento",
+      "emplCliente": "Emplazamiento y cliente"
     },
     "filtro": {
       "fecha": "Fecha de vencimiento",
@@ -12706,7 +12722,8 @@
     "retirados_other": "{{count}} equipos retirados",
     "eliminados_one": "{{count}} equipo enviado a la papelera",
     "eliminados_other": "{{count}} equipos enviados a la papelera",
-    "irEmplazamiento": "Ir a {{nombre}}"
+    "irEmplazamiento": "Ir a {{nombre}}",
+    "irElemento": "Ir al elemento"
   },
   "plazoDeArriba": {
     "empresa_one": "{{count}} mes · de Parámetros técnicos",

@@ -148,7 +148,8 @@
         "importe": "Amount",
         "apunte": "Last note",
         "proxima": "Next",
-        "probabilidad": "Probability"
+        "probabilidad": "Probability",
+        "emplazamientoCliente": "Site and client"
       },
       "proxima": "Next contact on {{fecha}}",
       "vacio": "Nothing due in the next {{rango}} days."
@@ -161,7 +162,8 @@
         "inicio": "Start",
         "fin": "End",
         "estado": "Status",
-        "actuaciones": "Tasks"
+        "actuaciones": "Tasks",
+        "emplazamientoCliente": "Site and client"
       },
       "fase": {
         "ejecutado": "Done",
@@ -546,7 +548,8 @@
     "exportTodas": "All",
     "exportFormato": "Format",
     "exportPdf": "PDF (via print)",
-    "exportSeleccionadas": "Selected"
+    "exportSeleccionadas": "Selected",
+    "filtroVarios": "{{lista}} and {{n}} more"
   },
   "roles": {
     "title": "Roles",
@@ -4646,7 +4649,11 @@
       "importadoPor": "Imported by {{quien}} on {{fecha}}",
       "compruebaTipo": "The data comes from the manufacturer; what the importer chose is the type:",
       "cambiarYValidar": "Change the type and validate",
-      "tipoCambiado": "Type changed and validated"
+      "tipoCambiado": "Type changed and validated",
+      "cuenta_one": "{{count}} pending",
+      "cuenta_other": "{{count}} pending",
+      "parecidos": "Similar ones that already exist",
+      "borrarNo": "It can't be deleted: items already depend on it"
     },
     "ia": {
       "banda": "Artificial intelligence",
@@ -6844,6 +6851,12 @@
     "sinModulo": {
       "titulo": "Module not included",
       "texto": "This part of the application is not included in this installation. If you need it, talk to whoever manages your company's account."
+    },
+    "lector": {
+      "elige": "Choose which one to open.",
+      "sinGuardarTitulo": "Unsaved changes",
+      "sinGuardar": "There are unsaved changes on this screen. If you leave now, they will be lost.",
+      "salir": "Leave without saving"
     }
   },
   "proyectos": {
@@ -12646,7 +12659,10 @@
       "marca": "Brand",
       "modelo": "Model",
       "code": "Identifier",
-      "aviso": "Notice"
+      "aviso": "Notice",
+      "vencimiento": "Due item",
+      "elemento": "Item",
+      "emplCliente": "Site and client"
     },
     "filtro": {
       "fecha": "Due date",
@@ -12706,7 +12722,8 @@
     "retirados_other": "{{count}} items retired",
     "eliminados_one": "{{count}} item moved to the recycle bin",
     "eliminados_other": "{{count}} items moved to the recycle bin",
-    "irEmplazamiento": "Go to {{nombre}}"
+    "irEmplazamiento": "Go to {{nombre}}",
+    "irElemento": "Go to the item"
   },
   "plazoDeArriba": {
     "empresa_one": "{{count}} month · from Technical parameters",

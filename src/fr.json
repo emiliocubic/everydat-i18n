@@ -136,7 +136,8 @@
         "importe": "Montant",
         "apunte": "Dernière note",
         "proxima": "Prochaine",
-        "probabilidad": "Probabilité"
+        "probabilidad": "Probabilité",
+        "emplazamientoCliente": "Site et client"
       },
       "proxima": "Prochain contact le {{fecha}}",
       "vacio": "Rien n'arrive à échéance dans les {{rango}} prochains jours."
@@ -149,7 +150,8 @@
         "inicio": "Début",
         "fin": "Fin",
         "estado": "État",
-        "actuaciones": "Interventions"
+        "actuaciones": "Interventions",
+        "emplazamientoCliente": "Site et client"
       },
       "fase": {
         "ejecutado": "Réalisé",
@@ -534,7 +536,8 @@
     "exportTodas": "Toutes",
     "exportFormato": "Format",
     "exportPdf": "PDF (via imprimer)",
-    "exportSeleccionadas": "Celles sélectionnées"
+    "exportSeleccionadas": "Celles sélectionnées",
+    "filtroVarios": "{{lista}} et {{n}} de plus"
   },
   "roles": {
     "title": "Rôles",
@@ -4370,7 +4373,11 @@
       "importadoPor": "Importé par {{quien}} le {{fecha}}",
       "compruebaTipo": "Les données viennent du fabricant ; ce qu’a choisi la personne qui l’a importé, c’est le type :",
       "cambiarYValidar": "Changer le type et valider",
-      "tipoCambiado": "Type changé et validé"
+      "tipoCambiado": "Type changé et validé",
+      "cuenta_one": "{{count}} en attente",
+      "cuenta_other": "{{count}} en attente",
+      "parecidos": "Éléments similaires existants",
+      "borrarNo": "Impossible de supprimer : des éléments en dépendent déjà"
     },
     "ia": {
       "banda": "Intelligence artificielle",
@@ -5836,6 +5843,12 @@
     "sinModulo": {
       "titulo": "Module non souscrit",
       "texto": "Cette partie de l'application n'est pas souscrite dans cette installation. Si vous en avez besoin, adressez-vous à la personne qui gère le compte de votre entreprise."
+    },
+    "lector": {
+      "elige": "Choisissez celui à ouvrir.",
+      "sinGuardarTitulo": "Modifications non enregistrées",
+      "sinGuardar": "Cet écran contient des modifications non enregistrées. Si vous quittez maintenant, elles seront perdues.",
+      "salir": "Quitter sans enregistrer"
     }
   },
   "proyectos": {
@@ -10885,7 +10898,10 @@
       "marca": "Marque",
       "modelo": "Modèle",
       "code": "Identifiant",
-      "aviso": "Avis"
+      "aviso": "Avis",
+      "vencimiento": "Échéance",
+      "elemento": "Élément",
+      "emplCliente": "Site et client"
     },
     "filtro": {
       "fecha": "Date d'échéance",
@@ -10945,7 +10961,8 @@
     "retirados_other": "{{count}} équipements retirés",
     "eliminados_one": "{{count}} équipement mis à la corbeille",
     "eliminados_other": "{{count}} équipements mis à la corbeille",
-    "irEmplazamiento": "Aller à {{nombre}}"
+    "irEmplazamiento": "Aller à {{nombre}}",
+    "irElemento": "Aller à l'élément"
   },
   "plazoDeArriba": {
     "empresa_one": "{{count}} mois · des Paramètres techniques",
