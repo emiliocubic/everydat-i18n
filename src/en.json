@@ -1450,11 +1450,6 @@
       "contador": "History · {{count}} event",
       "contador_other": "History · {{count}} events",
       "vacio": "No events.",
-      "vista": {
-        "aria": "History view",
-        "compacta": "Compact view",
-        "ampliada": "Expanded view"
-      },
       "tabla": {
         "icono": "Type",
         "fecha": "Date",
@@ -1494,19 +1489,6 @@
       "errorParte": "The record could not be generated",
       "informe": "Report {{codigo}}",
       "verInforme": "Open the issued report that includes this inspection",
-      "papelera": {
-        "boton": "Bin",
-        "volver": "Back to history",
-        "vacia": "The bin is empty.",
-        "borradaPor": "Deleted on {{fecha}} by {{quien}}",
-        "borradaEl": "Deleted on {{fecha}}",
-        "recuperar": "Restore",
-        "recuperada": "Restored: it counts on the item again.",
-        "definitivo": "Delete permanently",
-        "definitivoConfirm": "It will be deleted forever, along with its points and photos. This cannot be undone. Continue?",
-        "borradaDefinitivamente": "Deleted permanently.",
-        "definitivoConfirmActuacion": "It will be deleted forever, along with the documents that only hung from it. This cannot be undone. Continue?"
-      },
       "pegatinaOtraEmpresa": {
         "titulo": "Sticker belongs to another company",
         "detalle": "Sticker {{codigo}} belongs to another company and has been removed from the item."
@@ -3034,6 +3016,45 @@
       "seleccionados_other": "{{count}} selected",
       "anadir": "Add",
       "anadirTitulo": "Add users to the team"
+    },
+    "sheet": {
+      "nombre": "Team name",
+      "nombrePlaceholder": "E.g. North Height Team",
+      "colorAyuda": "to identify it in lists",
+      "colorAria": "Team colour",
+      "colorOpcion": "Colour {{color}}",
+      "opcional": "optional",
+      "descripcionPlaceholder": "What does this team do?",
+      "editarAria": "Edit team details",
+      "miembrosTitulo": "Team members",
+      "anadirUsuarios": "Add users",
+      "buscarEnEquipo": "Search within the team…",
+      "buscarMiembroAria": "Search member",
+      "limpiarSeleccion": "Clear selection",
+      "quitarDelEquipo": "Remove from team",
+      "quitarDelEquipoN": "Remove from team ({{count}})",
+      "vacioTitulo": "This team has no members yet",
+      "vacioAyuda": "Add internal users or collaborators to the team.",
+      "sinCoincidenciasMiembro": "No member matches the search.",
+      "seleccionarAria": "Select {{nombre}}",
+      "quitarAria": "Remove {{nombre}} from the team",
+      "buscarUsuario": "Search user by name or email…",
+      "buscarUsuarioAria": "Search user",
+      "sinCoincidencias": "No user matches.",
+      "todosEnEquipo": "All users are already in this team.",
+      "volverAria": "Back to the team",
+      "anadirSub": "Select internal users or collaborators.",
+      "crearSub": "Create the team, then add members",
+      "crearEquipo": "Create team",
+      "equipo": "Team",
+      "creado": "Team created",
+      "eliminado": "Team deleted",
+      "eliminarCuerpo_one": "You are about to delete the team <b>“{{nombre}}”</b>. This does not delete any user: it only undoes the grouping. The <b>member</b> stays untouched.",
+      "eliminarCuerpo_other": "You are about to delete the team <b>“{{nombre}}”</b>. This does not delete any user: it only undoes the grouping. The <b>{{count}} members</b> stay untouched.",
+      "quitarTitulo": "Remove users from the team",
+      "quitarCuerpo_one": "You are about to remove <b>{{count}} user</b> from the team <b>“{{nombre}}”</b>. This does not delete the user: it only takes them out of this team.",
+      "quitarCuerpo_other": "You are about to remove <b>{{count}} users</b> from the team <b>“{{nombre}}”</b>. This does not delete the users: it only takes them out of this team.",
+      "quitarN": "Remove {{count}}"
     }
   },
   "cfg": {

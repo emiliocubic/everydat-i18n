@@ -1349,11 +1349,6 @@
       "contador": "Historique · {{count}} événement",
       "contador_other": "Historique · {{count}} événements",
       "vacio": "Aucun événement.",
-      "vista": {
-        "aria": "Vue de l'historique",
-        "compacta": "Vue compacte",
-        "ampliada": "Vue détaillée"
-      },
       "tabla": {
         "icono": "Type",
         "fecha": "Date",
@@ -1388,19 +1383,6 @@
         "apto": "Conforme",
         "no_apto": "Non conforme",
         "no_revisada": "Non vérifié"
-      },
-      "papelera": {
-        "boton": "Corbeille",
-        "volver": "Retour à l'historique",
-        "vacia": "La corbeille est vide.",
-        "borradaPor": "Supprimé le {{fecha}} par {{quien}}",
-        "borradaEl": "Supprimé le {{fecha}}",
-        "recuperar": "Restaurer",
-        "recuperada": "Restauré : il compte de nouveau pour l'équipement.",
-        "definitivo": "Supprimer définitivement",
-        "definitivoConfirm": "Il sera supprimé pour toujours, avec ses points et ses photos. Action irréversible. Continuer ?",
-        "borradaDefinitivamente": "Supprimé définitivement.",
-        "definitivoConfirmActuacion": "Elle sera supprimée pour toujours, avec les documents qui ne dépendaient que d'elle. Action irréversible. Continuer ?"
       },
       "pegatinaOtraEmpresa": {
         "titulo": "Étiquette d’une autre entreprise",

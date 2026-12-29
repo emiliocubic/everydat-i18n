@@ -1320,11 +1320,6 @@
       "contador": "Historial · {{count}} evento",
       "contador_other": "Historial · {{count}} eventos",
       "vacio": "Sin eventos.",
-      "vista": {
-        "aria": "Vista del historial",
-        "compacta": "Vista compacta",
-        "ampliada": "Vista ampliada"
-      },
       "tabla": {
         "icono": "Tipo",
         "fecha": "Fecha",
@@ -1364,19 +1359,6 @@
       "errorParte": "No se pudo generar el parte",
       "informe": "Informe {{codigo}}",
       "verInforme": "Abrir el informe emitido que lleva esta revisión",
-      "papelera": {
-        "boton": "Papelera",
-        "volver": "Volver al historial",
-        "vacia": "No hay nada en la papelera.",
-        "borradaPor": "Borrada el {{fecha}} por {{quien}}",
-        "borradaEl": "Borrada el {{fecha}}",
-        "recuperar": "Recuperar",
-        "recuperada": "Recuperada: vuelve a contar en el equipo.",
-        "definitivo": "Borrar definitivamente",
-        "definitivoConfirm": "Se borrará para siempre, con sus puntos y sus fotos. No se puede deshacer. ¿Continuar?",
-        "borradaDefinitivamente": "Borrada definitivamente.",
-        "definitivoConfirmActuacion": "Se borrará para siempre, con los documentos que solo colgaban de ella. No se puede deshacer. ¿Continuar?"
-      },
       "pegatinaOtraEmpresa": {
         "titulo": "Pegatina de otra empresa",
         "detalle": "La pegatina {{codigo}} es de otra empresa y se ha quitado del equipo."
@@ -3034,6 +3016,45 @@
       "seleccionados_other": "{{count}} seleccionados",
       "anadir": "Añadir",
       "anadirTitulo": "Añadir usuarios al equipo"
+    },
+    "sheet": {
+      "nombre": "Nombre del equipo",
+      "nombrePlaceholder": "Ej. Equipo de Altura Norte",
+      "colorAyuda": "para identificarlo en listados",
+      "colorAria": "Color del equipo",
+      "colorOpcion": "Color {{color}}",
+      "opcional": "opcional",
+      "descripcionPlaceholder": "¿Qué función tiene este equipo?",
+      "editarAria": "Editar metadatos del equipo",
+      "miembrosTitulo": "Miembros del equipo",
+      "anadirUsuarios": "Añadir usuarios",
+      "buscarEnEquipo": "Buscar dentro del equipo…",
+      "buscarMiembroAria": "Buscar miembro",
+      "limpiarSeleccion": "Limpiar selección",
+      "quitarDelEquipo": "Quitar del equipo",
+      "quitarDelEquipoN": "Quitar del equipo ({{count}})",
+      "vacioTitulo": "Este equipo no tiene miembros todavía",
+      "vacioAyuda": "Añade usuarios internos o colaboradores al equipo.",
+      "sinCoincidenciasMiembro": "Ningún miembro coincide con la búsqueda.",
+      "seleccionarAria": "Seleccionar {{nombre}}",
+      "quitarAria": "Quitar {{nombre}} del equipo",
+      "buscarUsuario": "Buscar usuario por nombre o email…",
+      "buscarUsuarioAria": "Buscar usuario",
+      "sinCoincidencias": "Ningún usuario coincide.",
+      "todosEnEquipo": "Todos los usuarios ya están en este equipo.",
+      "volverAria": "Volver al equipo",
+      "anadirSub": "Selecciona usuarios internos o colaboradores.",
+      "crearSub": "Crea el equipo y luego añade miembros",
+      "crearEquipo": "Crear equipo",
+      "equipo": "Equipo",
+      "creado": "Equipo creado",
+      "eliminado": "Equipo eliminado",
+      "eliminarCuerpo_one": "Vas a eliminar el equipo <b>«{{nombre}}»</b>. Esto no borra ningún usuario: solo deshace la agrupación. El <b>miembro</b> permanece intacto.",
+      "eliminarCuerpo_other": "Vas a eliminar el equipo <b>«{{nombre}}»</b>. Esto no borra ningún usuario: solo deshace la agrupación. Los <b>{{count}} miembros</b> permanecen intactos.",
+      "quitarTitulo": "Quitar usuarios del equipo",
+      "quitarCuerpo_one": "Vas a quitar <b>{{count}} usuario</b> del equipo <b>«{{nombre}}»</b>. Esto no borra el usuario: solo deshace su pertenencia a este equipo.",
+      "quitarCuerpo_other": "Vas a quitar <b>{{count}} usuarios</b> del equipo <b>«{{nombre}}»</b>. Esto no borra los usuarios: solo deshace su pertenencia a este equipo.",
+      "quitarN": "Quitar {{count}}"
     }
   },
   "cfg": {
