@@ -609,6 +609,14 @@
           "finalizadosVacio": "Ningún proyecto finalizado",
           "perdidos": "Perdidos",
           "perdidosVacio": "Ninguna propuesta ni proyecto perdido"
+        },
+        "sinProyectos": "Este cliente aún no tiene proyectos. Las fechas sin propuesta y las propuestas se trabajan en el menú Proyectos.",
+        "estados": {
+          "planificando": "Planificando",
+          "ejecucion": "En ejecución",
+          "paralizado": "Paralizado",
+          "finalizado": "Finalizado",
+          "perdido": "Perdido"
         }
       },
       "accesos": {
@@ -802,7 +810,8 @@
       "ultimoAcceso": "Último acceso",
       "fechaAlta": "Fecha de alta",
       "cuentaTitulo": "Tiene cuenta de usuario",
-      "dni": "DNI"
+      "dni": "DNI",
+      "nombreCargo": "Nombre y cargo"
     },
     "sheet": {
       "tabs": {
@@ -919,7 +928,8 @@
     "filtroPersonal": {
       "label": "Ver",
       "soloContactos": "Solo contactos",
-      "todos": "Todo el personal"
+      "todos": "Todo el personal",
+      "portal": "Usuarios del portal"
     }
   },
   "invitados": {
@@ -2991,9 +3001,12 @@
       "quitarTitulo": "Quitar clientes del grupo",
       "quitarCuerpo_one": "Vas a quitar <b>{{count}} cliente</b> del grupo <b>«{{nombre}}»</b>. Esto no borra el cliente: solo deshace su adscripción a este grupo.",
       "quitarCuerpo_other": "Vas a quitar <b>{{count}} clientes</b> del grupo <b>«{{nombre}}»</b>. Esto no borra los clientes: solo deshace su adscripción a este grupo.",
-      "quitarN": "Quitar {{count}}"
+      "quitarN": "Quitar {{count}}",
+      "colCliente": "Cliente",
+      "datos": "Datos del grupo"
     },
-    "emptyHint": "Crea el primer grupo para organizar tus clientes."
+    "emptyHint": "Crea el primer grupo para organizar tus clientes.",
+    "confirmarEliminar": "¿Eliminar el grupo «{{nombre}}»? No tiene ningún cliente adscrito."
   },
   "equiposTrabajo": {
     "title": "Equipos de trabajo",
@@ -3009,7 +3022,19 @@
       "contadores": "Contadores"
     },
     "loLlevaPlanificador": "Los equipos los lleva el planificador",
-    "abrirPlanificador": "Abrir el planificador"
+    "abrirPlanificador": "Abrir el planificador",
+    "ficha": {
+      "datos": "Datos del equipo",
+      "color": "Color",
+      "sinDescripcion": "Sin descripción",
+      "eliminar": "Eliminar equipo",
+      "miembros_one": "{{count}} miembro",
+      "miembros_other": "{{count}} miembros",
+      "seleccionados_one": "{{count}} seleccionado",
+      "seleccionados_other": "{{count}} seleccionados",
+      "anadir": "Añadir",
+      "anadirTitulo": "Añadir usuarios al equipo"
+    }
   },
   "cfg": {
     "placeholderTitle": "Pantalla en construcción",
@@ -13542,5 +13567,9 @@
       "salirTexto": "Cierra la sesión en este navegador.",
       "salir": "Salir"
     }
+  },
+  "fichaPagina": {
+    "volver": "Volver al listado",
+    "noEncontrada": "No se encuentra esta ficha o no tienes acceso a ella."
   }
 }

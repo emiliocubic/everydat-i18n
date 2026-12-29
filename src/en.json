@@ -739,6 +739,14 @@
           "finalizadosVacio": "No completed projects",
           "perdidos": "Lost",
           "perdidosVacio": "No lost proposals or projects"
+        },
+        "sinProyectos": "This client has no projects yet. Dates without a proposal and proposals are handled in the Projects menu.",
+        "estados": {
+          "planificando": "Planning",
+          "ejecucion": "In progress",
+          "paralizado": "On hold",
+          "finalizado": "Finished",
+          "perdido": "Lost"
         }
       },
       "accesos": {
@@ -932,7 +940,8 @@
       "ultimoAcceso": "Last sign-in",
       "fechaAlta": "Created on",
       "cuentaTitulo": "Has a user account",
-      "dni": "ID number"
+      "dni": "ID number",
+      "nombreCargo": "Name and position"
     },
     "sheet": {
       "tabs": {
@@ -1049,7 +1058,8 @@
     "filtroPersonal": {
       "label": "Show",
       "soloContactos": "Contacts only",
-      "todos": "All staff"
+      "todos": "All staff",
+      "portal": "Portal users"
     }
   },
   "invitados": {
@@ -2991,9 +3001,12 @@
       "quitarTitulo": "Remove customers from the group",
       "quitarCuerpo_one": "You are about to remove <b>{{count}} customer</b> from the group <b>“{{nombre}}”</b>. This does not delete the customer: it only takes it out of this group.",
       "quitarCuerpo_other": "You are about to remove <b>{{count}} customers</b> from the group <b>“{{nombre}}”</b>. This does not delete the customers: it only takes them out of this group.",
-      "quitarN": "Remove {{count}}"
+      "quitarN": "Remove {{count}}",
+      "colCliente": "Client",
+      "datos": "Group details"
     },
-    "emptyHint": "Create the first group to organise your customers."
+    "emptyHint": "Create the first group to organise your customers.",
+    "confirmarEliminar": "Delete the group “{{nombre}}”? It has no clients."
   },
   "equiposTrabajo": {
     "title": "Work teams",
@@ -3009,7 +3022,19 @@
       "contadores": "Counters"
     },
     "loLlevaPlanificador": "Teams are managed in the planner",
-    "abrirPlanificador": "Open the planner"
+    "abrirPlanificador": "Open the planner",
+    "ficha": {
+      "datos": "Team details",
+      "color": "Colour",
+      "sinDescripcion": "No description",
+      "eliminar": "Delete team",
+      "miembros_one": "{{count}} member",
+      "miembros_other": "{{count}} members",
+      "seleccionados_one": "{{count}} selected",
+      "seleccionados_other": "{{count}} selected",
+      "anadir": "Add",
+      "anadirTitulo": "Add users to the team"
+    }
   },
   "cfg": {
     "placeholderTitle": "Screen under construction",
@@ -13542,5 +13567,9 @@
       "salirTexto": "Sign out of this browser.",
       "salir": "Sign out"
     }
+  },
+  "fichaPagina": {
+    "volver": "Back to the list",
+    "noEncontrada": "This record cannot be found or you do not have access to it."
   }
 }
