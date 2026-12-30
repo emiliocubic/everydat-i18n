@@ -605,13 +605,13 @@
   "clientes": {
     "ficha": {
       "tabs": {
-        "datos": "Client data",
+        "datos": "Data",
         "emplazamientos": "Sites",
         "docs": "Documents",
         "proyectos": "Projects",
         "informes": "Reports",
         "comunicaciones": "Communications",
-        "logs": "Logs",
+        "logs": "Log",
         "selector": "Section",
         "selectorAria": "Client sections",
         "personal": "Staff"
@@ -3128,7 +3128,21 @@
       "quitarNoBorra": "Removing a customer from the group does not delete it."
     },
     "emptyHint": "Create the first group to organise your customers.",
-    "confirmarEliminar": "Delete the group “{{nombre}}”? It has no clients."
+    "confirmarEliminar": "Delete the group “{{nombre}}”? It has no clients.",
+    "colores": {
+      "azul": "Blue",
+      "cian": "Cyan",
+      "verde": "Green",
+      "esmeralda": "Emerald",
+      "mostaza": "Mustard",
+      "ambar": "Amber",
+      "rojo": "Red",
+      "carmin": "Crimson",
+      "rosa": "Pink",
+      "violeta": "Violet",
+      "indigo": "Indigo",
+      "pizarra": "Slate"
+    }
   },
   "equiposTrabajo": {
     "title": "Work teams",

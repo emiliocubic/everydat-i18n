@@ -468,13 +468,13 @@
   "clientes": {
     "ficha": {
       "tabs": {
-        "datos": "Datos cliente",
+        "datos": "Datos",
         "emplazamientos": "Emplazamientos",
         "docs": "Documentación",
         "proyectos": "Proyectos",
         "informes": "Informes",
         "comunicaciones": "Comunicaciones",
-        "logs": "Logs",
+        "logs": "Registro",
         "selector": "Sección",
         "selectorAria": "Secciones del cliente",
         "personal": "Personal"
@@ -3128,7 +3128,21 @@
       "quitarNoBorra": "Quitar un cliente del grupo no lo borra."
     },
     "emptyHint": "Crea el primer grupo para organizar tus clientes.",
-    "confirmarEliminar": "¿Eliminar el grupo «{{nombre}}»? No tiene ningún cliente adscrito."
+    "confirmarEliminar": "¿Eliminar el grupo «{{nombre}}»? No tiene ningún cliente adscrito.",
+    "colores": {
+      "azul": "Azul",
+      "cian": "Cian",
+      "verde": "Verde",
+      "esmeralda": "Esmeralda",
+      "mostaza": "Mostaza",
+      "ambar": "Ámbar",
+      "rojo": "Rojo",
+      "carmin": "Carmín",
+      "rosa": "Rosa",
+      "violeta": "Violeta",
+      "indigo": "Índigo",
+      "pizarra": "Pizarra"
+    }
   },
   "equiposTrabajo": {
     "title": "Equipos de trabajo",

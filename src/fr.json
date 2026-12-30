@@ -593,13 +593,13 @@
   "clientes": {
     "ficha": {
       "tabs": {
-        "datos": "Donnees client",
+        "datos": "Données",
         "emplazamientos": "Sites",
         "docs": "Documents",
         "proyectos": "Projets",
         "informes": "Rapports",
         "comunicaciones": "Communications",
-        "logs": "Journaux",
+        "logs": "Journal",
         "selector": "Section",
         "selectorAria": "Sections du client",
         "personal": "Personnel"
@@ -2895,6 +2895,20 @@
       "descripcion": "Description",
       "clientes": "Clients",
       "emplazamientos": "Emplacements"
+    },
+    "colores": {
+      "azul": "Bleu",
+      "cian": "Cyan",
+      "verde": "Vert",
+      "esmeralda": "Émeraude",
+      "mostaza": "Moutarde",
+      "ambar": "Ambre",
+      "rojo": "Rouge",
+      "carmin": "Carmin",
+      "rosa": "Rose",
+      "violeta": "Violet",
+      "indigo": "Indigo",
+      "pizarra": "Ardoise"
     }
   },
   "equiposTrabajo": {
