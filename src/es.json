@@ -1960,7 +1960,8 @@
         "quitarAyuda": "Deja de entrar en Everydat y libera su plaza; sus datos se quedan.",
         "confirmarQuitar": "¿Quitar el acceso a {{nombre}}? Deja de entrar en el panel y en la app, se cierran sus sesiones, pierde sus capacidades y libera su plaza. Sus datos se quedan.",
         "emailOpcional": "Opcional: sin acceso no recibe correos.",
-        "emailCambiado": "Al guardar entrará con el email nuevo, y a {{antes}} le llega un aviso del cambio. El correo de acceso, si hace falta, se reenvía después de guardar."
+        "emailCambiado": "Al guardar entrará con el email nuevo, y a {{antes}} le llega un aviso del cambio. El correo de acceso, si hace falta, se reenvía después de guardar.",
+        "ayudaReenviarQuitar": "Reenviar el correo de acceso: para quien no lo ha recibido o lo dejó caducar; le llega otro enlace para poner su contraseña y el anterior deja de valer. Quitar acceso: deja de entrar en Everydat y libera su plaza; sus datos se quedan."
       }
     },
     "soporte": {

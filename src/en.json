@@ -2096,7 +2096,8 @@
         "quitarAyuda": "Stops signing in to Everydat and frees their seat; their data stays.",
         "confirmarQuitar": "Remove access for {{nombre}}? They will no longer sign in to the panel or the app, their sessions are closed, they lose their capabilities and their seat is freed. Their data stays.",
         "emailOpcional": "Optional: without access they get no emails.",
-        "emailCambiado": "Once saved they will sign in with the new email, and {{antes}} gets a notice of the change. If needed, resend the access email after saving."
+        "emailCambiado": "Once saved they will sign in with the new email, and {{antes}} gets a notice of the change. If needed, resend the access email after saving.",
+        "ayudaReenviarQuitar": "Resend the access email: for someone who did not get it or let it expire; they get a new link to set their password and the previous one stops working. Remove access: they stop signing in to Everydat and free their seat; their data stays."
       }
     },
     "soporte": {

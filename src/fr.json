@@ -1942,7 +1942,8 @@
         "quitarAyuda": "Ne se connecte plus à Everydat et libère sa place ; ses données restent.",
         "confirmarQuitar": "Retirer l'accès à {{nombre}} ? Il ne se connectera plus au panneau ni à l'application, ses sessions sont fermées, il perd ses capacités et libère sa place. Ses données restent.",
         "emailOpcional": "Facultatif : sans accès, il ne reçoit pas de courriels.",
-        "emailCambiado": "Après l'enregistrement, il se connectera avec le nouveau courriel, et {{antes}} reçoit un avis du changement. Si besoin, renvoyez le courriel d'accès après l'enregistrement."
+        "emailCambiado": "Après l'enregistrement, il se connectera avec le nouveau courriel, et {{antes}} reçoit un avis du changement. Si besoin, renvoyez le courriel d'accès après l'enregistrement.",
+        "ayudaReenviarQuitar": "Renvoyer l'e-mail d'accès : pour qui ne l'a pas reçu ou l'a laissé expirer ; il reçoit un nouveau lien pour définir son mot de passe et l'ancien ne vaut plus. Retirer l'accès : il ne se connecte plus à Everydat et libère sa place ; ses données restent."
       }
     },
     "soporte": {
