@@ -13564,6 +13564,11 @@
   "portal": {
     "shell": {
       "raiz": "Portal cliente",
+    },
+    "asignado": {
+      "titulo": "Asignado a",
+      "noAsignable": "No se asigna un equipo no apto, retirado, caducado o con la vida útil agotada",
+      "antes": "Lo llevaron antes"
       "pie": "Portal cliente",
       "menu": "Abrir o cerrar el menú",
       "cerrarMenu": "Cerrar el menú",

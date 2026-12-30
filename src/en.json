@@ -13564,6 +13564,11 @@
   "portal": {
     "shell": {
       "raiz": "Customer portal",
+    },
+    "asignado": {
+      "titulo": "Assigned to",
+      "noAsignable": "Equipment that is unfit, retired, overdue or past its service life is not assigned",
+      "antes": "Worn before by"
       "pie": "Customer portal",
       "menu": "Open or close the menu",
       "cerrarMenu": "Close the menu",

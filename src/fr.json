@@ -11332,3 +11332,8 @@
     "recuadro": "Zone de signature"
   }
 }
+    },
+    "asignado": {
+      "titulo": "Attribué à",
+      "noAsignable": "Un équipement inapte, retiré, à la révision expirée ou en fin de vie n'est pas attribué",
+      "antes": "Porté auparavant par"
