@@ -6408,7 +6408,8 @@
       "equiposError": "Les équipes de travail n'ont pas pu être chargées.",
       "sinEquipos": "Aucune équipe de travail.",
       "equipoSinPersonas": "Personne à affecter",
-      "principalTip": "Principal : répond du projet, apparaît dans les listes et compte pour le démarrer"
+      "principalTip": "Principal : répond du projet, apparaît dans les listes et compte pour le démarrer",
+      "asignarCorto": "Affecter"
     },
     "ejecucion": {
       "kpiRevisiones": "Contrôles",

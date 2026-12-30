@@ -7478,7 +7478,8 @@
       "equiposError": "The work teams could not be loaded.",
       "sinEquipos": "There are no work teams.",
       "equipoSinPersonas": "No people to assign",
-      "principalTip": "Main: answers for the project, shows in the lists and counts for starting it"
+      "principalTip": "Main: answers for the project, shows in the lists and counts for starting it",
+      "asignarCorto": "Assign"
     },
     "ejecucion": {
       "kpiRevisiones": "Inspections",

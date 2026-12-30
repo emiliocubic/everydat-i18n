@@ -7478,7 +7478,8 @@
       "equiposError": "No se han podido cargar los equipos de trabajo.",
       "sinEquipos": "No hay equipos de trabajo.",
       "equipoSinPersonas": "Sin personas que asignar",
-      "principalTip": "Principal: responde del proyecto, sale en los listados y cuenta para arrancarlo"
+      "principalTip": "Principal: responde del proyecto, sale en los listados y cuenta para arrancarlo",
+      "asignarCorto": "Asignar"
     },
     "ejecucion": {
       "kpiRevisiones": "Revisiones",
