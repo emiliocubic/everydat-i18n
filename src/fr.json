@@ -2858,7 +2858,10 @@
       "contadores": "Compteurs"
     },
     "loLlevaPlanificador": "Les équipes sont gérées dans le planificateur",
-    "abrirPlanificador": "Ouvrir le planificateur"
+    "abrirPlanificador": "Ouvrir le planificateur",
+    "intro": "Groupes de personnes qui travaillent habituellement ensemble. Dans le planificateur, on les affecte en une seule fois.",
+    "motivoConPersonas_one": "elle compte {{count}} personne ; retirez-la avant de supprimer l'équipe",
+    "motivoConPersonas_other": "elle compte {{count}} personnes ; retirez-les avant de supprimer l'équipe"
   },
   "cfg": {
     "placeholderTitle": "Écran en construction",

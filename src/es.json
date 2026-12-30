@@ -3196,7 +3196,10 @@
       "quitarCuerpo_other": "Vas a quitar <b>{{count}} usuarios</b> del equipo <b>«{{nombre}}»</b>. Esto no borra los usuarios: solo deshace su pertenencia a este equipo.",
       "quitarN": "Quitar {{count}}"
     },
-    "emptyHint": "Crea el primer equipo para organizar a tu gente."
+    "emptyHint": "Crea el primer equipo para organizar a tu gente.",
+    "intro": "Grupos de personas que suelen trabajar juntas. En el planificador se asignan de una vez.",
+    "motivoConPersonas_one": "tiene {{count}} persona; quítala antes de eliminar el equipo",
+    "motivoConPersonas_other": "tiene {{count}} personas; quítalas antes de eliminar el equipo"
   },
   "cfg": {
     "placeholderTitle": "Pantalla en construcción",

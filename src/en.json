@@ -3196,7 +3196,10 @@
       "quitarCuerpo_other": "You are about to remove <b>{{count}} users</b> from the team <b>“{{nombre}}”</b>. This does not delete the users: it only takes them out of this team.",
       "quitarN": "Remove {{count}}"
     },
-    "emptyHint": "Create the first team to organise your people."
+    "emptyHint": "Create the first team to organise your people.",
+    "intro": "Groups of people who usually work together. In the planner they are assigned in one go.",
+    "motivoConPersonas_one": "it has {{count}} person; remove them before deleting the team",
+    "motivoConPersonas_other": "it has {{count}} people; remove them before deleting the team"
   },
   "cfg": {
     "placeholderTitle": "Screen under construction",
