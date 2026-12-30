@@ -6987,7 +6987,8 @@
         "pasar_certificacion": "Le travail sur le terrain est terminé",
         "cerrar": "Le travail est terminé"
       },
-      "devolver": "Revenir à la planification"
+      "devolver": "Revenir à la planification",
+      "noPermitida": "Ce n’est pas possible sur ce projet pour le moment."
     },
     "ficha": {
       "paralizado": "Arrêté · {{count}} jour",

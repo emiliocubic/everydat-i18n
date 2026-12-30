@@ -8160,7 +8160,8 @@
         "pasar_certificacion": "El trabajo de campo ha terminado",
         "cerrar": "El trabajo ha terminado"
       },
-      "devolver": "Devolver a planificación"
+      "devolver": "Devolver a planificación",
+      "noPermitida": "Ahora no se puede hacer en este proyecto."
     },
     "ficha": {
       "paralizado": "Paralizado · {{count}} día",

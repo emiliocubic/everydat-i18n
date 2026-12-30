@@ -8160,7 +8160,8 @@
         "pasar_certificacion": "Field work is finished",
         "cerrar": "The work is finished"
       },
-      "devolver": "Back to planning"
+      "devolver": "Back to planning",
+      "noPermitida": "This can't be done on this project right now."
     },
     "ficha": {
       "paralizado": "Stopped · {{count}} day",
