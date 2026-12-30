@@ -9805,7 +9805,8 @@
       "avisos_revision_dias": "Días de aviso antes de la revisión",
       "avisos_fin_vida": "Avisos de fin de vida",
       "fecha_baja": "Fecha de baja"
-    }
+    },
+    "verDetalle": "Ver el detalle"
   },
   "actuaciones": {
     "panel": {
@@ -10745,7 +10746,10 @@
         "yaCaducada": "Ya caducada",
         "caduca30": "Caduca en 30 días",
         "caduca90": "Caduca en 90 días"
-      }
+      },
+      "plegar": "Plegar los criterios",
+      "desplegar": "Desplegar los criterios",
+      "bloques": "Bloques de criterios"
     },
     "censo": {
       "aria": "Resumen del censo de elementos",
@@ -10997,7 +11001,9 @@
     "aviso": {
       "no_reparable": "No reparable",
       "destruir": "A destruir"
-    }
+    },
+    "abrirFichaEquipo": "Abrir la ficha del equipo",
+    "irAlEmplazamiento": "Ir al emplazamiento"
   },
   "informesDiseno": {
     "proximamente": "Próximamente",
@@ -12835,7 +12841,8 @@
       "eliminadoPor": "Eliminado por",
       "eliminadoAt": "Eliminado",
       "seVacia": "Se borra",
-      "seVaciaTitle": "A partir de ese día se borra de verdad, con sus archivos, y ya no se puede recuperar"
+      "seVaciaTitle": "A partir de ese día se borra de verdad, con sus archivos, y ya no se puede recuperar",
+      "emplCliente": "Emplazamiento y cliente"
     },
     "tipos": {
       "cliente": "Cliente",

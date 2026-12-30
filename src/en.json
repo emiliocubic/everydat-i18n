@@ -9805,7 +9805,8 @@
       "avisos_revision_dias": "Notice days before inspection",
       "avisos_fin_vida": "End-of-life notices",
       "fecha_baja": "Withdrawal date"
-    }
+    },
+    "verDetalle": "View details"
   },
   "actuaciones": {
     "panel": {
@@ -10745,7 +10746,10 @@
         "yaCaducada": "Already expired",
         "caduca30": "Expires within 30 days",
         "caduca90": "Expires within 90 days"
-      }
+      },
+      "plegar": "Collapse the criteria",
+      "desplegar": "Expand the criteria",
+      "bloques": "Criteria groups"
     },
     "censo": {
       "aria": "Item census summary",
@@ -10997,7 +11001,9 @@
     "aviso": {
       "no_reparable": "Not repairable",
       "destruir": "To be destroyed"
-    }
+    },
+    "abrirFichaEquipo": "Open the equipment record",
+    "irAlEmplazamiento": "Go to the site"
   },
   "informesDiseno": {
     "proximamente": "Coming soon",
@@ -12835,7 +12841,8 @@
       "eliminadoPor": "Deleted by",
       "eliminadoAt": "Deleted",
       "seVacia": "Purged on",
-      "seVaciaTitle": "From that day on it is permanently deleted, files included, and can no longer be restored"
+      "seVaciaTitle": "From that day on it is permanently deleted, files included, and can no longer be restored",
+      "emplCliente": "Site and client"
     },
     "tipos": {
       "cliente": "Client",

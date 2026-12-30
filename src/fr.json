@@ -8396,7 +8396,8 @@
       "usuarios_updated": "Utilisateurs du groupe modifiés",
       "acreditaciones_descargadas": "Accréditations téléchargées en ZIP"
     },
-    "via": "via {{nombre}}"
+    "via": "via {{nombre}}",
+    "verDetalle": "Voir le détail"
   },
   "actuaciones": {
     "panel": {
@@ -8910,7 +8911,10 @@
         "yaCaducada": "Déjà expirée",
         "caduca30": "Expire sous 30 jours",
         "caduca90": "Expire sous 90 jours"
-      }
+      },
+      "plegar": "Replier les critères",
+      "desplegar": "Déplier les critères",
+      "bloques": "Groupes de critères"
     },
     "censo": {
       "aria": "Résumé du parc d’éléments",
@@ -9157,7 +9161,9 @@
     "aviso": {
       "no_reparable": "Non réparable",
       "destruir": "À détruire"
-    }
+    },
+    "abrirFichaEquipo": "Ouvrir la fiche de l'équipement",
+    "irAlEmplazamiento": "Aller au site"
   },
   "informesDiseno": {
     "proximamente": "Bientôt",
@@ -10666,7 +10672,8 @@
       "eliminadoPor": "Supprimé par",
       "eliminadoAt": "Supprimé",
       "seVacia": "Purgé le",
-      "seVaciaTitle": "À partir de ce jour, il est supprimé définitivement, fichiers compris, et ne peut plus être restauré"
+      "seVaciaTitle": "À partir de ce jour, il est supprimé définitivement, fichiers compris, et ne peut plus être restauré",
+      "emplCliente": "Site et client"
     },
     "tipos": {
       "cliente": "Client",
