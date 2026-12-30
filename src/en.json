@@ -10215,7 +10215,6 @@
       "volver": "Back",
       "generando": "Generating the PDF in the background. This page updates by itself.",
       "falloEmision": "It could not be issued:",
-      "emitidoAviso": "Issued: version {{codigo}} of {{fecha}}. To correct it, reopen it.",
       "emitidoOk": "Report issued",
       "enColaOk": "Issuing: the PDF is being generated",
       "tabs": {
@@ -10252,8 +10251,7 @@
       "anexosListaHint": "A list with one link per document, which downloads it without signing in.",
       "anexosIncrustadosHint": "Each PDF goes into the report page by page and each image on its own page. Anything else (a DWG, a spreadsheet) goes as a link.",
       "anexosIraComoEnlace": "Will go as a link",
-      "estadoBorrador": "Draft report",
-      "estadoEmitido": "Issued report"
+      "estadoBorrador": "Draft report"
     },
     "contenido": {
       "nRevisiones_one": "{{count}} inspection",
@@ -10412,7 +10410,11 @@
       "firmadaElectronica": "Electronically signed",
       "descargarCorto": "Download",
       "enviar": "Send",
-      "salidasN": "{{n}} PDF files in a ZIP"
+      "salidasN": "{{n}} PDF files in a ZIP",
+      "descargarVersion": "Download {{codigo}}",
+      "desplegar": "Show the details of {{codigo}}",
+      "plegar": "Collapse {{codigo}}",
+      "reabreNota": "Version {{codigo}}, of {{fecha}}. To correct it, reopen the report."
     },
     "emitir": {
       "titulo": "Issue the report",

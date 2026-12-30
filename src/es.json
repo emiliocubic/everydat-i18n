@@ -10215,7 +10215,6 @@
       "volver": "Volver",
       "generando": "Generando el PDF en segundo plano. Esta ficha se actualiza sola.",
       "falloEmision": "No se pudo emitir:",
-      "emitidoAviso": "Emitido: versión {{codigo}} del {{fecha}}. Para corregirlo, reábrelo.",
       "emitidoOk": "Informe emitido",
       "enColaOk": "Emisión en marcha: el PDF se está generando",
       "tabs": {
@@ -10252,8 +10251,7 @@
       "anexosListaHint": "Una lista con un enlace por documento, que lo baja sin entrar en la aplicación.",
       "anexosIncrustadosHint": "Cada PDF entra en el informe página a página y cada imagen en su hoja. Lo demás (un DWG, una hoja de cálculo) va como enlace.",
       "anexosIraComoEnlace": "Irá como enlace",
-      "estadoBorrador": "Informe en borrador",
-      "estadoEmitido": "Informe emitido"
+      "estadoBorrador": "Informe en borrador"
     },
     "contenido": {
       "nRevisiones_one": "{{count}} revisión",
@@ -10412,7 +10410,11 @@
       "firmadaElectronica": "Con firma electrónica",
       "descargarCorto": "Descargar",
       "enviar": "Enviar",
-      "salidasN": "{{n}} PDF en un ZIP"
+      "salidasN": "{{n}} PDF en un ZIP",
+      "descargarVersion": "Descargar {{codigo}}",
+      "desplegar": "Ver el detalle de {{codigo}}",
+      "plegar": "Plegar {{codigo}}",
+      "reabreNota": "Versión {{codigo}}, del {{fecha}}. Para corregirla, reabre el informe."
     },
     "emitir": {
       "titulo": "Emitir el informe",
