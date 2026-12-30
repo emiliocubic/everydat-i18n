@@ -772,7 +772,8 @@
         "casaVacia": "Il n'y a encore personne dans Utilisateurs.",
         "externo": "externe",
         "otros": "Autre personnel de ce client",
-        "vacioCasa": "Personne d'autre que les gens de la maison."
+        "vacioCasa": "Personne d'autre que les gens de la maison.",
+        "sinCoincidencias": "Personne ne correspond à la recherche."
       },
       "quitarMarca": {
         "titulo": "{{nombre}} n'est plus un contact de {{cliente}}",
@@ -8727,7 +8728,8 @@
       "anexosIncrustadosHint": "Chaque PDF entre dans le rapport page par page et chaque image sur sa page. Le reste (un DWG, un tableur) est fourni en lien.",
       "anexosIraComoEnlace": "Sera fourni en lien",
       "estadoBorrador": "Rapport en brouillon",
-      "reabrir": "Rouvrir"
+      "reabrir": "Rouvrir",
+      "cambiosSinGuardar": "Modifications non enregistrées"
     },
     "campos": {
       "firmar": "Signature électronique",

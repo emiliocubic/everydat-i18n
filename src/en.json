@@ -793,7 +793,8 @@
         "casaVacia": "There is nobody in Users yet.",
         "externo": "external",
         "otros": "Other staff of this customer",
-        "vacioCasa": "Nobody besides our own people."
+        "vacioCasa": "Nobody besides our own people.",
+        "sinCoincidencias": "Nobody matches the search."
       },
       "quitarMarca": {
         "titulo": "{{nombre}} is no longer a contact of {{cliente}}",
@@ -3115,7 +3116,8 @@
       "quitarCuerpo_other": "You are about to remove <b>{{count}} customers</b> from the group <b>“{{nombre}}”</b>. This does not delete the customers: it only takes them out of this group.",
       "quitarN": "Remove {{count}}",
       "colCliente": "Client",
-      "datos": "Group details"
+      "datos": "Group details",
+      "quitarNoBorra": "Removing a customer from the group does not delete it."
     },
     "emptyHint": "Create the first group to organise your customers.",
     "confirmarEliminar": "Delete the group “{{nombre}}”? It has no clients."
@@ -10369,7 +10371,7 @@
       "anexos": "Attached files",
       "anexosPendiente": "This is where the files that go with the report will be picked. It comes once document management is finished.",
       "emisionEnvio": "Issuing and sending",
-      "guardarAntes": "Save the parameters before issuing.",
+      "guardarAntes": "Save the changes before issuing.",
       "emitidoReabrir": "Already issued: to issue another version, reopen it.",
       "anexosGuardados": "Appendices saved.",
       "anexoSinNombre": "Appendix",
@@ -10381,7 +10383,8 @@
       "anexosListaHint": "A list with one link per document, which downloads it without signing in.",
       "anexosIncrustadosHint": "Each PDF goes into the report page by page and each image on its own page. Anything else (a DWG, a spreadsheet) goes as a link.",
       "anexosIraComoEnlace": "Will go as a link",
-      "estadoBorrador": "Draft report"
+      "estadoBorrador": "Draft report",
+      "cambiosSinGuardar": "Unsaved changes"
     },
     "contenido": {
       "nRevisiones_one": "{{count}} inspection",

@@ -656,7 +656,8 @@
         "casaVacia": "Aún no hay nadie en Usuarios.",
         "externo": "externo",
         "otros": "Otro personal de este cliente",
-        "vacioCasa": "Nadie más que la gente de la casa."
+        "vacioCasa": "Nadie más que la gente de la casa.",
+        "sinCoincidencias": "Nadie coincide con la búsqueda."
       },
       "quitarMarca": {
         "titulo": "{{nombre}} deja de ser contacto de {{cliente}}",
@@ -3115,7 +3116,8 @@
       "quitarCuerpo_other": "Vas a quitar <b>{{count}} clientes</b> del grupo <b>«{{nombre}}»</b>. Esto no borra los clientes: solo deshace su adscripción a este grupo.",
       "quitarN": "Quitar {{count}}",
       "colCliente": "Cliente",
-      "datos": "Datos del grupo"
+      "datos": "Datos del grupo",
+      "quitarNoBorra": "Quitar un cliente del grupo no lo borra."
     },
     "emptyHint": "Crea el primer grupo para organizar tus clientes.",
     "confirmarEliminar": "¿Eliminar el grupo «{{nombre}}»? No tiene ningún cliente adscrito."
@@ -10369,7 +10371,7 @@
       "anexos": "Archivos anexos",
       "anexosPendiente": "Aquí se buscarán los archivos que acompañan al informe. Llega cuando esté terminada la gestión documental.",
       "emisionEnvio": "Emisión y envío",
-      "guardarAntes": "Guarda los parámetros antes de emitir.",
+      "guardarAntes": "Guarda los cambios antes de emitir.",
       "emitidoReabrir": "Ya está emitido: para emitir otra versión, reábrelo.",
       "anexosGuardados": "Anexos guardados.",
       "anexoSinNombre": "Anexo",
@@ -10381,7 +10383,8 @@
       "anexosListaHint": "Una lista con un enlace por documento, que lo baja sin entrar en la aplicación.",
       "anexosIncrustadosHint": "Cada PDF entra en el informe página a página y cada imagen en su hoja. Lo demás (un DWG, una hoja de cálculo) va como enlace.",
       "anexosIraComoEnlace": "Irá como enlace",
-      "estadoBorrador": "Informe en borrador"
+      "estadoBorrador": "Informe en borrador",
+      "cambiosSinGuardar": "Cambios sin guardar"
     },
     "contenido": {
       "nRevisiones_one": "{{count}} revisión",
