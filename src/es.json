@@ -659,7 +659,9 @@
       "somosNosotros": {
         "si": "Es la propia empresa",
         "ayuda": "Su pestaña Personal enseña a la gente de la casa, que se gestiona en Usuarios. Solo un cliente puede llevar esta marca."
-      }
+      },
+      "motivoNoEliminar_one": "tiene 1 emplazamiento vigente. Si ya no trabajas con él, dalo de baja",
+      "motivoNoEliminar_other": "tiene {{count}} emplazamientos vigentes. Si ya no trabajas con él, dalo de baja"
     },
     "title": "Clientes",
     "subtitle": "Gestión de clientes",
@@ -2433,7 +2435,8 @@
         "sinVista": "Este archivo no se puede ver aquí: descárgalo para abrirlo.",
         "deshacer": "Deshacer"
       },
-      "abrirCliente": "Abrir la ficha de {{nombre}}"
+      "abrirCliente": "Abrir la ficha de {{nombre}}",
+      "motivoNoEliminar": "tiene equipos, aunque estén retirados. Si ya no se trabaja en él, dalo de baja"
     },
     "grupos": {
       "contadores": "Contadores",
@@ -3547,7 +3550,9 @@
             "retirado_por_error": "Estaba en el repositorio por error (duplicado o mal puesto). Sus referencias ya no se ofrecen para altas nuevas, pero se conserva para los equipos, revisiones e informes que ya lo usan.",
             "fabricante_sale": "El fabricante ha salido del repositorio. No entra nada nuevo suyo y lo ya copiado se queda, con sus equipos intactos."
           }
-        }
+        },
+        "motivoNoEliminar_one": "tiene 1 equipo",
+        "motivoNoEliminar_other": "tiene {{count}} equipos"
       },
       "estructura": {
         "titulo": "Componentes",
@@ -4183,7 +4188,10 @@
         "nModelos_other": "{{count}} modelos",
         "noEncontrado": "Este fabricante ya no existe.",
         "noSectorial": "Viene del repositorio sectorial: su nombre se mantiene desde allí."
-      }
+      },
+      "motivoNoEliminar_one": "tiene 1 modelo",
+      "motivoNoEliminar_other": "tiene {{count}} modelos",
+      "motivoSectorial": "viene del repositorio sectorial y se mantiene desde él"
     },
     "tipos": {
       "created": "Tipo creado",
@@ -4342,7 +4350,9 @@
         "nModelos_one": "{{count}} modelo",
         "nModelos_other": "{{count}} modelos",
         "noEncontrado": "Este tipo de elemento ya no existe."
-      }
+      },
+      "motivoNoEliminar_one": "tiene 1 equipo. Para quitarlo, fusiónalo con otro tipo",
+      "motivoNoEliminar_other": "tiene {{count}} equipos. Para quitarlo, fusiónalo con otro tipo"
     },
     "parametros": {
       "grupoMarca": "Marca e idioma",
@@ -8006,7 +8016,8 @@
       "eliminado": "Proyecto eliminado.",
       "propuestaN": "Propuesta nº {{id}}",
       "abrirPropuesta": "Abrir la propuesta",
-      "motivoCancelacion": "Motivo de la cancelación"
+      "motivoCancelacion": "Motivo de la cancelación",
+      "motivoNoEliminar": "tiene trabajo registrado. Si ya no sigue, cancélalo en Ejecución"
     },
     "fichaPropuesta": {
       "titulo": "Propuesta",
@@ -8065,7 +8076,8 @@
       "reactivarConfirm": "La propuesta vuelve a abierta tal como estaba (versiones, validez y probabilidad) y sale otra vez en Futuros › Propuestas. El motivo del descarte queda en el seguimiento. ¿Reactivarla?",
       "reactivarCaducada": "Ojo: su validez ya pasó, así que volverá caducada hasta que le pongas otra.",
       "reactivada": "Propuesta reactivada: vuelve a estar en Futuros.",
-      "presupuestoAyuda": "Se establece en su bloque específico y se copia automáticamente aquí."
+      "presupuestoAyuda": "Se establece en su bloque específico y se copia automáticamente aquí.",
+      "motivoNoEliminar": "tiene versiones o proyectos. Si ya no sigue, descártala"
     },
     "cierre": {
       "inicio": "Fecha de inicio",
@@ -13628,6 +13640,11 @@
   },
   "fichaPagina": {
     "volver": "Volver al listado",
-    "noEncontrada": "No se encuentra esta ficha o no tienes acceso a ella."
+    "noEncontrada": "No se encuentra esta ficha o no tienes acceso a ella.",
+    "cerrar": "Cerrar la ficha",
+    "eliminar": "Eliminar",
+    "recuperar": "Recuperar de la papelera",
+    "noSeElimina": "No se puede eliminar: {{motivo}}",
+    "sinRellenar": "Sin rellenar: {{campos}}"
   }
 }

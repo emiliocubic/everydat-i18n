@@ -795,7 +795,9 @@
       "somosNosotros": {
         "si": "It is our own company",
         "ayuda": "Its Staff tab shows our own people, who are managed in Users. Only one customer can have this mark."
-      }
+      },
+      "motivoNoEliminar_one": "it has 1 current site. If you no longer work with them, deactivate them",
+      "motivoNoEliminar_other": "it has {{count}} current sites. If you no longer work with them, deactivate them"
     },
     "title": "Customers",
     "subtitle": "Customer management",
@@ -2569,7 +2571,8 @@
         "sinVista": "This file can't be viewed here: download it to open it.",
         "deshacer": "Undo"
       },
-      "abrirCliente": "Open {{nombre}}'s record"
+      "abrirCliente": "Open {{nombre}}'s record",
+      "motivoNoEliminar": "it has equipment, even if retired. If it is no longer worked on, deactivate it"
     },
     "grupos": {
       "contadores": "Counters",
@@ -3547,7 +3550,9 @@
             "retirado_por_error": "It was in the repository by mistake (a duplicate or misplaced). Its references are no longer offered for new equipment, but it is kept for the equipment, inspections and reports that already use it.",
             "fabricante_sale": "The manufacturer has left the repository. Nothing new of theirs comes in, and what was already copied stays, with its equipment untouched."
           }
-        }
+        },
+        "motivoNoEliminar_one": "it has 1 item of equipment",
+        "motivoNoEliminar_other": "it has {{count}} items of equipment"
       },
       "estructura": {
         "titulo": "Components",
@@ -4183,7 +4188,10 @@
         "nModelos_other": "{{count}} models",
         "noEncontrado": "This manufacturer no longer exists.",
         "noSectorial": "It comes from the industry repository: its name is maintained there."
-      }
+      },
+      "motivoNoEliminar_one": "it has 1 model",
+      "motivoNoEliminar_other": "it has {{count}} models",
+      "motivoSectorial": "it comes from the sector repository and is maintained there"
     },
     "tipos": {
       "created": "Type created",
@@ -4342,7 +4350,9 @@
         "nModelos_one": "{{count}} model",
         "nModelos_other": "{{count}} models",
         "noEncontrado": "This element type no longer exists."
-      }
+      },
+      "motivoNoEliminar_one": "it has 1 item of equipment. To remove it, merge it with another type",
+      "motivoNoEliminar_other": "it has {{count}} items of equipment. To remove it, merge it with another type"
     },
     "parametros": {
       "grupoMarca": "Brand and language",
@@ -8006,7 +8016,8 @@
       "eliminado": "Project deleted.",
       "propuestaN": "Proposal no. {{id}}",
       "abrirPropuesta": "Open the proposal",
-      "motivoCancelacion": "Cancellation reason"
+      "motivoCancelacion": "Cancellation reason",
+      "motivoNoEliminar": "it has recorded work. If it is not going ahead, cancel it in Execution"
     },
     "fichaPropuesta": {
       "titulo": "Proposal",
@@ -8065,7 +8076,8 @@
       "reactivarConfirm": "The proposal goes back to open as it was (versions, validity and probability) and shows again in Upcoming › Proposals. The reason it was discarded stays in the follow-up. Reactivate it?",
       "reactivarCaducada": "Note: its validity has already passed, so it will come back expired until you give it a new one.",
       "reactivada": "Proposal reactivated: it is back in Upcoming.",
-      "presupuestoAyuda": "It is set in its own block and copied here automatically."
+      "presupuestoAyuda": "It is set in its own block and copied here automatically.",
+      "motivoNoEliminar": "it has versions or projects. If it is not going ahead, discard it"
     },
     "cierre": {
       "inicio": "Start date",
@@ -13628,6 +13640,11 @@
   },
   "fichaPagina": {
     "volver": "Back to the list",
-    "noEncontrada": "This record cannot be found or you do not have access to it."
+    "noEncontrada": "This record cannot be found or you do not have access to it.",
+    "cerrar": "Close the record",
+    "eliminar": "Delete",
+    "recuperar": "Restore from the bin",
+    "noSeElimina": "Cannot be deleted: {{motivo}}",
+    "sinRellenar": "Not filled in: {{campos}}"
   }
 }

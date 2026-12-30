@@ -774,7 +774,9 @@
       "somosNosotros": {
         "si": "C'est notre propre entreprise",
         "ayuda": "Son onglet Personnel affiche les gens de la maison, gérés dans Utilisateurs. Un seul client peut porter cette marque."
-      }
+      },
+      "motivoNoEliminar_one": "il a 1 site en cours. Si vous ne travaillez plus avec lui, désactivez-le",
+      "motivoNoEliminar_other": "il a {{count}} sites en cours. Si vous ne travaillez plus avec lui, désactivez-le"
     },
     "title": "Clients",
     "subtitle": "Gestion des clients",
@@ -2407,7 +2409,8 @@
         "sinVista": "Ce fichier ne peut pas être affiché ici : téléchargez-le pour l’ouvrir.",
         "deshacer": "Annuler"
       },
-      "abrirCliente": "Ouvrir la fiche de {{nombre}}"
+      "abrirCliente": "Ouvrir la fiche de {{nombre}}",
+      "motivoNoEliminar": "il a des équipements, même retirés. S'il n'est plus exploité, désactivez-le"
     },
     "grupos": {
       "contadores": "Compteurs",
@@ -3255,7 +3258,9 @@
             "retirado_por_error": "Il figurait dans le référentiel par erreur (doublon ou mal classé). Ses références ne sont plus proposées pour de nouveaux équipements, mais il est conservé pour les équipements, vérifications et rapports qui l'utilisent déjà.",
             "fabricante_sale": "Le fabricant a quitté le référentiel. Rien de nouveau de sa part n'arrive, et ce qui a déjà été copié reste, avec ses équipements intacts."
           }
-        }
+        },
+        "motivoNoEliminar_one": "il a 1 équipement",
+        "motivoNoEliminar_other": "il a {{count}} équipements"
       },
       "estructura": {
         "titulo": "Composants",
@@ -4004,7 +4009,9 @@
       "revisionesNota": "Pour information. Les différentes vérifications et leur périodicité se gèrent dans Configuration › <0>Paramètres techniques › Vérifications</0>.",
       "fechasNota": "Pour information. Ces paramètres de dates de référence se modifient dans Configuration › <0>Paramètres techniques › Équipements et systèmes</0>.",
       "epiAviso": "Les EPI ne s'installent pas : à l'enregistrement, la date d'installation sera retirée de ce type. Les équipements qui l'ont déjà la conservent, mais elle n'est plus affichée ni utilisée.",
-      "soloGestionCatalogo": "(uniquement les utilisateurs autorisés à gérer le catalogue)"
+      "soloGestionCatalogo": "(uniquement les utilisateurs autorisés à gérer le catalogue)",
+      "motivoNoEliminar_one": "il a 1 équipement. Pour le supprimer, fusionnez-le avec un autre type",
+      "motivoNoEliminar_other": "il a {{count}} équipements. Pour le supprimer, fusionnez-le avec un autre type"
     },
     "parametros": {
       "grupoMarca": "Marque et langue",
@@ -6895,7 +6902,8 @@
       "eliminado": "Projet supprimé.",
       "propuestaN": "Proposition n° {{id}}",
       "abrirPropuesta": "Ouvrir la proposition",
-      "motivoCancelacion": "Motif de l’annulation"
+      "motivoCancelacion": "Motif de l’annulation",
+      "motivoNoEliminar": "il a du travail enregistré. S'il ne se poursuit pas, annulez-le dans Exécution"
     },
     "fichaPropuesta": {
       "titulo": "Proposition",
@@ -6954,7 +6962,8 @@
       "reactivarConfirm": "La proposition redevient ouverte telle qu'elle était (versions, validité et probabilité) et réapparaît dans À venir › Propositions. Le motif de l'abandon reste dans le suivi. La réactiver ?",
       "reactivarCaducada": "Attention : sa validité est déjà dépassée, elle reviendra donc expirée tant que vous ne lui en donnerez pas une autre.",
       "reactivada": "Proposition réactivée : elle est de nouveau dans À venir.",
-      "presupuestoAyuda": "Il se définit dans son bloc dédié et se copie ici automatiquement."
+      "presupuestoAyuda": "Il se définit dans son bloc dédié et se copie ici automatiquement.",
+      "motivoNoEliminar": "elle a des versions ou des projets. Si elle ne se poursuit pas, écartez-la"
     },
     "cierre": {
       "inicio": "Date de début",
