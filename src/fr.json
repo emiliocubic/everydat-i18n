@@ -1838,7 +1838,11 @@
         "sinResultados": "Aucun résultat",
         "seleccionadas": "{{count}} sélectionnés",
         "hint": "L'utilisateur ne verra que ces comptes, ceux de ses groupes et les sites isolés (un site précis, sans les autres de son client).",
-        "guardarPrimero": "Enregistre l'utilisateur pour pouvoir lui attribuer des comptes."
+        "guardarPrimero": "Enregistre l'utilisateur pour pouvoir lui attribuer des comptes.",
+        "cargando": "Ses comptes attribués sont encore en cours de chargement : attends un instant et enregistre à nouveau.",
+        "errorCargar": "Ses comptes attribués n'ont pas pu être chargés, ils ne sont donc pas enregistrés : ferme la fiche et rouvre-la.",
+        "ocultas_one": "Il a aussi {{count}} compte hors de ton périmètre : tu ne le vois pas et il est conservé à l'enregistrement.",
+        "ocultas_other": "Il a aussi {{count}} comptes hors de ton périmètre : tu ne les vois pas et ils sont conservés à l'enregistrement."
       },
       "colaboradorQueHace": "Travaille sur le terrain avec l'application : enregistre des équipements, ouvre, note et clôture des contrôles, consigne des interventions et téléverse des documents. Il n'annule pas les contrôles, ne supprime pas d'équipements et ne certifie pas.",
       "alcanceColaboradorHelp": "Sans comptes assignés, il ne voit rien : le collaborateur n'atteint que ce qui lui est partagé ici et les projets où il est affecté.",

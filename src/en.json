@@ -1992,7 +1992,11 @@
         "sinResultados": "No results",
         "seleccionadas": "{{count}} selected",
         "hint": "The user will only see these accounts, those of their groups and the individual sites (one specific site, not the rest of its client's).",
-        "guardarPrimero": "Save the user first to assign accounts."
+        "guardarPrimero": "Save the user first to assign accounts.",
+        "cargando": "Their assigned accounts are still loading: wait a moment and save again.",
+        "errorCargar": "Their assigned accounts could not be loaded, so they are not saved: close the record and open it again.",
+        "ocultas_one": "They also have {{count}} account outside your scope: you cannot see it and it is kept when saving.",
+        "ocultas_other": "They also have {{count}} accounts outside your scope: you cannot see them and they are kept when saving."
       },
       "colaboradorQueHace": "Works in the field from the app: registers equipment, opens, scores and closes inspections, logs interventions and uploads documents. Cannot void inspections, delete equipment or certify.",
       "alcanceColaboradorHelp": "With no accounts assigned they see nothing: a collaborator only reaches what is shared here and the projects they are put on.",

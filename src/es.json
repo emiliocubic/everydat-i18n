@@ -1856,7 +1856,11 @@
         "sinResultados": "Sin resultados",
         "seleccionadas": "{{count}} seleccionadas",
         "hint": "El usuario verá solo estas cuentas, las de sus grupos y los emplazamientos sueltos (una obra concreta, sin el resto de las de su cliente).",
-        "guardarPrimero": "Guarda el usuario para poder asignarle cuentas."
+        "guardarPrimero": "Guarda el usuario para poder asignarle cuentas.",
+        "cargando": "Aún se están cargando sus cuentas asignadas: espera un momento y vuelve a guardar.",
+        "errorCargar": "No se han podido cargar sus cuentas asignadas, así que no se guardan: cierra la ficha y vuelve a abrirla.",
+        "ocultas_one": "Tiene además {{count}} cuenta fuera de tu alcance: no la ves y se conserva al guardar.",
+        "ocultas_other": "Tiene además {{count}} cuentas fuera de tu alcance: no las ves y se conservan al guardar."
       },
       "colaboradorQueHace": "Trabaja en campo con la app: da de alta equipos, abre, puntúa y cierra revisiones, anota actuaciones y sube documentos. No anula revisiones, no borra equipos y no certifica.",
       "alcanceColaboradorHelp": "Sin cuentas asignadas no ve nada: el colaborador solo alcanza lo que se le comparte aquí y los proyectos en los que se le mete en el equipo.",
