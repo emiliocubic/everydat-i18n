@@ -1257,7 +1257,7 @@
     "ficha": {
       "aria": "Item record",
       "tab": {
-        "caract": "Details and status",
+        "caract": "Details",
         "normativa": "Standards",
         "historial": "History",
         "componentes": "Components",
@@ -1337,7 +1337,11 @@
       "checklistsDeSerie": "default",
       "checklistsNinguno": "None: inspected without a checklist",
       "serie": "Serial no. {{serie}}",
-      "acciones": "Item actions"
+      "acciones": "Item actions",
+      "sinFoto": "No photo",
+      "sinNotas": "No notes",
+      "notasSoloEquipo": "Only your team can see them.",
+      "datosTecnicos": "Technical data"
     },
     "fecha": {
       "fabricacion": "Manufacture",

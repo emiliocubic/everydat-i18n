@@ -1175,7 +1175,7 @@
     "ficha": {
       "aria": "Fiche de l'élément",
       "tab": {
-        "caract": "Caractéristiques et état",
+        "caract": "Caractéristiques",
         "normativa": "Normes",
         "historial": "Historique",
         "componentes": "Composants"
@@ -1236,7 +1236,11 @@
       "checklistsDeSerie": "par défaut",
       "checklistsNinguno": "Aucune : vérifié sans checklist",
       "serie": "N° de série {{serie}}",
-      "acciones": "Actions de l'équipement"
+      "acciones": "Actions de l'équipement",
+      "sinFoto": "Pas de photo",
+      "sinNotas": "Aucune note",
+      "notasSoloEquipo": "Visibles uniquement par votre équipe.",
+      "datosTecnicos": "Données techniques"
     },
     "fecha": {
       "fabricacion": "Fabrication",

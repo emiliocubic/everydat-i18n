@@ -1120,7 +1120,7 @@
     "ficha": {
       "aria": "Ficha del elemento",
       "tab": {
-        "caract": "Características y estado",
+        "caract": "Características",
         "normativa": "Normativa",
         "historial": "Historial",
         "componentes": "Componentes",
@@ -1184,8 +1184,8 @@
       "buscarOtroModelo": "Buscar otro modelo",
       "veredicto": "Veredicto",
       "veredictoPor": {
-        "revision": "por la revisión del {{fecha}}",
-        "incidencia": "por la incidencia del {{fecha}}"
+        "revision": "en la revisión del {{fecha}}",
+        "incidencia": "en la incidencia del {{fecha}}"
       },
       "imagenOrigen": {
         "modelo": "Imagen de su modelo",
@@ -1200,7 +1200,11 @@
       "checklistsDeSerie": "de serie",
       "checklistsNinguno": "Ninguno: se revisa sin checklist",
       "serie": "N.º de serie {{serie}}",
-      "acciones": "Acciones del elemento"
+      "acciones": "Acciones del elemento",
+      "sinFoto": "Sin foto",
+      "sinNotas": "Sin notas",
+      "notasSoloEquipo": "Solo las ve tu equipo.",
+      "datosTecnicos": "Datos técnicos"
     },
     "fecha": {
       "fabricacion": "Fabricación",
