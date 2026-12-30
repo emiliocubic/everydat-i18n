@@ -3612,7 +3612,8 @@
           "sinEnlace": "No link",
           "normas": "Standards",
           "normasHint": "With none selected, the model inherits those of its type.",
-          "delRepositorio": "It comes from the sector repository. If something is wrong, ask Cubic to fix it."
+          "delRepositorio": "It comes from the sector repository. If something is wrong, ask Cubic to fix it.",
+          "normasSon": "Standards are"
         },
         "docs": {
           "title": "Documentation",

@@ -3612,7 +3612,8 @@
           "sinEnlace": "Sin enlace",
           "normas": "Normas",
           "normasHint": "Sin ninguna seleccionada, el modelo hereda las de su tipo.",
-          "delRepositorio": "Viene del repositorio sectorial. Si algo está mal, pídeselo a Cubic."
+          "delRepositorio": "Viene del repositorio sectorial. Si algo está mal, pídeselo a Cubic.",
+          "normasSon": "Las normas son"
         },
         "docs": {
           "title": "Documentación",

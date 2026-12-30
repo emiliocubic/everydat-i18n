@@ -3323,7 +3323,8 @@
           "sinEnlace": "Aucun lien",
           "normas": "Normes",
           "normasHint": "Si aucune n’est sélectionnée, le modèle hérite de celles de son type.",
-          "delRepositorio": "Il vient du référentiel sectoriel. Si quelque chose est incorrect, demandez-le à Cubic."
+          "delRepositorio": "Il vient du référentiel sectoriel. Si quelque chose est incorrect, demandez-le à Cubic.",
+          "normasSon": "Les normes sont"
         },
         "docs": {
           "title": "Documentation",
