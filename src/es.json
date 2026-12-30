@@ -13208,7 +13208,9 @@
       "descarga": "Descarga",
       "anexos": "Anexos",
       "descargarAnexo": "Descargar {{nombre}}",
-      "sinCuerpoContrasena": "Este correo lleva el enlace para poner la contraseña, así que su texto no se guarda."
+      "sinCuerpoContrasena": "Este correo lleva el enlace para poner la contraseña, así que su texto no se guarda.",
+      "intentoCuando": "Cuándo",
+      "intentoQue": "Qué pasó"
     },
     "sinEnvios": "Sin envíos todavía",
     "descargado_one": "descargado el {{fecha}}",

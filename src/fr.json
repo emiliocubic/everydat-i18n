@@ -11069,7 +11069,9 @@
       "descarga": "Téléchargement",
       "anexos": "Annexes",
       "descargarAnexo": "Télécharger {{nombre}}",
-      "sinCuerpoContrasena": "Cet e-mail contient le lien pour définir le mot de passe : son texte n'est donc pas conservé."
+      "sinCuerpoContrasena": "Cet e-mail contient le lien pour définir le mot de passe : son texte n'est donc pas conservé.",
+      "intentoCuando": "Quand",
+      "intentoQue": "Ce qui s’est passé"
     },
     "sinEnvios": "Pas encore envoyé",
     "descargado_one": "téléchargé le {{fecha}}",

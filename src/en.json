@@ -13208,7 +13208,9 @@
       "descarga": "Download",
       "anexos": "Annexes",
       "descargarAnexo": "Download {{nombre}}",
-      "sinCuerpoContrasena": "This email carries the link to set the password, so its text is not stored."
+      "sinCuerpoContrasena": "This email carries the link to set the password, so its text is not stored.",
+      "intentoCuando": "When",
+      "intentoQue": "What happened"
     },
     "sinEnvios": "Not sent yet",
     "descargado_one": "downloaded on {{fecha}}",
