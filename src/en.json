@@ -1209,8 +1209,12 @@
         "sin_cobertura_one": "with no next inspection date covering it",
         "sin_cobertura_other": "with no next inspection date covering them",
         "referencia_baja_one": "with a permanently withdrawn reference: it should not stay in use",
-        "referencia_baja_other": "with a permanently withdrawn reference: they should not stay in use"
-      }
+        "referencia_baja_other": "with a permanently withdrawn reference: they should not stay in use",
+        "antes_revision_one": "expires or reaches end of life before its next inspection",
+        "antes_revision_other": "expire or reach end of life before their next inspection"
+      },
+      "accesoRapido": "Quick access",
+      "accesoPlaceholder": "Type, brand, model or serial no.…"
     },
     "lote": {
       "motivo": "Reason",
@@ -2883,7 +2887,11 @@
       "aplicar": "Apply",
       "planPeriodicidad": "Every",
       "planPeriodicidadAria": "Inspection interval, in months",
-      "planMeses": "months"
+      "planMeses": "months",
+      "noMoverRaiz": "The site does not move: pick a folder",
+      "yaPrimera": "It is already the first at its level",
+      "yaUltima": "It is already the last at its level",
+      "colProxRevCorta": "Next insp."
     },
     "zona": {
       "promoverTitulo": "Create a sub-zone",
@@ -2932,7 +2940,8 @@
       "pendientesRama_other": "{{count}} items to inspect in this branch",
       "ramaCompleta": "Inspection completed in this branch",
       "pendienteFila": "Pending inspection in the running project",
-      "revisadoFila": "Inspected in the running project"
+      "revisadoFila": "Inspected in the running project",
+      "nodoVacio": "This folder has no equipment to put under inspection"
     },
     "dentroDe": "It will be created inside \"{{nombre}}\"",
     "dentroDeRaiz": "It will be created at the root of \"{{nombre}}\"",
@@ -13554,6 +13563,11 @@
       "anulada": "Cancelled: {{motivo}}",
       "anuladaOk": "Form {{codigo}} cancelled",
       "sinHoja": "no form"
+    },
+    "asignado": {
+      "titulo": "Assigned to",
+      "noAsignable": "Equipment that is unfit, retired, overdue or past its service life is not assigned",
+      "antes": "Worn before by"
     }
   },
   "firma": {
@@ -13564,11 +13578,6 @@
   "portal": {
     "shell": {
       "raiz": "Customer portal",
-    },
-    "asignado": {
-      "titulo": "Assigned to",
-      "noAsignable": "Equipment that is unfit, retired, overdue or past its service life is not assigned",
-      "antes": "Worn before by"
       "pie": "Customer portal",
       "menu": "Open or close the menu",
       "cerrarMenu": "Close the menu",

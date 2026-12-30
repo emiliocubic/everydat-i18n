@@ -1127,8 +1127,12 @@
         "sin_cobertura_one": "sans date de prochain contrôle qui le couvre",
         "sin_cobertura_other": "sans date de prochain contrôle qui les couvre",
         "referencia_baja_one": "avec la référence retirée définitivement : il ne devrait plus être utilisé",
-        "referencia_baja_other": "avec la référence retirée définitivement : ils ne devraient plus être utilisés"
-      }
+        "referencia_baja_other": "avec la référence retirée définitivement : ils ne devraient plus être utilisés",
+        "antes_revision_one": "expire ou atteint sa fin de vie avant son prochain contrôle",
+        "antes_revision_other": "expirent ou atteignent leur fin de vie avant leur prochain contrôle"
+      },
+      "accesoRapido": "Accès rapide",
+      "accesoPlaceholder": "Type, marque, modèle ou n° de série…"
     },
     "lote": {
       "motivo": "Motif",
@@ -2688,7 +2692,11 @@
       "planAplicarModo": "Valider",
       "planPeriodicidad": "Tous les",
       "planPeriodicidadAria": "Périodicité de la vérification, en mois",
-      "planMeses": "mois"
+      "planMeses": "mois",
+      "noMoverRaiz": "Le site ne se déplace pas : choisissez un dossier",
+      "yaPrimera": "C'est déjà le premier de son niveau",
+      "yaUltima": "C'est déjà le dernier de son niveau",
+      "colProxRevCorta": "Proch. contr."
     },
     "zona": {
       "promoverTitulo": "Créer une sous-zone",
@@ -2731,7 +2739,8 @@
       "pendientesRama_other": "{{count}} équipements à contrôler dans cette branche",
       "ramaCompleta": "Contrôle terminé dans cette branche",
       "pendienteFila": "En attente de contrôle dans le projet en cours",
-      "revisadoFila": "Contrôlé dans le projet en cours"
+      "revisadoFila": "Contrôlé dans le projet en cours",
+      "nodoVacio": "Ce dossier n'a aucun équipement à mettre en contrôle"
     },
     "dentroDe": "Sera créé dans « {{nombre}} »",
     "dentroDeRaiz": "Sera créé à la racine de « {{nombre}} »",
@@ -11324,6 +11333,11 @@
       "anulada": "Annulée : {{motivo}}",
       "anuladaOk": "Fiche {{codigo}} annulée",
       "sinHoja": "sans fiche"
+    },
+    "asignado": {
+      "titulo": "Attribué à",
+      "noAsignable": "Un équipement inapte, retiré, à la révision expirée ou en fin de vie n'est pas attribué",
+      "antes": "Porté auparavant par"
     }
   },
   "firma": {
@@ -11332,8 +11346,3 @@
     "recuadro": "Zone de signature"
   }
 }
-    },
-    "asignado": {
-      "titulo": "Attribué à",
-      "noAsignable": "Un équipement inapte, retiré, à la révision expirée ou en fin de vie n'est pas attribué",
-      "antes": "Porté auparavant par"

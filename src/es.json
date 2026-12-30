@@ -1073,8 +1073,12 @@
         "sin_cobertura_one": "sin fecha de próxima revisión que lo cubra",
         "sin_cobertura_other": "sin fecha de próxima revisión que los cubra",
         "referencia_baja_one": "con la referencia dada de baja definitiva: no debería seguir en uso",
-        "referencia_baja_other": "con la referencia dada de baja definitiva: no deberían seguir en uso"
-      }
+        "referencia_baja_other": "con la referencia dada de baja definitiva: no deberían seguir en uso",
+        "antes_revision_one": "caduca o llega a fin de vida antes de su próxima revisión",
+        "antes_revision_other": "caducan o llegan a fin de vida antes de su próxima revisión"
+      },
+      "accesoRapido": "Acceso rápido",
+      "accesoPlaceholder": "Tipo, marca, modelo o n.º de serie…"
     },
     "lote": {
       "motivo": "Motivo",
@@ -2747,7 +2751,11 @@
       "aplicar": "Aplicar",
       "planPeriodicidad": "Cada",
       "planPeriodicidadAria": "Periodicidad de la revisión, en meses",
-      "planMeses": "meses"
+      "planMeses": "meses",
+      "noMoverRaiz": "El emplazamiento no se mueve: elige una carpeta",
+      "yaPrimera": "Ya es la primera de su nivel",
+      "yaUltima": "Ya es la última de su nivel",
+      "colProxRevCorta": "Próx. rev."
     },
     "zona": {
       "promoverTitulo": "Crear una sub-zona",
@@ -2796,7 +2804,8 @@
       "pendientesRama_other": "{{count}} equipos por revisar en esta rama",
       "ramaCompleta": "Revisión completada en esta rama",
       "pendienteFila": "Pendiente de revisar en el proyecto en marcha",
-      "revisadoFila": "Revisado en el proyecto en marcha"
+      "revisadoFila": "Revisado en el proyecto en marcha",
+      "nodoVacio": "Esta carpeta no tiene equipos que poner en revisión"
     },
     "dentroDe": "Se creará dentro de «{{nombre}}»",
     "dentroDeRaiz": "Se creará en la raíz de «{{nombre}}»",
@@ -13554,6 +13563,11 @@
       "anulada": "Anulada: {{motivo}}",
       "anuladaOk": "Hoja {{codigo}} anulada",
       "sinHoja": "sin hoja"
+    },
+    "asignado": {
+      "titulo": "Asignado a",
+      "noAsignable": "No se asigna un equipo no apto, retirado, caducado o con la vida útil agotada",
+      "antes": "Lo llevaron antes"
     }
   },
   "firma": {
@@ -13564,11 +13578,6 @@
   "portal": {
     "shell": {
       "raiz": "Portal cliente",
-    },
-    "asignado": {
-      "titulo": "Asignado a",
-      "noAsignable": "No se asigna un equipo no apto, retirado, caducado o con la vida útil agotada",
-      "antes": "Lo llevaron antes"
       "pie": "Portal cliente",
       "menu": "Abrir o cerrar el menú",
       "cerrarMenu": "Cerrar el menú",
