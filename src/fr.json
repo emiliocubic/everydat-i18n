@@ -1512,7 +1512,8 @@
       "anadirSeleccionConfirm": "Les équipements individuels seront ajoutés à l'ensemble inclus dans la sélection. Voulez-vous continuer ?",
       "formaParte": "Fait partie de l'ensemble",
       "deN_one": "Ensemble de {{count}} équipement",
-      "deN_other": "Ensemble de {{count}} équipements"
+      "deN_other": "Ensemble de {{count}} équipements",
+      "editando": "Édition de l'ensemble"
     },
     "tabla": {
       "buscar": "Rechercher par type, marque, modèle, n° de série ou localisation…",

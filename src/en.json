@@ -1617,7 +1617,8 @@
       "anadirSeleccionConfirm": "The individual items will be added to the set included in the selection. Do you want to continue?",
       "formaParte": "Part of the set",
       "deN_one": "Set of {{count}} item",
-      "deN_other": "Set of {{count}} items"
+      "deN_other": "Set of {{count}} items",
+      "editando": "Editing the set"
     },
     "tabla": {
       "buscar": "Search by type, brand, model, serial no. or location…",

@@ -1480,7 +1480,8 @@
       "anadirSeleccionConfirm": "Se añadirán los equipos individuales al conjunto incluido en la selección. ¿Desea continuar?",
       "formaParte": "Forma parte del conjunto",
       "deN_one": "Conjunto de {{count}} equipo",
-      "deN_other": "Conjunto de {{count}} equipos"
+      "deN_other": "Conjunto de {{count}} equipos",
+      "editando": "Editando el conjunto"
     },
     "tabla": {
       "buscar": "Buscar por tipo, marca, modelo, n.º de serie o localización…",
