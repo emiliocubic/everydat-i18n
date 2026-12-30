@@ -730,7 +730,10 @@
       "activo": "Activo",
       "potencial": "Potencial",
       "baja": "Baja",
-      "sinBajas": "Activos y potenciales"
+      "sinBajas": "Activos y potenciales",
+      "filtroActivos": "Activos",
+      "filtroPotenciales": "Potenciales",
+      "filtroBajas": "De baja"
     },
     "nuevo": {
       "creado": "Cliente creado.",
@@ -2273,7 +2276,11 @@
       "operativos": "Activo + Potencial",
       "activo": "Activo",
       "potencial": "Potencial",
-      "baja": "Baja"
+      "baja": "Baja",
+      "filtroOperativos": "Activos y potenciales",
+      "filtroActivos": "Activos",
+      "filtroPotenciales": "Potenciales",
+      "filtroBajas": "De baja"
     },
     "rol": {
       "contratista": "Contratista",
@@ -3037,7 +3044,8 @@
     "bulkSelected_one": "{{n}} seleccionado",
     "nombreVistaFalta": "Escribe un nombre para la vista",
     "exportEnCurso": "Espera a que termine la exportación en curso",
-    "resetViewNo": "Nada que restablecer: el listado ya está en su vista de serie"
+    "resetViewNo": "Nada que restablecer: el listado ya está en su vista de serie",
+    "celdaUsuario": "Usuario"
   },
   "gruposClientes": {
     "title": "Grupos de clientes",

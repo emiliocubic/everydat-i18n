@@ -548,7 +548,8 @@
     "bulkSelected_one": "{{n}} sélectionné",
     "nombreVistaFalta": "Saisissez un nom pour la vue",
     "exportEnCurso": "Attendez la fin de l'export en cours",
-    "resetViewNo": "Rien à réinitialiser : la liste est déjà dans sa vue par défaut"
+    "resetViewNo": "Rien à réinitialiser : la liste est déjà dans sa vue par défaut",
+    "celdaUsuario": "Utilisateur"
   },
   "roles": {
     "title": "Rôles",
@@ -839,7 +840,10 @@
       "activo": "Actif",
       "potencial": "Prospect",
       "baja": "Inactif",
-      "sinBajas": "Actifs et prospects"
+      "sinBajas": "Actifs et prospects",
+      "filtroActivos": "Actifs",
+      "filtroPotenciales": "Prospects",
+      "filtroBajas": "Inactifs"
     },
     "nuevo": {
       "creado": "Client créé.",
@@ -2255,7 +2259,11 @@
       "operativos": "Actif + Potentiel",
       "activo": "Actif",
       "potencial": "Potentiel",
-      "baja": "Inactif"
+      "baja": "Inactif",
+      "filtroOperativos": "Actifs et potentiels",
+      "filtroActivos": "Actifs",
+      "filtroPotenciales": "Potentiels",
+      "filtroBajas": "Inactifs"
     },
     "rol": {
       "contratista": "Contractant",

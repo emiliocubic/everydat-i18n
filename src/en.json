@@ -560,7 +560,8 @@
     "bulkSelected_one": "{{n}} selected",
     "nombreVistaFalta": "Type a name for the view",
     "exportEnCurso": "Wait for the current export to finish",
-    "resetViewNo": "Nothing to reset: the list is already in its default view"
+    "resetViewNo": "Nothing to reset: the list is already in its default view",
+    "celdaUsuario": "User"
   },
   "roles": {
     "title": "Roles",
@@ -866,7 +867,10 @@
       "activo": "Active",
       "potencial": "Prospect",
       "baja": "Inactive",
-      "sinBajas": "Active and prospects"
+      "sinBajas": "Active and prospects",
+      "filtroActivos": "Active",
+      "filtroPotenciales": "Prospects",
+      "filtroBajas": "Inactive"
     },
     "nuevo": {
       "creado": "Client created.",
@@ -2409,7 +2413,11 @@
       "operativos": "Active + Prospective",
       "activo": "Active",
       "potencial": "Prospective",
-      "baja": "Inactive"
+      "baja": "Inactive",
+      "filtroOperativos": "Active and prospective",
+      "filtroActivos": "Active",
+      "filtroPotenciales": "Prospective",
+      "filtroBajas": "Inactive"
     },
     "rol": {
       "contratista": "Contractor",
