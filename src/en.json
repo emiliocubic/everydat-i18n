@@ -2735,7 +2735,18 @@
       "crearN_other": "Create {{count}} projects",
       "creados_one": "{{count}} project created in progress · {{equipos}} items received at the office",
       "creados_other": "{{count}} projects created in progress, one per site · {{equipos}} items received at the office",
-      "verProyectos": "See projects in progress"
+      "verProyectos": "See projects in progress",
+      "caidos_one": "{{count}} item in the basket is no longer in service, was deleted or is no longer visible to you: it has been removed",
+      "caidos_other": "{{count}} items in the basket are no longer in service, were deleted or are no longer visible to you: they have been removed",
+      "movidos_one": "{{count}} item has moved to another site: it goes in that site's group",
+      "movidos_other": "{{count}} items have moved to another site: they go in their current site's group",
+      "noLeidos_one": "{{count}} item in the basket could not be read",
+      "noLeidos_other": "{{count}} items in the basket could not be read",
+      "noLeidosMotivo": "Some items in the basket have not been read: retry or remove them",
+      "reintentar": "Retry",
+      "quitarNoLeidos": "Remove them",
+      "variosConConjuntos": "{{count}} items or sets carry that code: choose one from the list",
+      "conjunto": "Set"
     },
     "modoRevision": {
       "titulo": "Inspection mode",
@@ -5847,8 +5858,8 @@
           "poner_en_revision_todo": "Put the whole site {{emplazamiento}} under inspection {{cuando}}",
           "poner_en_revision_hoy": "from today",
           "poner_en_revision_el": "from {{fecha}}",
-          "recibir_en_oficina_one": "Receive {{count}} item of site {{emplazamiento}} at the office{{detalle}}",
-          "recibir_en_oficina_other": "Receive {{count}} items of site {{emplazamiento}} at the office{{detalle}}",
+          "recibir_en_oficina_one": "Receive {{count}} item at the office{{detalle}}: opens a project at its site",
+          "recibir_en_oficina_other": "Receive {{count}} items at the office{{detalle}}: opens one project per site",
           "recibir_en_oficina_reparar_one": "{{count}} to repair",
           "recibir_en_oficina_reparar_other": "{{count}} to repair",
           "recibir_en_oficina_instalar_one": "{{count}} to install",
@@ -6636,7 +6647,11 @@
             "revision": "inspection",
             "reparacion": "repair",
             "instalacion": "installation"
-          }
+          },
+          "nacen_one": "{{count}} project opens: {{lista}}",
+          "nacen_other": "{{count}} projects open, one per site: {{lista}}",
+          "proyectoDe_one": "{{emplazamiento}} ({{count}} item)",
+          "proyectoDe_other": "{{emplazamiento}} ({{count}} items)"
         },
         "papelera": {
           "papelera": "It goes to the bin: it can be restored",

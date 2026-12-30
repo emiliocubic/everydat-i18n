@@ -2599,7 +2599,18 @@
       "crearN_other": "Crear {{count}} proyectos",
       "creados_one": "{{count}} proyecto creado en curso · {{equipos}} equipos recibidos en oficina",
       "creados_other": "{{count}} proyectos creados en curso, uno por emplazamiento · {{equipos}} equipos recibidos en oficina",
-      "verProyectos": "Ver proyectos en curso"
+      "verProyectos": "Ver proyectos en curso",
+      "caidos_one": "{{count}} equipo de la cesta ya no está en servicio, se ha borrado o ya no lo ves: se ha quitado",
+      "caidos_other": "{{count}} equipos de la cesta ya no están en servicio, se han borrado o ya no los ves: se han quitado",
+      "movidos_one": "{{count}} equipo ha cambiado de emplazamiento: va en el grupo del de ahora",
+      "movidos_other": "{{count}} equipos han cambiado de emplazamiento: van en el grupo del de ahora",
+      "noLeidos_one": "No se ha podido leer {{count}} equipo de la cesta",
+      "noLeidos_other": "No se han podido leer {{count}} equipos de la cesta",
+      "noLeidosMotivo": "Hay equipos de la cesta sin leer: reinténtalo o quítalos",
+      "reintentar": "Reintentar",
+      "quitarNoLeidos": "Quitarlos",
+      "variosConConjuntos": "Ese código lo llevan {{count}} equipos o conjuntos: elige cuál en la lista",
+      "conjunto": "Conjunto"
     },
     "modoRevision": {
       "titulo": "Modo de revisión",
@@ -5847,8 +5858,8 @@
           "poner_en_revision_todo": "Poner en revisión el emplazamiento {{emplazamiento}} entero {{cuando}}",
           "poner_en_revision_hoy": "desde hoy",
           "poner_en_revision_el": "a partir del {{fecha}}",
-          "recibir_en_oficina_one": "Recibir en oficina {{count}} equipo del emplazamiento {{emplazamiento}}{{detalle}}",
-          "recibir_en_oficina_other": "Recibir en oficina {{count}} equipos del emplazamiento {{emplazamiento}}{{detalle}}",
+          "recibir_en_oficina_one": "Recibir en oficina {{count}} equipo{{detalle}}: abre un proyecto en su emplazamiento",
+          "recibir_en_oficina_other": "Recibir en oficina {{count}} equipos{{detalle}}: abre un proyecto por cada emplazamiento",
           "recibir_en_oficina_reparar_one": "{{count}} a reparar",
           "recibir_en_oficina_reparar_other": "{{count}} a reparar",
           "recibir_en_oficina_instalar_one": "{{count}} a instalar",
@@ -6636,7 +6647,11 @@
             "revision": "revisión",
             "reparacion": "reparación",
             "instalacion": "instalación"
-          }
+          },
+          "nacen_one": "Nace {{count}} proyecto: {{lista}}",
+          "nacen_other": "Nacen {{count}} proyectos, uno por emplazamiento: {{lista}}",
+          "proyectoDe_one": "{{emplazamiento}} ({{count}} equipo)",
+          "proyectoDe_other": "{{emplazamiento}} ({{count}} equipos)"
         },
         "papelera": {
           "papelera": "Va a la papelera: se puede recuperar",
