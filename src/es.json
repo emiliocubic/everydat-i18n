@@ -7370,7 +7370,9 @@
       "proyecto": "Proyecto",
       "verPropuesta": "Ver propuesta",
       "nActuaciones_one": "{{count}} actuación",
-      "nActuaciones_other": "{{count}} actuaciones"
+      "nActuaciones_other": "{{count}} actuaciones",
+      "colDocumento": "Documento",
+      "colTamano": "Tamaño"
     },
     "planificacion": {
       "ventana": "Ventana de ejecución",
@@ -7481,7 +7483,9 @@
       "sinEquipos": "No hay equipos de trabajo.",
       "equipoSinPersonas": "Sin personas que asignar",
       "principalTip": "Principal: responde del proyecto, sale en los listados y cuenta para arrancarlo",
-      "asignarCorto": "Asignar"
+      "asignarCorto": "Asignar",
+      "colPersona": "Persona",
+      "colRol": "Rol en proyecto"
     },
     "ejecucion": {
       "kpiRevisiones": "Revisiones",

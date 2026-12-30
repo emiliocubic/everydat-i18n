@@ -6299,7 +6299,9 @@
       "proyecto": "Projet",
       "verPropuesta": "Voir la proposition",
       "nActuaciones_one": "{{count}} intervention",
-      "nActuaciones_other": "{{count}} interventions"
+      "nActuaciones_other": "{{count}} interventions",
+      "colDocumento": "Document",
+      "colTamano": "Taille"
     },
     "planificacion": {
       "ventana": "Fenêtre d'exécution",
@@ -6410,7 +6412,9 @@
       "sinEquipos": "Aucune équipe de travail.",
       "equipoSinPersonas": "Personne à affecter",
       "principalTip": "Principal : répond du projet, apparaît dans les listes et compte pour le démarrer",
-      "asignarCorto": "Affecter"
+      "asignarCorto": "Affecter",
+      "colPersona": "Personne",
+      "colRol": "Rôle dans le projet"
     },
     "ejecucion": {
       "kpiRevisiones": "Contrôles",

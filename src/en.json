@@ -7370,7 +7370,9 @@
       "proyecto": "Project",
       "verPropuesta": "View proposal",
       "nActuaciones_one": "{{count}} action",
-      "nActuaciones_other": "{{count}} actions"
+      "nActuaciones_other": "{{count}} actions",
+      "colDocumento": "Document",
+      "colTamano": "Size"
     },
     "planificacion": {
       "ventana": "Execution window",
@@ -7481,7 +7483,9 @@
       "sinEquipos": "There are no work teams.",
       "equipoSinPersonas": "No people to assign",
       "principalTip": "Main: answers for the project, shows in the lists and counts for starting it",
-      "asignarCorto": "Assign"
+      "asignarCorto": "Assign",
+      "colPersona": "Person",
+      "colRol": "Project role"
     },
     "ejecucion": {
       "kpiRevisiones": "Inspections",
