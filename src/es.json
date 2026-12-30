@@ -13575,7 +13575,10 @@
     "asignado": {
       "titulo": "Asignado a",
       "noAsignable": "No se asigna un equipo no apto, retirado, caducado o con la vida útil agotada",
-      "antes": "Lo llevaron antes"
+      "antes": "Lo llevaron antes",
+      "cambiar": "Cambiar a quién lo lleva",
+      "asignar": "Asignar",
+      "sinPermiso": "Asignar y quitar EPIs es de quien lleva Oficina."
     }
   },
   "firma": {

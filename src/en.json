@@ -13575,7 +13575,10 @@
     "asignado": {
       "titulo": "Assigned to",
       "noAsignable": "Equipment that is unfit, retired, overdue or past its service life is not assigned",
-      "antes": "Worn before by"
+      "antes": "Worn before by",
+      "cambiar": "Change who wears it",
+      "asignar": "Assign",
+      "sinPermiso": "Assigning and removing PPE belongs to whoever holds Office."
     }
   },
   "firma": {

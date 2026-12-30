@@ -11345,7 +11345,10 @@
     "asignado": {
       "titulo": "Attribué à",
       "noAsignable": "Un équipement inapte, retiré, à la révision expirée ou en fin de vie n'est pas attribué",
-      "antes": "Porté auparavant par"
+      "antes": "Porté auparavant par",
+      "cambiar": "Changer qui le porte",
+      "asignar": "Attribuer",
+      "sinPermiso": "Attribuer et retirer des EPI revient à qui détient Bureau."
     }
   },
   "firma": {
