@@ -5691,7 +5691,10 @@
             "bloque_quitado_other": "Le bloc « {{sujeto}} » est retiré avec ses {{count}} produits",
             "apto_naranja": "Le conforme avec avis ou réserve, en orange dans le rapport",
             "usa_checklists": "Check-lists par défaut",
-            "usa_multicomponente": "Utilise les systèmes multicomposants"
+            "usa_multicomponente": "Utilise les systèmes multicomposants",
+            "marca_cp": "Code postal",
+            "marca_localidad": "Localité",
+            "marca_provincia": "Province"
           },
           "valor": {
             "si": "oui",

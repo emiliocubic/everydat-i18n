@@ -5179,7 +5179,10 @@
           "direccion": "Address",
           "telefono": "Phone",
           "email": "Email",
-          "web": "Website"
+          "web": "Website",
+          "cp": "Postcode",
+          "localidad": "Town",
+          "provincia": "Province"
         }
       },
       "idioma": {
@@ -5277,7 +5280,12 @@
         },
         "sinFabricante": "No manufacturer",
         "anadir": "Add",
-        "repetida": "An accreditation with that name already exists."
+        "repetida": "An accreditation with that name already exists.",
+        "enlace": {
+          "titulo": "Company accreditations",
+          "desc": "The documents of the company and its staff (certificates, courses, licences) are kept in the Accreditations screen. Here you set up the types, the accrediting bodies and the expiry reminders.",
+          "ir": "Go to Accreditations"
+        }
       },
       "entidades": {
         "titulo": "Accrediting bodies",
@@ -6680,7 +6688,10 @@
             "apto_naranja": "A pass with a notice or qualifier, in orange in the report",
             "usa_checklists": "Checklists by default",
             "idiomas_documentos": "Languages of manufacturer documents",
-            "usa_multicomponente": "Uses multi-component systems"
+            "usa_multicomponente": "Uses multi-component systems",
+            "marca_cp": "Postcode",
+            "marca_localidad": "Town",
+            "marca_provincia": "Province"
           },
           "valor": {
             "si": "yes",

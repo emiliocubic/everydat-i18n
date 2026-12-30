@@ -5179,7 +5179,10 @@
           "direccion": "Dirección",
           "telefono": "Teléfono",
           "email": "Correo",
-          "web": "Web"
+          "web": "Web",
+          "cp": "Código postal",
+          "localidad": "Localidad",
+          "provincia": "Provincia"
         }
       },
       "idioma": {
@@ -5277,7 +5280,12 @@
         },
         "sinFabricante": "Sin fabricante",
         "anadir": "Añadir",
-        "repetida": "Ya existe una acreditación con ese nombre."
+        "repetida": "Ya existe una acreditación con ese nombre.",
+        "enlace": {
+          "titulo": "Acreditaciones de la empresa",
+          "desc": "Los documentos de la empresa y de su personal (certificados, cursos, carnés) se llevan en la pantalla Acreditaciones. Aquí se configuran los tipos, las entidades acreditadoras y los avisos de caducidad.",
+          "ir": "Ir a Acreditaciones"
+        }
       },
       "entidades": {
         "titulo": "Entidades acreditadoras",
@@ -6680,7 +6688,10 @@
             "apto_naranja": "El apto con aviso o matización, en naranja en el informe",
             "usa_checklists": "Con checklists de serie",
             "idiomas_documentos": "Idiomas de los documentos del fabricante",
-            "usa_multicomponente": "Usa sistemas multicomponente"
+            "usa_multicomponente": "Usa sistemas multicomponente",
+            "marca_cp": "Código postal",
+            "marca_localidad": "Localidad",
+            "marca_provincia": "Provincia"
           },
           "valor": {
             "si": "sí",
