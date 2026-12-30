@@ -1099,8 +1099,6 @@
     "censo": {
       "acciones": "Inventory actions",
       "alcance": "List scope",
-      "alcanceNodo": "This node ({{count}} item)",
-      "alcanceRama": "Whole branch ({{count}} item)",
       "verDescatalogados": "Show retired",
       "ocultarDescatalogados": "Hide retired",
       "seleccionarTodos": "Select all items",
@@ -1122,8 +1120,6 @@
       "arrastrar": "Drag the selection onto a tree folder to move it",
       "soltando": "Moving {{count}} item…",
       "soltando_other": "Moving {{count}} items…",
-      "alcanceNodo_other": "This node ({{count}} items)",
-      "alcanceRama_other": "Whole branch ({{count}} items)",
       "exc": {
         "revision": "Its inspection expires before the next visit",
         "vida": "It reaches end of service life before the next visit",
@@ -1359,7 +1355,12 @@
         "tipo": "Inherited from its type: neither the reference nor the model has its own standards.",
         "elemento": "This item's own standards."
       },
-      "propiaNota": "Replaces the inherited list in everything that says which standards it meets: the record, the reports and data analysis. It does not change its fields or checklists."
+      "propiaNota": "Replaces the inherited list in everything that says which standards it meets: the record, the reports and data analysis. It does not change its fields or checklists.",
+      "heredadasTitulo": "Inherited standards",
+      "propiasTitulo": "Own standards",
+      "anadir": "Add standard",
+      "elegir": "Choose…",
+      "quitar": "Remove the standard"
     },
     "accion": {
       "titulo": {

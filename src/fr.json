@@ -1017,8 +1017,6 @@
     "censo": {
       "acciones": "Actions de l'inventaire",
       "alcance": "Portée de la liste",
-      "alcanceNodo": "Ce nœud ({{count}} équipement)",
-      "alcanceRama": "Toute la branche ({{count}} équipement)",
       "verDescatalogados": "Voir les réformés",
       "ocultarDescatalogados": "Masquer les réformés",
       "seleccionarTodos": "Sélectionner tous les éléments",
@@ -1040,8 +1038,6 @@
       "arrastrar": "Faites glisser la sélection sur un dossier de l'arbre pour la déplacer",
       "soltando": "Déplacement de {{count}} élément…",
       "soltando_other": "Déplacement de {{count}} éléments…",
-      "alcanceNodo_other": "Ce nœud ({{count}} équipements)",
-      "alcanceRama_other": "Toute la branche ({{count}} équipements)",
       "exc": {
         "revision": "Son inspection expire avant la prochaine visite",
         "vida": "Il atteint la fin de sa durée de vie avant la prochaine visite",
@@ -1258,7 +1254,12 @@
         "tipo": "Héritée de son type : ni la référence ni le modèle n’ont de normes propres.",
         "elemento": "Normes propres à cet équipement."
       },
-      "propiaNota": "Remplace la liste héritée pour tout ce qui indique les normes respectées : la fiche, les rapports et l'exploitation. Ne modifie ni ses champs ni ses checklists."
+      "propiaNota": "Remplace la liste héritée pour tout ce qui indique les normes respectées : la fiche, les rapports et l'exploitation. Ne modifie ni ses champs ni ses checklists.",
+      "heredadasTitulo": "Normes héritées",
+      "propiasTitulo": "Normes propres",
+      "anadir": "Ajouter une norme",
+      "elegir": "Choisir…",
+      "quitar": "Retirer la norme"
     },
     "accion": {
       "titulo": {

@@ -962,8 +962,6 @@
     "censo": {
       "acciones": "Acciones del censo",
       "alcance": "Alcance del listado",
-      "alcanceNodo": "Ver nodo ({{count}} elemento)",
-      "alcanceRama": "Ver toda la rama ({{count}} elemento)",
       "verDescatalogados": "Ver retirados",
       "ocultarDescatalogados": "Ocultar retirados",
       "seleccionarTodos": "Seleccionar todos los elementos",
@@ -985,8 +983,6 @@
       "arrastrar": "Arrastra la selección a una carpeta del árbol para moverla",
       "soltando": "Moviendo {{count}} elemento…",
       "soltando_other": "Moviendo {{count}} elementos…",
-      "alcanceNodo_other": "Ver nodo ({{count}} elementos)",
-      "alcanceRama_other": "Ver toda la rama ({{count}} elementos)",
       "exc": {
         "revision": "Su revisión caduca antes de la próxima visita",
         "vida": "Agota su vida útil antes de la próxima visita",
@@ -1222,7 +1218,12 @@
         "tipo": "Heredada de su tipo: ni la referencia ni el modelo tienen normas propias.",
         "elemento": "Normativa propia de este elemento."
       },
-      "propiaNota": "Sustituye a la heredada en lo que dice qué normas cumple: la ficha, los informes y explotación. No cambia sus campos ni sus checklists."
+      "propiaNota": "Sustituye a la heredada en lo que dice qué normas cumple: la ficha, los informes y explotación. No cambia sus campos ni sus checklists.",
+      "heredadasTitulo": "Normas heredadas",
+      "propiasTitulo": "Normas propias",
+      "anadir": "Añadir norma",
+      "elegir": "Elegir…",
+      "quitar": "Quitar la norma"
     },
     "accion": {
       "titulo": {
