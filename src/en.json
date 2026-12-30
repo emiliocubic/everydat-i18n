@@ -2679,7 +2679,15 @@
         "rev_ins": "Inspection and installation project",
         "rep_ins": "Repair and installation project",
         "rev_rep_ins": "Inspection, repair and installation project"
-      }
+      },
+      "noEncontradoEnTodo": "No equipment with the code “{{codigo}}” among what you can see",
+      "sinCliente": "A site with no current customer: no project can be opened for it",
+      "piePorEmplazamiento": "One project in progress per site, with no proposal or quote",
+      "crearN_one": "Create {{count}} project",
+      "crearN_other": "Create {{count}} projects",
+      "creados_one": "{{count}} project created in progress · {{equipos}} items received at the office",
+      "creados_other": "{{count}} projects created in progress, one per site · {{equipos}} items received at the office",
+      "verProyectos": "See projects in progress"
     },
     "modoRevision": {
       "titulo": "Inspection mode",

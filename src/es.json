@@ -2543,7 +2543,15 @@
         "rev_ins": "Proyecto de revisión e instalación",
         "rep_ins": "Proyecto de reparación e instalación",
         "rev_rep_ins": "Proyecto de revisión, reparación e instalación"
-      }
+      },
+      "noEncontradoEnTodo": "Ningún equipo con el código «{{codigo}}» entre los que puedes ver",
+      "sinCliente": "Un emplazamiento sin cliente vigente: no se le puede abrir un proyecto",
+      "piePorEmplazamiento": "Un proyecto en curso por emplazamiento, sin propuesta ni presupuesto",
+      "crearN_one": "Crear {{count}} proyecto",
+      "crearN_other": "Crear {{count}} proyectos",
+      "creados_one": "{{count}} proyecto creado en curso · {{equipos}} equipos recibidos en oficina",
+      "creados_other": "{{count}} proyectos creados en curso, uno por emplazamiento · {{equipos}} equipos recibidos en oficina",
+      "verProyectos": "Ver proyectos en curso"
     },
     "modoRevision": {
       "titulo": "Modo de revisión",
