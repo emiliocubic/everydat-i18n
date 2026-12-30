@@ -1923,7 +1923,9 @@
     },
     "estado": {
       "activo": "Active",
-      "baja": "Inactive"
+      "baja": "Inactive",
+      "filtroActivos": "Active",
+      "filtroBajas": "Inactive"
     },
     "grupos": {
       "identidad": "Identity",

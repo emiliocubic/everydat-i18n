@@ -1786,7 +1786,9 @@
     },
     "estado": {
       "activo": "Activo",
-      "baja": "Baja"
+      "baja": "Baja",
+      "filtroActivos": "Activos",
+      "filtroBajas": "De baja"
     },
     "grupos": {
       "identidad": "Identidad",
