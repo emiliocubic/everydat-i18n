@@ -7425,7 +7425,8 @@
       "equiposHint": "From Everydat › Work teams. Ticking a team adds all its people as field technicians.",
       "equiposError": "The work teams could not be loaded.",
       "sinEquipos": "There are no work teams.",
-      "equipoSinPersonas": "No people to assign"
+      "equipoSinPersonas": "No people to assign",
+      "principalTip": "Main: answers for the project, shows in the lists and counts for starting it"
     },
     "ejecucion": {
       "kpiRevisiones": "Inspections",
@@ -7501,7 +7502,22 @@
       "delTotal": "of the total",
       "validadasDe": "{{n}} validated of {{total}} done",
       "verImagenesTodas": "Show the images of every row",
-      "ocultarImagenesTodas": "Hide the images of every row"
+      "ocultarImagenesTodas": "Hide the images of every row",
+      "desde": "In progress since {{fecha}}.",
+      "termina_one": "Ends on {{fecha}}, {{count}} day left.",
+      "termina_other": "Ends on {{fecha}}, {{count}} days left.",
+      "terminaHoy": "Ends today.",
+      "retraso_one": "Was due to end on {{fecha}}, {{count}} day ago.",
+      "retraso_other": "Was due to end on {{fecha}}, {{count}} days ago.",
+      "planificando": "Still being planned: expected start on {{fecha}}.",
+      "planificandoSinInicio": "Still being planned, with no start date.",
+      "ejecutado": "Carried out from {{desde}} to {{hasta}}.",
+      "ordenes": "Project actions",
+      "pendientes_one": "{{count}} pending",
+      "pendientes_other": "{{count}} pending",
+      "todoHecho": "All done",
+      "deHechas": "of {{total}} done",
+      "pctDelTotal": "{{pct}} % of the total"
     },
     "certificacion": {
       "progreso": "Certification",
@@ -8005,7 +8021,18 @@
         "descartada": "Was discarded"
       },
       "perdidosVacio": "Nothing lost with these filters",
-      "perdidosHint": "Discarded or expired proposals and cancelled projects: the list for winning back business."
+      "perdidosHint": "Discarded or expired proposals and cancelled projects: the list for winning back business.",
+      "recuperar": {
+        "accion": "Recover",
+        "tip": "Recover the proposal: it goes back to Upcoming › Proposals",
+        "cancelado": "A cancelled project is not reactivated: create a new one",
+        "sinPermiso": "Recovering a proposal requires making proposals",
+        "titulo": "Recover the proposal",
+        "descartada": "The proposal goes back to open just as it was (versions, validity and probability) and shows again in Upcoming › Proposals. The reason it was discarded stays in the follow-up.",
+        "caducada": "Its validity has passed: give it a new date so it goes back to Upcoming › Proposals.",
+        "faltaValidez": "Choose the new validity date: it must be today or later.",
+        "hecho": "Proposal recovered: it is back in Upcoming › Proposals."
+      }
     },
     "oportunidades": {
       "title": "Upcoming",

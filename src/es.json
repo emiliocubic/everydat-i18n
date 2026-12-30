@@ -7425,7 +7425,8 @@
       "equiposHint": "Los de Everydat › Equipos de trabajo. Marcar un equipo añade a todas sus personas como técnicos de campo.",
       "equiposError": "No se han podido cargar los equipos de trabajo.",
       "sinEquipos": "No hay equipos de trabajo.",
-      "equipoSinPersonas": "Sin personas que asignar"
+      "equipoSinPersonas": "Sin personas que asignar",
+      "principalTip": "Principal: responde del proyecto, sale en los listados y cuenta para arrancarlo"
     },
     "ejecucion": {
       "kpiRevisiones": "Revisiones",
@@ -7501,7 +7502,22 @@
       "delTotal": "del total",
       "validadasDe": "{{n}} validadas de {{total}} hechas",
       "verImagenesTodas": "Desplegar las imágenes de todas las filas",
-      "ocultarImagenesTodas": "Plegar las imágenes de todas las filas"
+      "ocultarImagenesTodas": "Plegar las imágenes de todas las filas",
+      "desde": "En ejecución desde el {{fecha}}.",
+      "termina_one": "Termina el {{fecha}}, queda {{count}} día.",
+      "termina_other": "Termina el {{fecha}}, quedan {{count}} días.",
+      "terminaHoy": "Termina hoy.",
+      "retraso_one": "Debía terminar el {{fecha}}, hace {{count}} día.",
+      "retraso_other": "Debía terminar el {{fecha}}, hace {{count}} días.",
+      "planificando": "Aún se planifica: inicio previsto el {{fecha}}.",
+      "planificandoSinInicio": "Aún se planifica, sin fecha de inicio.",
+      "ejecutado": "Se ejecutó del {{desde}} al {{hasta}}.",
+      "ordenes": "Órdenes del proyecto",
+      "pendientes_one": "{{count}} pendiente",
+      "pendientes_other": "{{count}} pendientes",
+      "todoHecho": "Todo hecho",
+      "deHechas": "de {{total}} hechas",
+      "pctDelTotal": "{{pct}} % del total"
     },
     "certificacion": {
       "progreso": "Certificación",
@@ -8005,7 +8021,18 @@
         "descartada": "Se descartó"
       },
       "perdidosVacio": "Nada perdido con estos filtros",
-      "perdidosHint": "Propuestas descartadas o caducadas y proyectos cancelados: la lista del rescate comercial."
+      "perdidosHint": "Propuestas descartadas o caducadas y proyectos cancelados: la lista del rescate comercial.",
+      "recuperar": {
+        "accion": "Recuperar",
+        "tip": "Recuperar la propuesta: vuelve a Futuros › Propuestas",
+        "cancelado": "Un proyecto cancelado no se reactiva: crea uno nuevo",
+        "sinPermiso": "Recuperar una propuesta pide hacer propuestas",
+        "titulo": "Recuperar la propuesta",
+        "descartada": "La propuesta vuelve a abierta tal como estaba (versiones, validez y probabilidad) y sale otra vez en Futuros › Propuestas. El motivo del descarte queda en el seguimiento.",
+        "caducada": "Su validez ya pasó: ponle una fecha nueva para que vuelva a Futuros › Propuestas.",
+        "faltaValidez": "Elige la nueva fecha de validez: tiene que ser de hoy en adelante.",
+        "hecho": "Propuesta recuperada: vuelve a Futuros › Propuestas."
+      }
     },
     "oportunidades": {
       "title": "Futuros",

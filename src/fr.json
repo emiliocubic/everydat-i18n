@@ -6282,7 +6282,8 @@
       "equiposHint": "Celles d'Everydat › Équipes de travail. Cocher une équipe ajoute toutes ses personnes comme techniciens de terrain.",
       "equiposError": "Les équipes de travail n'ont pas pu être chargées.",
       "sinEquipos": "Aucune équipe de travail.",
-      "equipoSinPersonas": "Personne à affecter"
+      "equipoSinPersonas": "Personne à affecter",
+      "principalTip": "Principal : répond du projet, apparaît dans les listes et compte pour le démarrer"
     },
     "ejecucion": {
       "kpiRevisiones": "Contrôles",
@@ -6357,7 +6358,22 @@
       "delTotal": "du total",
       "validadasDe": "{{n}} validées sur {{total}} faites",
       "verImagenesTodas": "Déplier les images de toutes les lignes",
-      "ocultarImagenesTodas": "Replier les images de toutes les lignes"
+      "ocultarImagenesTodas": "Replier les images de toutes les lignes",
+      "desde": "En cours depuis le {{fecha}}.",
+      "termina_one": "Se termine le {{fecha}}, reste {{count}} jour.",
+      "termina_other": "Se termine le {{fecha}}, restent {{count}} jours.",
+      "terminaHoy": "Se termine aujourd'hui.",
+      "retraso_one": "Devait se terminer le {{fecha}}, il y a {{count}} jour.",
+      "retraso_other": "Devait se terminer le {{fecha}}, il y a {{count}} jours.",
+      "planificando": "Encore en planification : début prévu le {{fecha}}.",
+      "planificandoSinInicio": "Encore en planification, sans date de début.",
+      "ejecutado": "Réalisé du {{desde}} au {{hasta}}.",
+      "ordenes": "Actions du projet",
+      "pendientes_one": "{{count}} en attente",
+      "pendientes_other": "{{count}} en attente",
+      "todoHecho": "Tout est fait",
+      "deHechas": "sur {{total}} faites",
+      "pctDelTotal": "{{pct}} % du total"
     },
     "certificacion": {
       "progreso": "Certification",
@@ -6847,7 +6863,18 @@
         "descartada": "A été écartée"
       },
       "perdidosVacio": "Rien de perdu avec ces filtres",
-      "perdidosHint": "Propositions écartées ou expirées et projets annulés : la liste pour relancer le commercial."
+      "perdidosHint": "Propositions écartées ou expirées et projets annulés : la liste pour relancer le commercial.",
+      "recuperar": {
+        "accion": "Récupérer",
+        "tip": "Récupérer la proposition : elle revient dans À venir › Propositions",
+        "cancelado": "Un projet annulé ne se réactive pas : créez-en un nouveau",
+        "sinPermiso": "Récupérer une proposition demande de pouvoir faire des propositions",
+        "titulo": "Récupérer la proposition",
+        "descartada": "La proposition redevient ouverte telle qu'elle était (versions, validité et probabilité) et réapparaît dans À venir › Propositions. Le motif de l'abandon reste dans le suivi.",
+        "caducada": "Sa validité est dépassée : donnez-lui une nouvelle date pour qu'elle revienne dans À venir › Propositions.",
+        "faltaValidez": "Choisissez la nouvelle date de validité : à partir d'aujourd'hui.",
+        "hecho": "Proposition récupérée : elle est de retour dans À venir › Propositions."
+      }
     },
     "oportunidades": {
       "title": "À venir",
