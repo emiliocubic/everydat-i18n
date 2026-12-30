@@ -85,6 +85,11 @@
     "contrasena": {
       "ayuda": "Al menos 12 caracteres, sin más reglas. No vale una que aparezca en filtraciones conocidas.",
       "corta": "La contraseña tiene que tener al menos 12 caracteres."
+    },
+    "sinAsignar": "Sin asignar",
+    "lista": {
+      "buscarEn": "Buscar en {{que}}",
+      "escribe": "Escribe para buscar…"
     }
   },
   "merge": {
@@ -2921,7 +2926,9 @@
       "prev": "Anterior",
       "next": "Siguiente",
       "first": "Primera",
-      "last": "Última"
+      "last": "Última",
+      "esLaPrimera": "Es la primera página",
+      "esLaUltima": "Es la última página"
     },
     "filtroFijo": "{{campo}}: {{valor}}",
     "exportFilas": "Filas",
@@ -2930,7 +2937,11 @@
     "exportFormato": "Formato",
     "exportPdf": "PDF (desde imprimir)",
     "exportSeleccionadas": "Las seleccionadas",
-    "filtroVarios": "{{lista}} y {{n}} más"
+    "filtroVarios": "{{lista}} y {{n}} más",
+    "bulkSelected_one": "{{n}} seleccionado",
+    "nombreVistaFalta": "Escribe un nombre para la vista",
+    "exportEnCurso": "Espera a que termine la exportación en curso",
+    "resetViewNo": "Nada que restablecer: el listado ya está en su vista de serie"
   },
   "gruposClientes": {
     "title": "Grupos de clientes",

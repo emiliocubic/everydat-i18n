@@ -85,6 +85,11 @@
     "contrasena": {
       "ayuda": "At least 12 characters, no other rules. One that appears in known data leaks is not accepted.",
       "corta": "The password must be at least 12 characters long."
+    },
+    "sinAsignar": "Unassigned",
+    "lista": {
+      "buscarEn": "Search in {{que}}",
+      "escribe": "Type to search…"
     }
   },
   "merge": {
@@ -540,7 +545,9 @@
       "prev": "Previous",
       "next": "Next",
       "first": "First",
-      "last": "Last"
+      "last": "Last",
+      "esLaPrimera": "This is the first page",
+      "esLaUltima": "This is the last page"
     },
     "filtroFijo": "{{campo}}: {{valor}}",
     "exportFilas": "Rows",
@@ -549,7 +556,11 @@
     "exportFormato": "Format",
     "exportPdf": "PDF (via print)",
     "exportSeleccionadas": "Selected",
-    "filtroVarios": "{{lista}} and {{n}} more"
+    "filtroVarios": "{{lista}} and {{n}} more",
+    "bulkSelected_one": "{{n}} selected",
+    "nombreVistaFalta": "Type a name for the view",
+    "exportEnCurso": "Wait for the current export to finish",
+    "resetViewNo": "Nothing to reset: the list is already in its default view"
   },
   "roles": {
     "title": "Roles",

@@ -73,6 +73,11 @@
     "contrasena": {
       "ayuda": "Au moins 12 caractères, sans autre règle. Un mot de passe qui apparaît dans des fuites connues n’est pas accepté.",
       "corta": "Le mot de passe doit contenir au moins 12 caractères."
+    },
+    "sinAsignar": "Non attribué",
+    "lista": {
+      "buscarEn": "Rechercher dans {{que}}",
+      "escribe": "Tapez pour rechercher…"
     }
   },
   "merge": {
@@ -528,7 +533,9 @@
       "prev": "Précédent",
       "next": "Suivant",
       "first": "Première",
-      "last": "Dernière"
+      "last": "Dernière",
+      "esLaPrimera": "C'est la première page",
+      "esLaUltima": "C'est la dernière page"
     },
     "filtroFijo": "{{campo}} : {{valor}}",
     "exportFilas": "Lignes",
@@ -537,7 +544,11 @@
     "exportFormato": "Format",
     "exportPdf": "PDF (via imprimer)",
     "exportSeleccionadas": "Celles sélectionnées",
-    "filtroVarios": "{{lista}} et {{n}} de plus"
+    "filtroVarios": "{{lista}} et {{n}} de plus",
+    "bulkSelected_one": "{{n}} sélectionné",
+    "nombreVistaFalta": "Saisissez un nom pour la vue",
+    "exportEnCurso": "Attendez la fin de l'export en cours",
+    "resetViewNo": "Rien à réinitialiser : la liste est déjà dans sa vue par défaut"
   },
   "roles": {
     "title": "Rôles",
