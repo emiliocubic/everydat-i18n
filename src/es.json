@@ -13583,7 +13583,10 @@
     "persona": {
       "titulo": "EPIs que lleva",
       "nada": "No lleva ningún EPI.",
-      "antes": "Llevó antes"
+      "antes": "Llevó antes",
+      "colEstado": "Estado",
+      "colElemento": "Elemento",
+      "colDesde": "Desde"
     },
     "equipo": {
       "titulo": "Quién lo lleva",

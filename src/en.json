@@ -13583,7 +13583,10 @@
     "persona": {
       "titulo": "PPE worn",
       "nada": "Wears no PPE.",
-      "antes": "Wore before"
+      "antes": "Wore before",
+      "colEstado": "Status",
+      "colElemento": "Item",
+      "colDesde": "Since"
     },
     "equipo": {
       "titulo": "Who wears it",

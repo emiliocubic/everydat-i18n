@@ -11444,7 +11444,10 @@
     "persona": {
       "titulo": "EPI portés",
       "nada": "Ne porte aucun EPI.",
-      "antes": "A porté avant"
+      "antes": "A porté avant",
+      "colEstado": "État",
+      "colElemento": "Élément",
+      "colDesde": "Depuis"
     },
     "equipo": {
       "titulo": "Qui le porte",
