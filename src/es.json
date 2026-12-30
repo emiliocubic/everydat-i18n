@@ -657,7 +657,8 @@
         "externo": "externo",
         "otros": "Otro personal de este cliente",
         "vacioCasa": "Nadie más que la gente de la casa.",
-        "sinCoincidencias": "Nadie coincide con la búsqueda."
+        "sinCoincidencias": "Nadie coincide con la búsqueda.",
+        "colPortal": "Portal"
       },
       "quitarMarca": {
         "titulo": "{{nombre}} deja de ser contacto de {{cliente}}",
@@ -3659,7 +3660,8 @@
           "fabricados": "Equipos fabricados: {{desde}} – {{hasta}}",
           "fabricadosDesde": "Equipos fabricados: desde {{desde}}",
           "fabricadosAyuda": "Según el repositorio, los equipos fabricados en esas fechas llevan esta declaración. Es aproximado. No es una caducidad: sigue valiendo para esos equipos toda su vida útil.",
-          "fabricadosSinFinal": "Equipos fabricados: desde {{desde}} (el final aún no se sabe)"
+          "fabricadosSinFinal": "Equipos fabricados: desde {{desde}} (el final aún no se sabe)",
+          "anadir": "Añadir"
         },
         "nElementos_one": "{{count}} elemento",
         "nElementos_other": "{{count}} elementos",
@@ -3695,7 +3697,10 @@
           }
         },
         "motivoNoEliminar_one": "tiene 1 equipo",
-        "motivoNoEliminar_other": "tiene {{count}} equipos"
+        "motivoNoEliminar_other": "tiene {{count}} equipos",
+        "revisiones": {
+          "title": "Revisiones y vida útil"
+        }
       },
       "estructura": {
         "titulo": "Componentes",
@@ -4316,7 +4321,12 @@
         "addPlaceholder": "Añadir valor…",
         "add": "Añadir valor",
         "ninguno": "Ningún campo personalizado admite valores por marca.",
-        "predeterminados": "Predeterminados del tipo"
+        "predeterminados": "Predeterminados del tipo",
+        "anadirPropio": "Añadir un valor propio",
+        "escala": "Escala",
+        "valor": "Valor",
+        "faltaValor": "Escribe el valor",
+        "anadir": "Añadir"
       },
       "detail": "Detalle",
       "catalogo": {

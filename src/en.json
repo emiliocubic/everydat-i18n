@@ -794,7 +794,8 @@
         "externo": "external",
         "otros": "Other staff of this customer",
         "vacioCasa": "Nobody besides our own people.",
-        "sinCoincidencias": "Nobody matches the search."
+        "sinCoincidencias": "Nobody matches the search.",
+        "colPortal": "Portal"
       },
       "quitarMarca": {
         "titulo": "{{nombre}} is no longer a contact of {{cliente}}",
@@ -3659,7 +3660,8 @@
           "fabricados": "Equipment manufactured: {{desde}} – {{hasta}}",
           "fabricadosDesde": "Equipment manufactured: from {{desde}}",
           "fabricadosAyuda": "According to the repository, equipment manufactured between these dates comes with this declaration. It is approximate. It is not an expiry date: it remains valid for that equipment throughout its service life.",
-          "fabricadosSinFinal": "Equipment manufactured: from {{desde}} (end date not yet known)"
+          "fabricadosSinFinal": "Equipment manufactured: from {{desde}} (end date not yet known)",
+          "anadir": "Add"
         },
         "nElementos_one": "{{count}} item",
         "nElementos_other": "{{count}} items",
@@ -3695,7 +3697,10 @@
           }
         },
         "motivoNoEliminar_one": "it has 1 item of equipment",
-        "motivoNoEliminar_other": "it has {{count}} items of equipment"
+        "motivoNoEliminar_other": "it has {{count}} items of equipment",
+        "revisiones": {
+          "title": "Inspections and service life"
+        }
       },
       "estructura": {
         "titulo": "Components",
@@ -4316,7 +4321,12 @@
         "addPlaceholder": "Add value…",
         "add": "Add value",
         "ninguno": "No custom field allows values per brand.",
-        "predeterminados": "Type defaults"
+        "predeterminados": "Type defaults",
+        "anadirPropio": "Add a custom value",
+        "escala": "Scale",
+        "valor": "Value",
+        "faltaValor": "Type the value",
+        "anadir": "Add"
       },
       "detail": "Details",
       "catalogo": {
