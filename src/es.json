@@ -488,7 +488,9 @@
         "notas": "Notas",
         "grupos": "Grupos del cliente",
         "contactos": "Usuarios invitados / contactos",
-        "personal": "Personal del cliente"
+        "personal": "Personal del cliente",
+        "notasInternas": "Notas internas",
+        "gruposTabla": "Grupos"
       },
       "fields": {
         "estado": "Estado",
@@ -547,11 +549,17 @@
         "seleccionados_other": "{{count}} seleccionados",
         "quitar": "Quitar del grupo",
         "quitarConfirm": "¿Quitar el cliente del grupo {{nombre}}?",
-        "nClientes": "{{count}} clientes adscritos"
+        "nClientes": "{{count}} clientes adscritos",
+        "anadirUno": "Añadir a un grupo",
+        "colGrupo": "Grupo",
+        "colDescripcion": "Descripción",
+        "sinDescripcion": "Sin descripción",
+        "pie": "Quitarlo de un grupo no borra el grupo."
       },
       "notas": {
         "vacio": "Sin notas",
-        "placeholder": "Información general del cliente…"
+        "placeholder": "Información general del cliente…",
+        "soloEquipo": "Solo las ve tu equipo."
       },
       "contactos": {
         "nuevo": "Nuevo contacto",
@@ -1809,7 +1817,8 @@
         "datos": "Datos",
         "roles": "Roles",
         "permisos": "Permisos",
-        "cuentas": "Cuentas"
+        "cuentas": "Cuentas",
+        "datosAcreditaciones": "Datos y acreditaciones"
       },
       "datosPersonales": "Datos personales",
       "datosAcceso": "Datos de acceso",
@@ -12079,7 +12088,8 @@
       "situacion": "Situación por tipo de acreditación",
       "historico": "Histórico",
       "cubre": "Documento que la cubre",
-      "sinSituaciones": "Esta persona no tiene ni ha tenido acreditaciones."
+      "sinSituaciones": "Esta persona no tiene ni ha tenido acreditaciones.",
+      "historicoDocs": "Histórico de documentos"
     },
     "vacio": {
       "titulo": "No hay acreditaciones",

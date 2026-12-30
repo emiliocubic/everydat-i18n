@@ -624,7 +624,9 @@
         "notas": "Notes",
         "grupos": "Client groups",
         "contactos": "Invited users / contacts",
-        "personal": "Customer staff"
+        "personal": "Customer staff",
+        "notasInternas": "Internal notes",
+        "gruposTabla": "Groups"
       },
       "fields": {
         "estado": "Status",
@@ -683,11 +685,17 @@
         "seleccionados_other": "{{count}} selected",
         "quitar": "Remove from group",
         "quitarConfirm": "Remove the client from group {{nombre}}?",
-        "nClientes": "{{count}} clients assigned"
+        "nClientes": "{{count}} clients assigned",
+        "anadirUno": "Add to a group",
+        "colGrupo": "Group",
+        "colDescripcion": "Description",
+        "sinDescripcion": "No description",
+        "pie": "Removing it from a group does not delete the group."
       },
       "notas": {
         "vacio": "No notes",
-        "placeholder": "General client information…"
+        "placeholder": "General client information…",
+        "soloEquipo": "Only your team can see them."
       },
       "contactos": {
         "nuevo": "New contact",
@@ -1945,7 +1953,8 @@
         "datos": "Data",
         "roles": "Roles",
         "permisos": "Permissions",
-        "cuentas": "Accounts"
+        "cuentas": "Accounts",
+        "datosAcreditaciones": "Details and accreditations"
       },
       "datosPersonales": "Personal data",
       "datosAcceso": "Access data",
@@ -12079,7 +12088,8 @@
       "situacion": "Situation by accreditation type",
       "historico": "History",
       "cubre": "Covering document",
-      "sinSituaciones": "This person has no accreditations, now or in the past."
+      "sinSituaciones": "This person has no accreditations, now or in the past.",
+      "historicoDocs": "Document history"
     },
     "vacio": {
       "titulo": "There are no accreditations",

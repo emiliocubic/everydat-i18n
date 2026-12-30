@@ -612,7 +612,9 @@
         "notas": "Notes",
         "grupos": "Groupes du client",
         "contactos": "Utilisateurs invites / contacts",
-        "personal": "Personnel du client"
+        "personal": "Personnel du client",
+        "notasInternas": "Notes internes",
+        "gruposTabla": "Groupes"
       },
       "fields": {
         "estado": "Etat",
@@ -670,11 +672,17 @@
         "seleccionados_other": "{{count}} selectionnes",
         "quitar": "Retirer du groupe",
         "quitarConfirm": "Retirer le client du groupe {{nombre}} ?",
-        "nClientes": "{{count}} clients rattaches"
+        "nClientes": "{{count}} clients rattaches",
+        "anadirUno": "Ajouter à un groupe",
+        "colGrupo": "Groupe",
+        "colDescripcion": "Description",
+        "sinDescripcion": "Sans description",
+        "pie": "Le retirer d'un groupe ne supprime pas le groupe."
       },
       "notas": {
         "vacio": "Aucune note",
-        "placeholder": "Informations generales du client…"
+        "placeholder": "Informations generales du client…",
+        "soloEquipo": "Seule votre équipe les voit."
       },
       "contactos": {
         "nuevo": "Nouveau contact",
@@ -1791,7 +1799,8 @@
         "datos": "Données",
         "roles": "Rôles",
         "permisos": "Permissions",
-        "cuentas": "Comptes"
+        "cuentas": "Comptes",
+        "datosAcreditaciones": "Données et accréditations"
       },
       "datosPersonales": "Données personnelles",
       "datosAcceso": "Données d'accès",
@@ -8709,7 +8718,6 @@
       "anexosIncrustadosHint": "Chaque PDF entre dans le rapport page par page et chaque image sur sa page. Le reste (un DWG, un tableur) est fourni en lien.",
       "anexosIraComoEnlace": "Sera fourni en lien",
       "estadoBorrador": "Rapport en brouillon",
-      "estadoEmitido": "Rapport émis",
       "reabrir": "Rouvrir"
     },
     "campos": {
@@ -10264,7 +10272,8 @@
       "situacion": "Situation par type d'habilitation",
       "historico": "Historique",
       "cubre": "Document qui la couvre",
-      "sinSituaciones": "Cette personne n'a et n'a eu aucune habilitation."
+      "sinSituaciones": "Cette personne n'a et n'a eu aucune habilitation.",
+      "historicoDocs": "Historique des documents"
     },
     "vacio": {
       "titulo": "Il n'y a pas d'habilitations",
