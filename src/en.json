@@ -3053,7 +3053,41 @@
       "seleccionados_one": "{{count}} selected",
       "seleccionados_other": "{{count}} selected",
       "anadir": "Add",
-      "anadirTitulo": "Add users to the team"
+      "anadirTitulo": "Add users to the team",
+      "personas_one": "{{count}} person",
+      "personas_other": "{{count}} people",
+      "bloqueEquipo": "Team",
+      "bloquePersonas": "People",
+      "colorPlanificador": "Colour in the planner",
+      "anadirPersonas": "Add people",
+      "alEquipo": "To the team {{nombre}}",
+      "colPersona": "Person",
+      "colPuesto": "Job title",
+      "sinPersonas": "This team has no people yet.",
+      "buscarPersona": "Search for a person…",
+      "colaborador": "collaborator",
+      "seleccionadas_one": "{{count}} selected",
+      "seleccionadas_other": "{{count}} selected",
+      "todasEnEquipo": "Everyone is already in this team.",
+      "ningunaCoincide": "Nobody matches the search.",
+      "crearSub": "People are added afterwards",
+      "confirmarEliminar": "Delete the team “{{nombre}}”?",
+      "confirmarEliminarConPersonas_one": "Delete the team “{{nombre}}”? Its member is not deleted: they just stop being in the team.",
+      "confirmarEliminarConPersonas_other": "Delete the team “{{nombre}}”? Its {{count}} members are not deleted: they just stop being in the team.",
+      "colores": {
+        "azul": "Blue",
+        "cian": "Cyan",
+        "verde": "Green",
+        "esmeralda": "Emerald",
+        "mostaza": "Mustard",
+        "naranja": "Orange",
+        "rojo": "Red",
+        "frambuesa": "Raspberry",
+        "rosa": "Pink",
+        "morado": "Purple",
+        "anil": "Indigo",
+        "gris": "Grey"
+      }
     },
     "sheet": {
       "nombre": "Team name",
@@ -3093,7 +3127,8 @@
       "quitarCuerpo_one": "You are about to remove <b>{{count}} user</b> from the team <b>“{{nombre}}”</b>. This does not delete the user: it only takes them out of this team.",
       "quitarCuerpo_other": "You are about to remove <b>{{count}} users</b> from the team <b>“{{nombre}}”</b>. This does not delete the users: it only takes them out of this team.",
       "quitarN": "Remove {{count}}"
-    }
+    },
+    "emptyHint": "Create the first team to organise your people."
   },
   "cfg": {
     "placeholderTitle": "Screen under construction",

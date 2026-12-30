@@ -3053,7 +3053,41 @@
       "seleccionados_one": "{{count}} seleccionado",
       "seleccionados_other": "{{count}} seleccionados",
       "anadir": "Añadir",
-      "anadirTitulo": "Añadir usuarios al equipo"
+      "anadirTitulo": "Añadir usuarios al equipo",
+      "personas_one": "{{count}} persona",
+      "personas_other": "{{count}} personas",
+      "bloqueEquipo": "Equipo",
+      "bloquePersonas": "Personas",
+      "colorPlanificador": "Color en el planificador",
+      "anadirPersonas": "Añadir personas",
+      "alEquipo": "Al equipo {{nombre}}",
+      "colPersona": "Persona",
+      "colPuesto": "Puesto",
+      "sinPersonas": "Este equipo aún no tiene personas.",
+      "buscarPersona": "Buscar persona…",
+      "colaborador": "colaborador",
+      "seleccionadas_one": "{{count}} seleccionada",
+      "seleccionadas_other": "{{count}} seleccionadas",
+      "todasEnEquipo": "Todas las personas ya están en este equipo.",
+      "ningunaCoincide": "Ninguna persona coincide con la búsqueda.",
+      "crearSub": "Las personas se añaden después",
+      "confirmarEliminar": "¿Eliminar el equipo «{{nombre}}»?",
+      "confirmarEliminarConPersonas_one": "¿Eliminar el equipo «{{nombre}}»? Su persona no se borra: solo deja de estar en el equipo.",
+      "confirmarEliminarConPersonas_other": "¿Eliminar el equipo «{{nombre}}»? Sus {{count}} personas no se borran: solo dejan de estar en el equipo.",
+      "colores": {
+        "azul": "Azul",
+        "cian": "Cian",
+        "verde": "Verde",
+        "esmeralda": "Esmeralda",
+        "mostaza": "Mostaza",
+        "naranja": "Naranja",
+        "rojo": "Rojo",
+        "frambuesa": "Frambuesa",
+        "rosa": "Rosa",
+        "morado": "Morado",
+        "anil": "Añil",
+        "gris": "Gris"
+      }
     },
     "sheet": {
       "nombre": "Nombre del equipo",
@@ -3093,7 +3127,8 @@
       "quitarCuerpo_one": "Vas a quitar <b>{{count}} usuario</b> del equipo <b>«{{nombre}}»</b>. Esto no borra el usuario: solo deshace su pertenencia a este equipo.",
       "quitarCuerpo_other": "Vas a quitar <b>{{count}} usuarios</b> del equipo <b>«{{nombre}}»</b>. Esto no borra los usuarios: solo deshace su pertenencia a este equipo.",
       "quitarN": "Quitar {{count}}"
-    }
+    },
+    "emptyHint": "Crea el primer equipo para organizar a tu gente."
   },
   "cfg": {
     "placeholderTitle": "Pantalla en construcción",
