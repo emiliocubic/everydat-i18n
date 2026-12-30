@@ -2565,7 +2565,26 @@
       "omitidos_one": "{{count}} ignoré (retiré ou déjà dans un projet en cours)",
       "omitidos_other": "{{count}} ignorés (retirés ou déjà dans un projet en cours)",
       "abrir": "Ouvrir le panier",
-      "epiNoSeInstala": "Un EPI ne s'installe pas"
+      "epiNoSeInstala": "Un EPI ne s'installe pas",
+      "noEncontradoEnTodo": "Aucun équipement avec le code « {{codigo}} » parmi ceux que vous pouvez voir",
+      "sinCliente": "Un site sans client en vigueur : impossible de lui ouvrir un projet",
+      "piePorEmplazamiento": "Un projet en cours par site, sans proposition ni devis",
+      "crearN_one": "Créer {{count}} projet",
+      "crearN_other": "Créer {{count}} projets",
+      "creados_one": "{{count}} projet créé en cours · {{equipos}} équipements reçus au bureau",
+      "creados_other": "{{count}} projets créés en cours, un par site · {{equipos}} équipements reçus au bureau",
+      "verProyectos": "Voir les projets en cours",
+      "caidos_one": "{{count}} équipement du panier n’est plus en service, a été supprimé ou ne vous est plus visible : il a été retiré",
+      "caidos_other": "{{count}} équipements du panier ne sont plus en service, ont été supprimés ou ne vous sont plus visibles : ils ont été retirés",
+      "movidos_one": "{{count}} équipement a changé de site : il passe dans le groupe de son site actuel",
+      "movidos_other": "{{count}} équipements ont changé de site : ils passent dans le groupe de leur site actuel",
+      "noLeidos_one": "Impossible de lire {{count}} équipement du panier",
+      "noLeidos_other": "Impossible de lire {{count}} équipements du panier",
+      "noLeidosMotivo": "Certains équipements du panier n’ont pas pu être lus : réessayez ou retirez-les",
+      "reintentar": "Réessayer",
+      "quitarNoLeidos": "Les retirer",
+      "variosConConjuntos": "{{count}} équipements ou ensembles portent ce code : choisissez lequel dans la liste",
+      "conjunto": "Ensemble"
     },
     "modoRevision": {
       "titulo": "Mode de révision",
@@ -2869,7 +2888,45 @@
     "abrirPlanificador": "Ouvrir le planificateur",
     "intro": "Groupes de personnes qui travaillent habituellement ensemble. Dans le planificateur, on les affecte en une seule fois.",
     "motivoConPersonas_one": "elle compte {{count}} personne ; retirez-la avant de supprimer l'équipe",
-    "motivoConPersonas_other": "elle compte {{count}} personnes ; retirez-les avant de supprimer l'équipe"
+    "motivoConPersonas_other": "elle compte {{count}} personnes ; retirez-les avant de supprimer l'équipe",
+    "ficha": {
+      "personas_one": "{{count}} personne",
+      "personas_other": "{{count}} personnes",
+      "bloqueEquipo": "Équipe",
+      "bloquePersonas": "Personnes",
+      "colorPlanificador": "Couleur dans le planificateur",
+      "anadirPersonas": "Ajouter des personnes",
+      "alEquipo": "À l’équipe {{nombre}}",
+      "colPersona": "Personne",
+      "colPuesto": "Poste",
+      "sinPersonas": "Cette équipe n’a encore aucune personne.",
+      "buscarPersona": "Rechercher une personne…",
+      "colaborador": "collaborateur",
+      "seleccionadas_one": "{{count}} sélectionnée",
+      "seleccionadas_other": "{{count}} sélectionnées",
+      "todasEnEquipo": "Toutes les personnes sont déjà dans cette équipe.",
+      "ningunaCoincide": "Aucune personne ne correspond à la recherche.",
+      "crearSub": "Les personnes s’ajoutent ensuite",
+      "confirmarEliminar": "Supprimer l’équipe « {{nombre}} » ?",
+      "confirmarEliminarConPersonas_one": "Supprimer l’équipe « {{nombre}} » ? Sa personne n’est pas supprimée : elle quitte seulement l’équipe.",
+      "confirmarEliminarConPersonas_other": "Supprimer l’équipe « {{nombre}} » ? Ses {{count}} personnes ne sont pas supprimées : elles quittent seulement l’équipe.",
+      "colores": {
+        "azul": "Bleu",
+        "cian": "Cyan",
+        "verde": "Vert",
+        "esmeralda": "Émeraude",
+        "mostaza": "Moutarde",
+        "naranja": "Orange",
+        "rojo": "Rouge",
+        "frambuesa": "Framboise",
+        "rosa": "Rose",
+        "morado": "Violet",
+        "anil": "Indigo",
+        "gris": "Gris"
+      },
+      "motivoNoEliminar": "c’est le planificateur qui la gère, dans son onglet Équipes"
+    },
+    "emptyHint": "Créez la première équipe pour organiser vos collaborateurs."
   },
   "cfg": {
     "placeholderTitle": "Écran en construction",
@@ -3948,7 +4005,14 @@
         "ninguno": "Aucun champ personnalisé n'admet de valeurs par marque.",
         "predeterminados": "Valeurs par défaut du type"
       },
-      "detail": "Détail"
+      "detail": "Détail",
+      "motivoNoEliminar_one": "il a 1 modèle",
+      "motivoNoEliminar_other": "il a {{count}} modèles",
+      "motivoSectorial": "il provient du référentiel sectoriel et y est tenu à jour",
+      "ficha": {
+        "nModelos_one": "{{count}} modèle",
+        "nModelos_other": "{{count}} modèles"
+      }
     },
     "tipos": {
       "created": "Type créé",
@@ -4757,6 +4821,22 @@
         "barrasFuturas_other": "Impossible de revenir à la planification par équipes : il reste {{count}} projets planifiés à partir d'aujourd'hui, le dernier jusqu'au {{hasta}}. Retirez-les du plan ou attendez qu'ils se terminent.",
         "avisoActivarSinEquipos": "Une fois activé, les projets déjà en cours à ce moment n'entreront pas dans le planificateur : ils se terminent comme avant. Les équipes de travail restent gérées dans Mon entreprise."
       }
+    },
+    "marca": {
+      "corporativa": {
+        "campos": {
+          "cp": "Code postal",
+          "localidad": "Localité",
+          "provincia": "Province"
+        }
+      },
+      "acred": {
+        "enlace": {
+          "titulo": "Habilitations de l’entreprise",
+          "desc": "Les documents de l’entreprise et de son personnel (certificats, formations, permis) se gèrent dans l’écran Habilitations. Ici, on configure les types, les organismes habilitants et les alertes d’expiration.",
+          "ir": "Aller aux Habilitations"
+        }
+      }
     }
   },
   "shell": {
@@ -5169,7 +5249,9 @@
           "quitar_epis_one": "Retirer {{count}} EPI à qui le porte, à partir d’aujourd’hui : l’historique est conservé",
           "quitar_epis_other": "Retirer {{count}} EPI à qui les porte, à partir d’aujourd’hui : l’historique est conservé",
           "cambiar_marca_contacto": "Faire du contact {{contacto}} un contact du client {{cliente}} : il peut de nouveau recevoir ses envois et ses alertes",
-          "cambiar_marca_contacto_quitar": "Garder le contact {{contacto}} uniquement comme personnel du client {{cliente}} : il n’est plus contact et ne reçoit ni ses envois ni ses alertes"
+          "cambiar_marca_contacto_quitar": "Garder le contact {{contacto}} uniquement comme personnel du client {{cliente}} : il n’est plus contact et ne reçoit ni ses envois ni ses alertes",
+          "recibir_en_oficina_one": "Recevoir au bureau {{count}} équipement{{detalle}} : ouvre un projet sur son site",
+          "recibir_en_oficina_other": "Recevoir au bureau {{count}} équipements{{detalle}} : ouvre un projet par site"
         },
         "persona": "C'est {{nombre}} ({{email}})",
         "pasaAClientes": "Cette personne ne voit aucun client aujourd'hui : elle verra ceux qui lui sont attribués.",
@@ -5899,6 +5981,12 @@
         "marca": {
           "noPierde": "Il ne reçoit rien de ce client : aucun envoi ni alerte n’est perdu",
           "noRecupera": "Ce qu’il recevait avant ne revient pas : cela se choisit sur sa fiche"
+        },
+        "censo": {
+          "nacen_one": "{{count}} projet est créé : {{lista}}",
+          "nacen_other": "{{count}} projets sont créés, un par site : {{lista}}",
+          "proyectoDe_one": "{{emplazamiento}} ({{count}} équipement)",
+          "proyectoDe_other": "{{emplazamiento}} ({{count}} équipements)"
         }
       },
       "deleteChat": "Supprimer la conversation",
@@ -8621,7 +8709,8 @@
       "anexosIncrustadosHint": "Chaque PDF entre dans le rapport page par page et chaque image sur sa page. Le reste (un DWG, un tableur) est fourni en lien.",
       "anexosIraComoEnlace": "Sera fourni en lien",
       "estadoBorrador": "Rapport en brouillon",
-      "estadoEmitido": "Rapport émis"
+      "estadoEmitido": "Rapport émis",
+      "reabrir": "Rouvrir"
     },
     "campos": {
       "firmar": "Signature électronique",
@@ -8703,7 +8792,11 @@
       "pdfNDe": "PDF {{n}} sur {{total}}"
     },
     "versiones": {
-      "zip": "Télécharger les {{n}} en ZIP"
+      "zip": "Télécharger les {{n}} en ZIP",
+      "descargarVersion": "Télécharger {{codigo}}",
+      "desplegar": "Voir le détail de {{codigo}}",
+      "plegar": "Replier {{codigo}}",
+      "reabreNota": "Version {{codigo}}, du {{fecha}}. Pour la corriger, rouvrez le rapport."
     },
     "emitir": {
       "fecha": "Date d'émission",
@@ -11360,5 +11453,12 @@
     "aqui": "Signez ici avec le doigt ou la souris",
     "borrar": "Effacer",
     "recuadro": "Zone de signature"
+  },
+  "fichaPagina": {
+    "cerrar": "Fermer la fiche",
+    "eliminar": "Supprimer",
+    "recuperar": "Restaurer depuis la corbeille",
+    "noSeElimina": "Impossible de supprimer : {{motivo}}",
+    "sinRellenar": "Non renseigné : {{campos}}"
   }
 }
