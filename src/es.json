@@ -2437,7 +2437,54 @@
         "deshacer": "Deshacer"
       },
       "abrirCliente": "Abrir la ficha de {{nombre}}",
-      "motivoNoEliminar": "tiene equipos, aunque estén retirados. Si ya no se trabaja en él, dalo de baja"
+      "motivoNoEliminar": "tiene equipos, aunque estén retirados. Si ya no se trabaja en él, dalo de baja",
+      "datos": {
+        "identificacion": "Datos de identificación",
+        "revisionesAvisos": "Revisiones y avisos",
+        "quienAcceso": "Quién tiene acceso",
+        "clientesTenido": "Clientes que ha tenido",
+        "bitacoraNota": "Se apunta solo al cambiar el propietario o el contratista.",
+        "editar": "Editar datos generales",
+        "editando": "Editando el emplazamiento",
+        "sinNotas": "Sin notas",
+        "notasInternasAyuda": "Solo las ve tu equipo.",
+        "coordenadas": "Coordenadas",
+        "verEnMapa": "Ver en el mapa",
+        "plazoBase": "Plazo base",
+        "avisoRevision": "Aviso de próxima revisión",
+        "avisoFinVida": "Aviso de fin de vida",
+        "appCliente": "App de cliente",
+        "meses_one": "{{count}} mes",
+        "meses_other": "{{count}} meses",
+        "apagado": "Apagado",
+        "conAcceso": "Con acceso",
+        "sinAcceso": "Sin acceso",
+        "origen": {
+          "cliente": "Como el cliente",
+          "empresa": "Como la empresa",
+          "propio": "Propio de este emplazamiento",
+          "apagadoAqui": "Apagado en este emplazamiento",
+          "apagadoCliente": "El cliente lo tiene apagado",
+          "sinPortal": "El cliente no tiene portal"
+        },
+        "modo": {
+          "cliente": "Como el cliente",
+          "propio": "Propio",
+          "apagado": "Apagado"
+        },
+        "anadirTelefono": "Añadir teléfono",
+        "anadirEmail": "Añadir email",
+        "acceso": {
+          "contactos": "Contactos del cliente",
+          "internos": "Usuarios internos",
+          "colaboradores": "Colaboradores",
+          "nadie": "Nadie",
+          "sinPermisos": "Sin permisos",
+          "todos": "Todos: {{permiso}}",
+          "todos_global": "Todos con acceso global",
+          "algunos": "{{con}} de {{total}} con permiso"
+        }
+      }
     },
     "grupos": {
       "contadores": "Contadores",

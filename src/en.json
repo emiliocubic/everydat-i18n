@@ -2573,7 +2573,54 @@
         "deshacer": "Undo"
       },
       "abrirCliente": "Open {{nombre}}'s record",
-      "motivoNoEliminar": "it has equipment, even if retired. If it is no longer worked on, deactivate it"
+      "motivoNoEliminar": "it has equipment, even if retired. If it is no longer worked on, deactivate it",
+      "datos": {
+        "identificacion": "Identification details",
+        "revisionesAvisos": "Inspections and alerts",
+        "quienAcceso": "Who has access",
+        "clientesTenido": "Past clients",
+        "bitacoraNota": "Recorded only when the owner or the contractor changes.",
+        "editar": "Edit general details",
+        "editando": "Editing the site",
+        "sinNotas": "No notes",
+        "notasInternasAyuda": "Only your team can see them.",
+        "coordenadas": "Coordinates",
+        "verEnMapa": "View on the map",
+        "plazoBase": "Base interval",
+        "avisoRevision": "Next inspection alert",
+        "avisoFinVida": "End-of-life alert",
+        "appCliente": "Client app",
+        "meses_one": "{{count}} month",
+        "meses_other": "{{count}} months",
+        "apagado": "Off",
+        "conAcceso": "With access",
+        "sinAcceso": "No access",
+        "origen": {
+          "cliente": "Same as the client",
+          "empresa": "Same as the company",
+          "propio": "Set for this site",
+          "apagadoAqui": "Turned off for this site",
+          "apagadoCliente": "The client has it turned off",
+          "sinPortal": "The client has no portal"
+        },
+        "modo": {
+          "cliente": "Same as the client",
+          "propio": "Own",
+          "apagado": "Off"
+        },
+        "anadirTelefono": "Add phone",
+        "anadirEmail": "Add email",
+        "acceso": {
+          "contactos": "Client contacts",
+          "internos": "Internal users",
+          "colaboradores": "Collaborators",
+          "nadie": "Nobody",
+          "sinPermisos": "No permissions",
+          "todos": "All: {{permiso}}",
+          "todos_global": "All with global access",
+          "algunos": "{{con}} of {{total}} with permission"
+        }
+      }
     },
     "grupos": {
       "contadores": "Counters",

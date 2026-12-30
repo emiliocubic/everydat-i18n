@@ -2411,7 +2411,54 @@
         "deshacer": "Annuler"
       },
       "abrirCliente": "Ouvrir la fiche de {{nombre}}",
-      "motivoNoEliminar": "il a des équipements, même retirés. S'il n'est plus exploité, désactivez-le"
+      "motivoNoEliminar": "il a des équipements, même retirés. S'il n'est plus exploité, désactivez-le",
+      "datos": {
+        "identificacion": "Données d'identification",
+        "revisionesAvisos": "Contrôles et alertes",
+        "quienAcceso": "Qui a accès",
+        "clientesTenido": "Clients précédents",
+        "bitacoraNota": "Enregistré uniquement lors d'un changement de propriétaire ou de prestataire.",
+        "editar": "Modifier les données générales",
+        "editando": "Modification du site",
+        "sinNotas": "Aucune note",
+        "notasInternasAyuda": "Visibles uniquement par votre équipe.",
+        "coordenadas": "Coordonnées",
+        "verEnMapa": "Voir sur la carte",
+        "plazoBase": "Délai de base",
+        "avisoRevision": "Alerte de prochain contrôle",
+        "avisoFinVida": "Alerte de fin de vie",
+        "appCliente": "App client",
+        "meses_one": "{{count}} mois",
+        "meses_other": "{{count}} mois",
+        "apagado": "Désactivé",
+        "conAcceso": "Avec accès",
+        "sinAcceso": "Sans accès",
+        "origen": {
+          "cliente": "Comme le client",
+          "empresa": "Comme l'entreprise",
+          "propio": "Propre à ce site",
+          "apagadoAqui": "Désactivé pour ce site",
+          "apagadoCliente": "Le client l'a désactivé",
+          "sinPortal": "Le client n'a pas de portail"
+        },
+        "modo": {
+          "cliente": "Comme le client",
+          "propio": "Propre",
+          "apagado": "Désactivé"
+        },
+        "anadirTelefono": "Ajouter un téléphone",
+        "anadirEmail": "Ajouter un e-mail",
+        "acceso": {
+          "contactos": "Contacts du client",
+          "internos": "Utilisateurs internes",
+          "colaboradores": "Collaborateurs",
+          "nadie": "Personne",
+          "sinPermisos": "Aucune autorisation",
+          "todos": "Tous : {{permiso}}",
+          "todos_global": "Tous avec accès global",
+          "algunos": "{{con}} sur {{total}} avec autorisation"
+        }
+      }
     },
     "grupos": {
       "contadores": "Compteurs",
