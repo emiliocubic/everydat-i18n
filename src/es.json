@@ -11842,7 +11842,8 @@
     },
     "notas": {
       "anulado": "Anulado el {{fecha}}. No cuenta para nada (situaciones, avisos ni matriz), pero sigue existiendo para los informes que lo enlazan.",
-      "enInforme": "Este documento ha ido en un informe emitido: no se puede editar ni borrar, tampoco su fichero. Si tiene un error, anúlalo y sube uno nuevo correcto."
+      "enInforme": "Este documento ha ido en un informe emitido: no se puede editar ni borrar, tampoco su fichero. Si tiene un error, anúlalo y sube uno nuevo correcto.",
+      "noSeElimina": "Ha ido en un informe emitido: no se elimina. Si tiene un error, anúlalo con el botón de arriba."
     },
     "acciones": {
       "nuevo": "Nuevo documento",
@@ -11890,7 +11891,8 @@
     "anular": {
       "titulo": "Anular documento",
       "mensaje": "«{{nombre}}» dejará de contar para todo, pero no desaparece: los informes que lo llevan lo mostrarán como anulado. No se puede deshacer.",
-      "boton": "Anular"
+      "boton": "Anular",
+      "tip": "Deja de contar para todo y no se puede deshacer. Los informes que lo llevan lo marcan como anulado."
     },
     "borrar": {
       "titulo": "Borrar documento",
@@ -11984,7 +11986,9 @@
     "quitar": {
       "titulo": "Quitar acreditación",
       "mensaje": "¿Quitar a {{titular}} de «{{nombre}}»? El documento sigue para los demás titulares ({{count}}).",
-      "hecho": "Acreditación quitada. El documento sigue para los demás."
+      "hecho": "Acreditación quitada. El documento sigue para los demás.",
+      "boton": "Quitar",
+      "vuelveAnterior": "Vuelve a contar la versión anterior, emitida el {{fecha}}."
     },
     "renovar": {
       "titulo": "Renovar acreditación",
@@ -11999,7 +12003,11 @@
     },
     "listado": {
       "anteriores": "Renovaciones anteriores: {{count}}",
-      "anterioresTitulo": "Versiones anteriores de esta acreditación"
+      "anterioresTitulo": "Versiones anteriores de esta acreditación",
+      "versiones_one": "{{count}} versión anterior",
+      "versiones_other": "{{count}} versiones anteriores",
+      "versionesVer": "Ver las versiones anteriores",
+      "versionesOcultar": "Ocultar las versiones anteriores"
     },
     "renovaciones": {
       "situacion": "Situación",
@@ -12019,7 +12027,10 @@
     },
     "caducaPronto": "Caduca pronto",
     "caducaProntoHint": "Vigente, pero caduca dentro del plazo de aviso.",
-    "caducaProntoLeyenda": "Caduca pronto: en {{n}} días o menos."
+    "caducaProntoLeyenda": "Caduca pronto: en {{n}} días o menos.",
+    "fila": {
+      "noSeElimina": "Ha ido en un informe emitido: no se elimina ni se corrige. Si tiene un error, ábrelo y anúlalo."
+    }
   },
   "tecnologias": {
     "intro": "Lo que Everydat necesita del servidor y lo que tiene. Sirve también para ver si vale el hosting que propone un cliente: basta con instalar Everydat y abrir esta página.",

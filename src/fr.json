@@ -9950,7 +9950,8 @@
     },
     "notas": {
       "anulado": "Annulé le {{fecha}}. Il ne compte plus pour rien (situations, alertes, matrice), mais il existe toujours pour les rapports qui le citent.",
-      "enInforme": "Ce document figure dans un rapport émis : ni lui ni son fichier ne peuvent être modifiés ou supprimés. S'il contient une erreur, annulez-le et déposez-en un nouveau."
+      "enInforme": "Ce document figure dans un rapport émis : ni lui ni son fichier ne peuvent être modifiés ou supprimés. S'il contient une erreur, annulez-le et déposez-en un nouveau.",
+      "noSeElimina": "Il figure dans un rapport émis : il ne peut pas être supprimé. S'il contient une erreur, annulez-le avec le bouton du haut."
     },
     "acciones": {
       "nuevo": "Nouveau document",
@@ -9998,7 +9999,8 @@
     "anular": {
       "titulo": "Annuler le document",
       "mensaje": "« {{nombre}} » ne comptera plus pour rien, mais il ne disparaît pas : les rapports qui le contiennent l'afficheront comme annulé. C'est irréversible.",
-      "boton": "Annuler le document"
+      "boton": "Annuler le document",
+      "tip": "Il ne compte plus pour rien et c'est irréversible. Les rapports qui le contiennent l'affichent comme annulé."
     },
     "borrar": {
       "titulo": "Supprimer le document",
@@ -10092,7 +10094,9 @@
     "quitar": {
       "titulo": "Retirer l'habilitation",
       "mensaje": "Retirer {{titular}} de « {{nombre}} » ? Le document reste pour les autres titulaires ({{count}}).",
-      "hecho": "Habilitation retirée. Le document reste pour les autres."
+      "hecho": "Habilitation retirée. Le document reste pour les autres.",
+      "boton": "Retirer",
+      "vuelveAnterior": "La version précédente, émise le {{fecha}}, compte à nouveau."
     },
     "renovar": {
       "titulo": "Renouveler l'habilitation",
@@ -10107,7 +10111,11 @@
     },
     "listado": {
       "anteriores": "Renouvellements précédents : {{count}}",
-      "anterioresTitulo": "Versions précédentes de cette accréditation"
+      "anterioresTitulo": "Versions précédentes de cette accréditation",
+      "versiones_one": "{{count}} version précédente",
+      "versiones_other": "{{count}} versions précédentes",
+      "versionesVer": "Voir les versions précédentes",
+      "versionesOcultar": "Masquer les versions précédentes"
     },
     "renovaciones": {
       "situacion": "Situation",
@@ -10127,7 +10135,10 @@
     },
     "caducaPronto": "Expire bientôt",
     "caducaProntoHint": "Valide, mais expire dans le délai d'alerte.",
-    "caducaProntoLeyenda": "Expire bientôt : dans {{n}} jours ou moins."
+    "caducaProntoLeyenda": "Expire bientôt : dans {{n}} jours ou moins.",
+    "fila": {
+      "noSeElimina": "Il figure dans un rapport émis : il ne peut être ni supprimé ni corrigé. S'il contient une erreur, ouvrez-le et annulez-le."
+    }
   },
   "tecnologias": {
     "intro": "Ce dont Everydat a besoin sur le serveur et ce qu'il a. Sert aussi à vérifier si l'hébergement proposé par un client convient : il suffit d'installer Everydat et d'ouvrir cette page.",

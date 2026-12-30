@@ -11842,7 +11842,8 @@
     },
     "notas": {
       "anulado": "Voided on {{fecha}}. It counts for nothing (situations, warnings or matrix), but it still exists for the reports that link to it.",
-      "enInforme": "This document went into an issued report: neither it nor its file can be edited or deleted. If it has a mistake, void it and upload a correct one."
+      "enInforme": "This document went into an issued report: neither it nor its file can be edited or deleted. If it has a mistake, void it and upload a correct one.",
+      "noSeElimina": "It went out in an issued report: it can't be deleted. If it's wrong, void it with the button above."
     },
     "acciones": {
       "nuevo": "New document",
@@ -11890,7 +11891,8 @@
     "anular": {
       "titulo": "Void document",
       "mensaje": "«{{nombre}}» will no longer count for anything, but it does not disappear: the reports that include it will show it as voided. This cannot be undone.",
-      "boton": "Void"
+      "boton": "Void",
+      "tip": "It stops counting for everything and can't be undone. Reports that include it show it as void."
     },
     "borrar": {
       "titulo": "Delete document",
@@ -11984,7 +11986,9 @@
     "quitar": {
       "titulo": "Remove accreditation",
       "mensaje": "Remove {{titular}} from \"{{nombre}}\"? The document stays for the other holders ({{count}}).",
-      "hecho": "Accreditation removed. The document stays for the others."
+      "hecho": "Accreditation removed. The document stays for the others.",
+      "boton": "Remove",
+      "vuelveAnterior": "The previous version, issued on {{fecha}}, counts again."
     },
     "renovar": {
       "titulo": "Renew accreditation",
@@ -11999,7 +12003,11 @@
     },
     "listado": {
       "anteriores": "Previous renewals: {{count}}",
-      "anterioresTitulo": "Previous versions of this credential"
+      "anterioresTitulo": "Previous versions of this credential",
+      "versiones_one": "{{count}} previous version",
+      "versiones_other": "{{count}} previous versions",
+      "versionesVer": "Show previous versions",
+      "versionesOcultar": "Hide previous versions"
     },
     "renovaciones": {
       "situacion": "Status",
@@ -12019,7 +12027,10 @@
     },
     "caducaPronto": "Expiring soon",
     "caducaProntoHint": "Valid, but expires within the alert period.",
-    "caducaProntoLeyenda": "Expiring soon: in {{n}} days or fewer."
+    "caducaProntoLeyenda": "Expiring soon: in {{n}} days or fewer.",
+    "fila": {
+      "noSeElimina": "It went out in an issued report: it can't be deleted or corrected. If it's wrong, open it and void it."
+    }
   },
   "tecnologias": {
     "intro": "What Everydat needs from the server and what it has. Also useful to check whether a hosting offered by a customer will do: install Everydat and open this page.",
