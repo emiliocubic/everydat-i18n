@@ -8033,7 +8033,7 @@
       "perdidos": "Lost amount"
     },
     "arranque": {
-      "auto": "Auto",
+      "auto": "Automatic",
       "manual": "Manual",
       "vencido_one": "The planned start date passed {{count}} day ago",
       "vencido_other": "The planned start date passed {{count}} days ago"

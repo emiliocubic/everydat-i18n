@@ -8033,7 +8033,7 @@
       "perdidos": "Importe perdido"
     },
     "arranque": {
-      "auto": "Auto",
+      "auto": "Automático",
       "manual": "Manual",
       "vencido_one": "La fecha de inicio prevista pasó hace {{count}} día",
       "vencido_other": "La fecha de inicio prevista pasó hace {{count}} días"

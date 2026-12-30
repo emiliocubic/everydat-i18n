@@ -6947,7 +6947,7 @@
       "perdidos": "Montant perdu"
     },
     "arranque": {
-      "auto": "Auto",
+      "auto": "Automatique",
       "manual": "Manuel",
       "vencido_one": "La date de début prévue est passée depuis {{count}} jour",
       "vencido_other": "La date de début prévue est passée depuis {{count}} jours"
