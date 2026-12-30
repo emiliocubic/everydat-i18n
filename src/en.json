@@ -13849,6 +13849,7 @@
     "eliminar": "Delete",
     "recuperar": "Restore from the bin",
     "noSeElimina": "Cannot be deleted: {{motivo}}",
-    "sinRellenar": "Not filled in: {{campos}}"
+    "sinRellenar": "Not filled in: {{campos}}",
+    "editando": "Editing the details"
   }
 }

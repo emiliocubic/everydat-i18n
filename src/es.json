@@ -13849,6 +13849,7 @@
     "eliminar": "Eliminar",
     "recuperar": "Recuperar de la papelera",
     "noSeElimina": "No se puede eliminar: {{motivo}}",
-    "sinRellenar": "Sin rellenar: {{campos}}"
+    "sinRellenar": "Sin rellenar: {{campos}}",
+    "editando": "Editando los datos"
   }
 }

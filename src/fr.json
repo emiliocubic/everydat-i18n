@@ -11476,6 +11476,7 @@
     "eliminar": "Supprimer",
     "recuperar": "Restaurer depuis la corbeille",
     "noSeElimina": "Impossible de supprimer : {{motivo}}",
-    "sinRellenar": "Non renseigné : {{campos}}"
+    "sinRellenar": "Non renseigné : {{campos}}",
+    "editando": "Modification des données"
   }
 }
