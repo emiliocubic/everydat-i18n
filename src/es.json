@@ -3134,7 +3134,8 @@
         "morado": "Morado",
         "anil": "Añil",
         "gris": "Gris"
-      }
+      },
+      "motivoNoEliminar": "lo lleva el planificador, en su pestaña Equipos"
     },
     "sheet": {
       "nombre": "Nombre del equipo",

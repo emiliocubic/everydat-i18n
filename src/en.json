@@ -3134,7 +3134,8 @@
         "morado": "Purple",
         "anil": "Indigo",
         "gris": "Grey"
-      }
+      },
+      "motivoNoEliminar": "it is run by the planner, in its Teams tab"
     },
     "sheet": {
       "nombre": "Team name",
