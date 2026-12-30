@@ -7549,7 +7549,8 @@
       "pendientes_other": "{{count}} pending",
       "todoHecho": "All done",
       "deHechas": "of {{total}} done",
-      "pctDelTotal": "{{pct}} % of the total"
+      "pctDelTotal": "{{pct}} % of the total",
+      "enInformes": "{{n}} in reports"
     },
     "certificacion": {
       "progreso": "Certification",

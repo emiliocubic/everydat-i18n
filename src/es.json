@@ -7549,7 +7549,8 @@
       "pendientes_other": "{{count}} pendientes",
       "todoHecho": "Todo hecho",
       "deHechas": "de {{total}} hechas",
-      "pctDelTotal": "{{pct}} % del total"
+      "pctDelTotal": "{{pct}} % del total",
+      "enInformes": "{{n}} en informes"
     },
     "certificacion": {
       "progreso": "Certificación",
