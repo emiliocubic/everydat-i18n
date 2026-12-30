@@ -1410,7 +1410,10 @@
       "hecho": "{{count}} elementos trasladados.",
       "buscarCliente": "Busca o elige un cliente…",
       "conjuntoViaja_one": "Un conjunto viaja entero: con lo marcado se trasladará también otro equipo de su conjunto, y el conjunto con ellos. ¿Seguir?",
-      "conjuntoViaja_other": "Un conjunto viaja entero: con lo marcado se trasladarán también otros {{count}} equipos de sus conjuntos, y los conjuntos con ellos. ¿Seguir?"
+      "conjuntoViaja_other": "Un conjunto viaja entero: con lo marcado se trasladarán también otros {{count}} equipos de sus conjuntos, y los conjuntos con ellos. ¿Seguir?",
+      "estanAqui": "Están aquí",
+      "estaAqui": "Está aquí",
+      "eligeCarpeta": "Elige una carpeta"
     },
     "clonar": {
       "accion": "Clonar el elemento",
