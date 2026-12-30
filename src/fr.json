@@ -4011,7 +4011,9 @@
       "epiAviso": "Les EPI ne s'installent pas : à l'enregistrement, la date d'installation sera retirée de ce type. Les équipements qui l'ont déjà la conservent, mais elle n'est plus affichée ni utilisée.",
       "soloGestionCatalogo": "(uniquement les utilisateurs autorisés à gérer le catalogue)",
       "motivoNoEliminar_one": "il a 1 équipement. Pour le supprimer, fusionnez-le avec un autre type",
-      "motivoNoEliminar_other": "il a {{count}} équipements. Pour le supprimer, fusionnez-le avec un autre type"
+      "motivoNoEliminar_other": "il a {{count}} équipements. Pour le supprimer, fusionnez-le avec un autre type",
+      "gestionarCampos": "Gérer dans Champs personnalisés",
+      "gestionarChecklists": "Gérer dans Checklists"
     },
     "parametros": {
       "grupoMarca": "Marque et langue",

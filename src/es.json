@@ -4352,7 +4352,9 @@
         "noEncontrado": "Este tipo de elemento ya no existe."
       },
       "motivoNoEliminar_one": "tiene 1 equipo. Para quitarlo, fusiónalo con otro tipo",
-      "motivoNoEliminar_other": "tiene {{count}} equipos. Para quitarlo, fusiónalo con otro tipo"
+      "motivoNoEliminar_other": "tiene {{count}} equipos. Para quitarlo, fusiónalo con otro tipo",
+      "gestionarCampos": "Gestionar en Campos personalizados",
+      "gestionarChecklists": "Gestionar en Checklists"
     },
     "parametros": {
       "grupoMarca": "Marca e idioma",

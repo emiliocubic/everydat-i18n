@@ -4352,7 +4352,9 @@
         "noEncontrado": "This element type no longer exists."
       },
       "motivoNoEliminar_one": "it has 1 item of equipment. To remove it, merge it with another type",
-      "motivoNoEliminar_other": "it has {{count}} items of equipment. To remove it, merge it with another type"
+      "motivoNoEliminar_other": "it has {{count}} items of equipment. To remove it, merge it with another type",
+      "gestionarCampos": "Manage in Custom fields",
+      "gestionarChecklists": "Manage in Checklists"
     },
     "parametros": {
       "grupoMarca": "Brand and language",
